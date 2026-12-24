@@ -1,0 +1,11150 @@
+{
+ "g000wukg": {
+  "game_hash": 13499236587992015287,
+  "n_plies": 56,
+  "candidates": [
+   16,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   52,
+   53,
+   54,
+   55
+  ],
+  "selected": [
+   [
+    52,
+    false
+   ],
+   [
+    39,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 52,
+    "plies_to_end": 4,
+    "dP": 1,
+    "dN": 0,
+    "dB": -1,
+    "dR": 1,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": -0.525,
+    "promoted": true,
+    "anchor": false
+   },
+   {
+    "ply": 39,
+    "plies_to_end": 17,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 1,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.275,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g001iqxw": {
+  "game_hash": 9616737179578500157,
+  "n_plies": 52,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   32,
+   37,
+   44,
+   45
+  ],
+  "selected": [
+   [
+    44,
+    false
+   ],
+   [
+    32,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 44,
+    "plies_to_end": 8,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -1.8,
+    "promoted": true,
+    "anchor": false
+   },
+   {
+    "ply": 32,
+    "plies_to_end": 20,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.5,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g002punn": {
+  "game_hash": 18221710543620367769,
+  "n_plies": 174,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   38,
+   39,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   56,
+   57,
+   58,
+   76,
+   78,
+   79,
+   81,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   103,
+   104,
+   105,
+   106,
+   107,
+   118,
+   119,
+   120,
+   121,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   144,
+   145,
+   146,
+   147,
+   152,
+   153,
+   154,
+   155,
+   164,
+   165,
+   166,
+   167,
+   169,
+   171,
+   173
+  ],
+  "selected": [
+   [
+    119,
+    false
+   ],
+   [
+    87,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 119,
+    "plies_to_end": 55,
+    "dP": -2,
+    "dN": 0,
+    "dB": 1,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -1.925,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 87,
+    "plies_to_end": 87,
+    "dP": 1,
+    "dN": 0,
+    "dB": 1,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -1.2750000000000001,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g003umif": {
+  "game_hash": 17950522076999712171,
+  "n_plies": 113,
+  "candidates": [
+   29,
+   30,
+   54,
+   55,
+   60,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   99,
+   100,
+   101,
+   102,
+   103
+  ],
+  "selected": [
+   [
+    85,
+    false
+   ],
+   [
+    99,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 85,
+    "plies_to_end": 28,
+    "dP": 3,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 0.275,
+    "promoted": true,
+    "anchor": false
+   },
+   {
+    "ply": 99,
+    "plies_to_end": 14,
+    "dP": 2,
+    "dN": 0,
+    "dB": 2,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 2,
+    "stm": 0,
+    "clock": 0.275,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "g004pmsv": {
+  "game_hash": 13663079655464661239,
+  "n_plies": 102,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   79,
+   81,
+   91,
+   100
+  ],
+  "selected": [
+   [
+    49,
+    false
+   ],
+   [
+    81,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 49,
+    "plies_to_end": 53,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 81,
+    "plies_to_end": 21,
+    "dP": -2,
+    "dN": 1,
+    "dB": 0,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 0.525,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "g005zbim": {
+  "game_hash": 10810360779638627611,
+  "n_plies": 36,
+  "candidates": [
+   17,
+   18,
+   19
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g006maqr": {
+  "game_hash": 8496127624920915183,
+  "n_plies": 74,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   26,
+   27,
+   28,
+   29,
+   43,
+   44,
+   45,
+   51,
+   52,
+   53,
+   54,
+   63,
+   64,
+   65,
+   70,
+   71
+  ],
+  "selected": [
+   [
+    45,
+    false
+   ],
+   [
+    70,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 45,
+    "plies_to_end": 29,
+    "dP": -2,
+    "dN": -1,
+    "dB": 0,
+    "dR": -1,
+    "dQ": 1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.15000000000000002,
+    "promoted": true,
+    "anchor": false
+   },
+   {
+    "ply": 70,
+    "plies_to_end": 4,
+    "dP": -2,
+    "dN": 0,
+    "dB": -1,
+    "dR": -1,
+    "dQ": 1,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": -0.30000000000000004,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "g007tpya": {
+  "game_hash": 6472076605569932957,
+  "n_plies": 105,
+  "candidates": [
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   49,
+   50,
+   51,
+   61,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   86,
+   91,
+   92,
+   99,
+   100
+  ],
+  "selected": [
+   [
+    80,
+    false
+   ],
+   [
+    92,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 80,
+    "plies_to_end": 25,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 1,
+    "stm": 1,
+    "clock": -0.1,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 92,
+    "plies_to_end": 13,
+    "dP": -1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 1,
+    "BP": -1,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.05,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "g008ifer": {
+  "game_hash": 6808714311683234097,
+  "n_plies": 85,
+  "candidates": [
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   49,
+   50,
+   62,
+   63,
+   64,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   78,
+   80
+  ],
+  "selected": [
+   [
+    70,
+    false
+   ],
+   [
+    30,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 70,
+    "plies_to_end": 15,
+    "dP": 3,
+    "dN": 0,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": -0.45,
+    "promoted": true,
+    "anchor": false
+   },
+   {
+    "ply": 30,
+    "plies_to_end": 55,
+    "dP": 1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g009wjdh": {
+  "game_hash": 1177259120033662900,
+  "n_plies": 62,
+  "candidates": [
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   39,
+   40,
+   46,
+   47,
+   49,
+   50,
+   51
+  ],
+  "selected": [
+   [
+    26,
+    false
+   ],
+   [
+    49,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 26,
+    "plies_to_end": 36,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.15000000000000002,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 49,
+    "plies_to_end": 13,
+    "dP": -1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 1,
+    "stm": 0,
+    "clock": 0.47500000000000003,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g010pfej": {
+  "game_hash": 12401916352053084265,
+  "n_plies": 66,
+  "candidates": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   33,
+   34,
+   35,
+   36,
+   37,
+   47,
+   48,
+   49,
+   50,
+   51,
+   59,
+   60,
+   61,
+   62,
+   63,
+   65
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g011cdnz": {
+  "game_hash": 3544401467517952283,
+  "n_plies": 125,
+  "candidates": [
+   16,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   49,
+   50,
+   51,
+   52,
+   60,
+   61,
+   62,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   84,
+   85,
+   86,
+   93,
+   94,
+   95,
+   96,
+   102,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   120,
+   121,
+   122,
+   124
+  ],
+  "selected": [
+   [
+    85,
+    false
+   ],
+   [
+    70,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 85,
+    "plies_to_end": 40,
+    "dP": -1,
+    "dN": 0,
+    "dB": -1,
+    "dR": 1,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 2,
+    "stm": 0,
+    "clock": 0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 70,
+    "plies_to_end": 55,
+    "dP": 1,
+    "dN": 0,
+    "dB": -1,
+    "dR": 1,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 2,
+    "stm": 1,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g012fwfa": {
+  "game_hash": 3856293272396777009,
+  "n_plies": 76,
+  "candidates": [
+   16,
+   17,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   52,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   73,
+   75
+  ],
+  "selected": [
+   [
+    25,
+    false
+   ],
+   [
+    52,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 25,
+    "plies_to_end": 51,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 52,
+    "plies_to_end": 24,
+    "dP": -1,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.125,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g013ferh": {
+  "game_hash": 8944680438466087429,
+  "n_plies": 15,
+  "candidates": [],
+  "selected": [],
+  "rows": []
+ },
+ "g014msyc": {
+  "game_hash": 9338545722906572667,
+  "n_plies": 12,
+  "candidates": [],
+  "selected": [],
+  "rows": []
+ },
+ "g015rfjt": {
+  "game_hash": 7127923590853689023,
+  "n_plies": 9,
+  "candidates": [],
+  "selected": [],
+  "rows": []
+ },
+ "g016ignx": {
+  "game_hash": 5215524856639313555,
+  "n_plies": 150,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   51,
+   52,
+   53,
+   54,
+   55,
+   68,
+   69,
+   70,
+   72,
+   73,
+   78,
+   79,
+   80,
+   81,
+   87,
+   105,
+   110,
+   118,
+   119,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   144,
+   145,
+   146,
+   147,
+   148,
+   149
+  ],
+  "selected": [
+   [
+    55,
+    false
+   ],
+   [
+    138,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 55,
+    "plies_to_end": 95,
+    "dP": 1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 0,
+    "clock": 1.075,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 138,
+    "plies_to_end": 12,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 0.875,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "g017ndib": {
+  "game_hash": 9142848086019708889,
+  "n_plies": 32,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g018whis": {
+  "game_hash": 5723242976177773014,
+  "n_plies": 106,
+  "candidates": [
+   21,
+   22,
+   30,
+   31,
+   32,
+   33,
+   34,
+   40,
+   41,
+   52,
+   53,
+   54,
+   61,
+   62,
+   70,
+   71,
+   72,
+   78,
+   80,
+   81,
+   82,
+   89,
+   94,
+   95,
+   96,
+   97,
+   99,
+   100,
+   101
+  ],
+  "selected": [
+   [
+    61,
+    false
+   ],
+   [
+    94,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 61,
+    "plies_to_end": 45,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": 1.3,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 94,
+    "plies_to_end": 12,
+    "dP": -2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 1.5250000000000001,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g019zsju": {
+  "game_hash": 11375017777932570240,
+  "n_plies": 21,
+  "candidates": [
+   16,
+   17
+  ],
+  "selected": [
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 16,
+    "plies_to_end": 5,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.7000000000000001,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g020mdjf": {
+  "game_hash": 5999103044494975563,
+  "n_plies": 162,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   29,
+   39,
+   40,
+   41,
+   42,
+   43,
+   61,
+   62,
+   63,
+   65,
+   67,
+   69,
+   71,
+   73,
+   75,
+   77,
+   85,
+   86,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   121,
+   122,
+   123,
+   124,
+   125,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141,
+   143,
+   144,
+   145,
+   146,
+   147,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161
+  ],
+  "selected": [
+   [
+    144,
+    false
+   ],
+   [
+    75,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 144,
+    "plies_to_end": 18,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": -0.9750000000000001,
+    "promoted": true,
+    "anchor": false
+   },
+   {
+    "ply": 75,
+    "plies_to_end": 87,
+    "dP": -2,
+    "dN": 0,
+    "dB": -1,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.625,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g021ghik": {
+  "game_hash": 8432685210716174385,
+  "n_plies": 39,
+  "candidates": [
+   16,
+   17,
+   18,
+   24,
+   25,
+   26
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g022wnef": {
+  "game_hash": 9896324724893401204,
+  "n_plies": 79,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   26,
+   27,
+   28,
+   35,
+   36,
+   47,
+   48,
+   49,
+   54,
+   55,
+   63,
+   64,
+   65,
+   70,
+   71
+  ],
+  "selected": [
+   [
+    27,
+    false
+   ],
+   [
+    71,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 27,
+    "plies_to_end": 52,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.1,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 71,
+    "plies_to_end": 8,
+    "dP": 2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.525,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g023ixbw": {
+  "game_hash": 4170049930212719318,
+  "n_plies": 124,
+  "candidates": [
+   21,
+   22,
+   23,
+   24,
+   29,
+   30,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   81,
+   82,
+   83,
+   84,
+   85,
+   94,
+   95,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   113,
+   114,
+   116,
+   117,
+   118,
+   120,
+   122,
+   123
+  ],
+  "selected": [
+   [
+    83,
+    false
+   ],
+   [
+    104,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 83,
+    "plies_to_end": 41,
+    "dP": 0,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -0.42500000000000004,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 104,
+    "plies_to_end": 20,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": -0.625,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "g024jwik": {
+  "game_hash": 10626177309172669849,
+  "n_plies": 84,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   25,
+   26,
+   27,
+   28,
+   48,
+   49,
+   50,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   78,
+   79
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g025rjxw": {
+  "game_hash": 14816617143775595882,
+  "n_plies": 64,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   35,
+   36,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58
+  ],
+  "selected": [
+   [
+    58,
+    false
+   ],
+   [
+    35,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 58,
+    "plies_to_end": 6,
+    "dP": -1,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.225,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 35,
+    "plies_to_end": 29,
+    "dP": -1,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g026bfud": {
+  "game_hash": 11249601449577795748,
+  "n_plies": 30,
+  "candidates": [
+   16,
+   17,
+   18,
+   19
+  ],
+  "selected": [
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 16,
+    "plies_to_end": 14,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g027vkwn": {
+  "game_hash": 3688479181529636741,
+  "n_plies": 75,
+  "candidates": [
+   26,
+   27,
+   28,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   70
+  ],
+  "selected": [
+   [
+    49,
+    false
+   ],
+   [
+    63,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 49,
+    "plies_to_end": 26,
+    "dP": -1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 63,
+    "plies_to_end": 12,
+    "dP": -1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g028umgr": {
+  "game_hash": 5597699711409729924,
+  "n_plies": 33,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   29
+  ],
+  "selected": [
+   [
+    16,
+    false
+   ],
+   [
+    29,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 16,
+    "plies_to_end": 17,
+    "dP": 1,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 29,
+    "plies_to_end": 4,
+    "dP": 2,
+    "dN": -1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 1,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.30000000000000004,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g029kfeh": {
+  "game_hash": 7571976701429076810,
+  "n_plies": 48,
+  "candidates": [
+   16,
+   17,
+   18,
+   24,
+   25,
+   26,
+   27,
+   42,
+   43,
+   44
+  ],
+  "selected": [
+   [
+    43,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 43,
+    "plies_to_end": 5,
+    "dP": 0,
+    "dN": -1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.7000000000000001,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g030idhr": {
+  "game_hash": 581817901281452946,
+  "n_plies": 58,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g031ekqy": {
+  "game_hash": 13785823881621229509,
+  "n_plies": 93,
+  "candidates": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   64,
+   71,
+   72,
+   73,
+   74,
+   75,
+   77,
+   78,
+   79,
+   80,
+   86,
+   91,
+   92
+  ],
+  "selected": [
+   [
+    80,
+    false
+   ],
+   [
+    54,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 80,
+    "plies_to_end": 13,
+    "dP": 2,
+    "dN": 0,
+    "dB": 1,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 1.175,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 54,
+    "plies_to_end": 39,
+    "dP": -1,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.47500000000000003,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g032tvdt": {
+  "game_hash": 6636629559464130075,
+  "n_plies": 58,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g033bwfh": {
+  "game_hash": 7954510148995594728,
+  "n_plies": 14,
+  "candidates": [],
+  "selected": [],
+  "rows": []
+ },
+ "g034chhs": {
+  "game_hash": 310934591795278505,
+  "n_plies": 109,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   31,
+   32,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   77,
+   78,
+   79,
+   80,
+   89,
+   90,
+   91,
+   92,
+   93,
+   99,
+   100,
+   101,
+   102,
+   104,
+   105,
+   106,
+   107,
+   108
+  ],
+  "selected": [
+   [
+    47,
+    false
+   ],
+   [
+    101,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 47,
+    "plies_to_end": 62,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.125,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 101,
+    "plies_to_end": 8,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 1,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -0.225,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "g035smby": {
+  "game_hash": 1566696144330606098,
+  "n_plies": 55,
+  "candidates": [
+   19,
+   20,
+   21,
+   28,
+   36,
+   54
+  ],
+  "selected": [
+   [
+    28,
+    false
+   ],
+   [
+    54,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 28,
+    "plies_to_end": 27,
+    "dP": -1,
+    "dN": -1,
+    "dB": 1,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.45,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 54,
+    "plies_to_end": 1,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": -1,
+    "dQ": 1,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 0.55,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g036jhde": {
+  "game_hash": 7610755206841414439,
+  "n_plies": 11,
+  "candidates": [],
+  "selected": [],
+  "rows": []
+ },
+ "g037ykqg": {
+  "game_hash": 8457366872341007629,
+  "n_plies": 100,
+  "candidates": [
+   16,
+   45,
+   46,
+   48,
+   49,
+   50,
+   51,
+   53,
+   55,
+   57,
+   58,
+   60,
+   61,
+   63,
+   78,
+   79,
+   95,
+   96,
+   97
+  ],
+  "selected": [
+   [
+    50,
+    false
+   ],
+   [
+    95,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 50,
+    "plies_to_end": 50,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": -1.4000000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 95,
+    "plies_to_end": 5,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -0.25,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "g038yknc": {
+  "game_hash": 16668192940538507576,
+  "n_plies": 104,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   40,
+   41,
+   42,
+   67,
+   84,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   101,
+   102,
+   103
+  ],
+  "selected": [
+   [
+    98,
+    false
+   ],
+   [
+    40,
+    false
+   ],
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 98,
+    "plies_to_end": 6,
+    "dP": -1,
+    "dN": 0,
+    "dB": -1,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 1.4500000000000002,
+    "promoted": true,
+    "anchor": false
+   },
+   {
+    "ply": 40,
+    "plies_to_end": 64,
+    "dP": 0,
+    "dN": 0,
+    "dB": -1,
+    "dR": -1,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.675,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 16,
+    "plies_to_end": 88,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g039kwit": {
+  "game_hash": 15826506713511409459,
+  "n_plies": 22,
+  "candidates": [
+   19
+  ],
+  "selected": [
+   [
+    19,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 19,
+    "plies_to_end": 3,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g040ipbe": {
+  "game_hash": 6991155839593281736,
+  "n_plies": 78,
+  "candidates": [
+   23,
+   24,
+   25,
+   26,
+   32,
+   33,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   70,
+   71,
+   77
+  ],
+  "selected": [
+   [
+    41,
+    false
+   ],
+   [
+    56,
+    false
+   ],
+   [
+    23,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 41,
+    "plies_to_end": 37,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 56,
+    "plies_to_end": 22,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.1,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 23,
+    "plies_to_end": 55,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g041tghh": {
+  "game_hash": 9415417588514467675,
+  "n_plies": 93,
+  "candidates": [
+   18,
+   19,
+   25,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   91,
+   92
+  ],
+  "selected": [
+   [
+    31,
+    false
+   ],
+   [
+    67,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 31,
+    "plies_to_end": 62,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 67,
+    "plies_to_end": 26,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.30000000000000004,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g042njst": {
+  "game_hash": 13335693151604119698,
+  "n_plies": 53,
+  "candidates": [
+   16,
+   17,
+   23,
+   24,
+   25,
+   26,
+   27,
+   33,
+   48,
+   49
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g043ddxg": {
+  "game_hash": 11909692510898491871,
+  "n_plies": 107,
+  "candidates": [
+   16,
+   17,
+   18,
+   32,
+   33,
+   34,
+   40,
+   41,
+   42,
+   47,
+   56,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   80,
+   81,
+   82,
+   83,
+   94,
+   104,
+   105
+  ],
+  "selected": [
+   [
+    64,
+    false
+   ],
+   [
+    105,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 64,
+    "plies_to_end": 43,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 0.65,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 105,
+    "plies_to_end": 2,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 1.375,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g044rtgz": {
+  "game_hash": 10847027882747289939,
+  "n_plies": 100,
+  "candidates": [
+   17,
+   18,
+   19,
+   20,
+   29,
+   30,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   68,
+   70,
+   72,
+   73,
+   74,
+   88,
+   96,
+   97,
+   98,
+   99
+  ],
+  "selected": [
+   [
+    30,
+    false
+   ],
+   [
+    43,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 30,
+    "plies_to_end": 70,
+    "dP": 0,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.05,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 43,
+    "plies_to_end": 57,
+    "dP": 1,
+    "dN": -1,
+    "dB": 2,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g045hegx": {
+  "game_hash": 13667008842953783523,
+  "n_plies": 21,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "selected": [
+   [
+    20,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 20,
+    "plies_to_end": 1,
+    "dP": 2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.1,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g046yzbp": {
+  "game_hash": 13536524110383084593,
+  "n_plies": 29,
+  "candidates": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26
+  ],
+  "selected": [
+   [
+    26,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 26,
+    "plies_to_end": 3,
+    "dP": 0,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.1,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g047nyww": {
+  "game_hash": 2336056024393426960,
+  "n_plies": 80,
+  "candidates": [
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   76,
+   77,
+   78,
+   79
+  ],
+  "selected": [
+   [
+    66,
+    false
+   ],
+   [
+    26,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 66,
+    "plies_to_end": 14,
+    "dP": -3,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 26,
+    "plies_to_end": 54,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 1,
+    "stm": 1,
+    "clock": -0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g048chdn": {
+  "game_hash": 11520643882942290698,
+  "n_plies": 57,
+  "candidates": [
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   39,
+   40,
+   41,
+   52,
+   53,
+   54
+  ],
+  "selected": [
+   [
+    26,
+    false
+   ],
+   [
+    53,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 26,
+    "plies_to_end": 31,
+    "dP": 1,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 53,
+    "plies_to_end": 4,
+    "dP": 1,
+    "dN": -1,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g049iufd": {
+  "game_hash": 11685024856917767264,
+  "n_plies": 119,
+  "candidates": [
+   21,
+   22,
+   37,
+   38,
+   51,
+   52,
+   53,
+   54,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   72,
+   73,
+   74,
+   75,
+   76,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   94,
+   95,
+   96,
+   97,
+   98,
+   100,
+   101,
+   106,
+   117,
+   118
+  ],
+  "selected": [
+   [
+    89,
+    false
+   ],
+   [
+    62,
+    false
+   ],
+   [
+    21,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 89,
+    "plies_to_end": 30,
+    "dP": 2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 0.225,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 62,
+    "plies_to_end": 57,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 21,
+    "plies_to_end": 98,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g050dusv": {
+  "game_hash": 1287236916548836641,
+  "n_plies": 103,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   41,
+   47,
+   48,
+   50,
+   51,
+   53,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   73,
+   74,
+   75,
+   89,
+   90,
+   97,
+   98,
+   99,
+   100,
+   102
+  ],
+  "selected": [
+   [
+    89,
+    false
+   ],
+   [
+    51,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 89,
+    "plies_to_end": 14,
+    "dP": 1,
+    "dN": -1,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -0.17500000000000002,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 51,
+    "plies_to_end": 52,
+    "dP": 0,
+    "dN": -1,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.1,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g051fzus": {
+  "game_hash": 9831293287936571106,
+  "n_plies": 92,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   33,
+   34,
+   35,
+   36,
+   37,
+   43,
+   56,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   74,
+   75
+  ],
+  "selected": [
+   [
+    68,
+    false
+   ],
+   [
+    34,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 68,
+    "plies_to_end": 24,
+    "dP": -1,
+    "dN": 1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": -2.95,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 34,
+    "plies_to_end": 58,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.675,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g052dmwt": {
+  "game_hash": 2274545524740322785,
+  "n_plies": 17,
+  "candidates": [],
+  "selected": [],
+  "rows": []
+ },
+ "g053ferd": {
+  "game_hash": 5806859759497560976,
+  "n_plies": 92,
+  "candidates": [
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   42,
+   47,
+   54,
+   55,
+   56,
+   58,
+   60,
+   62,
+   63,
+   84,
+   85,
+   86,
+   91
+  ],
+  "selected": [
+   [
+    62,
+    false
+   ],
+   [
+    32,
+    false
+   ],
+   [
+    47,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 62,
+    "plies_to_end": 30,
+    "dP": 1,
+    "dN": 0,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.275,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 32,
+    "plies_to_end": 60,
+    "dP": 0,
+    "dN": -1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.1,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 47,
+    "plies_to_end": 45,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": 0.125,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g054mavw": {
+  "game_hash": 3458212483059625015,
+  "n_plies": 52,
+  "candidates": [
+   16,
+   17,
+   18,
+   34
+  ],
+  "selected": [
+   [
+    34,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 34,
+    "plies_to_end": 18,
+    "dP": -1,
+    "dN": 0,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g055ssgh": {
+  "game_hash": 2514779099415969581,
+  "n_plies": 19,
+  "candidates": [],
+  "selected": [],
+  "rows": []
+ },
+ "g056ufgx": {
+  "game_hash": 2276265650827037807,
+  "n_plies": 47,
+  "candidates": [
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g057sfpw": {
+  "game_hash": 16504223336836913639,
+  "n_plies": 29,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "selected": [
+   [
+    20,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 20,
+    "plies_to_end": 9,
+    "dP": 0,
+    "dN": 0,
+    "dB": -1,
+    "dR": 1,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g058wdxj": {
+  "game_hash": 17690128783813488638,
+  "n_plies": 130,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   36,
+   37,
+   38,
+   55,
+   56,
+   57,
+   58,
+   59,
+   64,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   84,
+   86,
+   87,
+   88,
+   89,
+   90,
+   96,
+   97,
+   102,
+   103,
+   104,
+   105,
+   107,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129
+  ],
+  "selected": [
+   [
+    37,
+    false
+   ],
+   [
+    97,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 37,
+    "plies_to_end": 93,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.05,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 97,
+    "plies_to_end": 33,
+    "dP": -2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 0.325,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g059qdht": {
+  "game_hash": 3190057945691778882,
+  "n_plies": 132,
+  "candidates": [
+   16,
+   27,
+   28,
+   29,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   47,
+   48,
+   49,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   91,
+   92,
+   93,
+   99,
+   106,
+   107,
+   108,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   119,
+   120,
+   121,
+   122,
+   123,
+   130
+  ],
+  "selected": [
+   [
+    72,
+    false
+   ],
+   [
+    93,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 72,
+    "plies_to_end": 60,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 0.2,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 93,
+    "plies_to_end": 39,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -0.8250000000000001,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g060wgby": {
+  "game_hash": 15721058384301103115,
+  "n_plies": 43,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g061vvuy": {
+  "game_hash": 13746164007444094429,
+  "n_plies": 110,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   31,
+   37,
+   42,
+   43,
+   44,
+   45,
+   72,
+   73,
+   74,
+   83,
+   84,
+   85,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100
+  ],
+  "selected": [
+   [
+    43,
+    false
+   ],
+   [
+    99,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 43,
+    "plies_to_end": 67,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 99,
+    "plies_to_end": 11,
+    "dP": -1,
+    "dN": 0,
+    "dB": -1,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -1.475,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g062bnhd": {
+  "game_hash": 11959960058539904380,
+  "n_plies": 43,
+  "candidates": [
+   39,
+   41
+  ],
+  "selected": [
+   [
+    41,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 41,
+    "plies_to_end": 2,
+    "dP": -3,
+    "dN": 0,
+    "dB": -2,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g063zyam": {
+  "game_hash": 6594416089894807932,
+  "n_plies": 30,
+  "candidates": [
+   16,
+   22
+  ],
+  "selected": [
+   [
+    22,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 22,
+    "plies_to_end": 8,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.1,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g064xafg": {
+  "game_hash": 3385471392759796444,
+  "n_plies": 37,
+  "candidates": [],
+  "selected": [],
+  "rows": []
+ },
+ "g065suaj": {
+  "game_hash": 7229980492493429890,
+  "n_plies": 57,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   28,
+   35,
+   40,
+   46,
+   47,
+   48
+  ],
+  "selected": [
+   [
+    28,
+    false
+   ],
+   [
+    40,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 28,
+    "plies_to_end": 29,
+    "dP": 0,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.125,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 40,
+    "plies_to_end": 17,
+    "dP": -1,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g066pswd": {
+  "game_hash": 5588579756960502301,
+  "n_plies": 37,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "selected": [
+   [
+    26,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 26,
+    "plies_to_end": 11,
+    "dP": -1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g067gjqq": {
+  "game_hash": 13447608082698991969,
+  "n_plies": 139,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   34,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   58,
+   59,
+   61,
+   62,
+   63,
+   64,
+   65,
+   71,
+   73,
+   74,
+   75,
+   77,
+   89,
+   91,
+   92,
+   97,
+   98,
+   99,
+   101,
+   106,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   121,
+   123,
+   124,
+   126,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   138
+  ],
+  "selected": [
+   [
+    115,
+    false
+   ],
+   [
+    64,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 115,
+    "plies_to_end": 24,
+    "dP": 2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 1.35,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 64,
+    "plies_to_end": 75,
+    "dP": 0,
+    "dN": -1,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 0.275,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g068utvi": {
+  "game_hash": 4934637422244973227,
+  "n_plies": 24,
+  "candidates": [],
+  "selected": [],
+  "rows": []
+ },
+ "g069mvfc": {
+  "game_hash": 2035705975242053661,
+  "n_plies": 64,
+  "candidates": [
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   45,
+   50,
+   51,
+   52,
+   53,
+   58,
+   59,
+   60
+  ],
+  "selected": [
+   [
+    32,
+    false
+   ],
+   [
+    52,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 32,
+    "plies_to_end": 32,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.15000000000000002,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 52,
+    "plies_to_end": 12,
+    "dP": -2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": -0.15000000000000002,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g070ewda": {
+  "game_hash": 7768388727632476186,
+  "n_plies": 105,
+  "candidates": [
+   16,
+   25,
+   26,
+   27,
+   35,
+   36,
+   37,
+   38,
+   45,
+   55,
+   56,
+   63,
+   64,
+   77,
+   78,
+   89,
+   91,
+   93,
+   95,
+   97,
+   99,
+   101,
+   102,
+   103
+  ],
+  "selected": [
+   [
+    16,
+    false
+   ],
+   [
+    78,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 16,
+    "plies_to_end": 89,
+    "dP": -1,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.1,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 78,
+    "plies_to_end": 27,
+    "dP": -1,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 0.875,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "g071jdbx": {
+  "game_hash": 5207408707009565282,
+  "n_plies": 43,
+  "candidates": [
+   23,
+   24,
+   25,
+   26,
+   27,
+   37,
+   38,
+   39,
+   40,
+   41
+  ],
+  "selected": [
+   [
+    41,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 41,
+    "plies_to_end": 2,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.30000000000000004,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g072egaj": {
+  "game_hash": 15818090262145279060,
+  "n_plies": 95,
+  "candidates": [
+   20,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   43,
+   49,
+   50,
+   55,
+   64,
+   65,
+   66,
+   67,
+   68,
+   76,
+   77,
+   78,
+   79,
+   85,
+   86,
+   87,
+   93,
+   94
+  ],
+  "selected": [
+   [
+    55,
+    false
+   ],
+   [
+    43,
+    false
+   ],
+   [
+    67,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 55,
+    "plies_to_end": 40,
+    "dP": 1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 1,
+    "stm": 0,
+    "clock": 0.25,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 43,
+    "plies_to_end": 52,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 1,
+    "stm": 0,
+    "clock": 0.15000000000000002,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 67,
+    "plies_to_end": 28,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 0.30000000000000004,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g073sgpg": {
+  "game_hash": 5386967749282086755,
+  "n_plies": 116,
+  "candidates": [
+   16,
+   17,
+   18,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   38,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   70,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112
+  ],
+  "selected": [
+   [
+    112,
+    false
+   ],
+   [
+    54,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 112,
+    "plies_to_end": 4,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": -3.0,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 54,
+    "plies_to_end": 62,
+    "dP": 1,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.9500000000000001,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g074sibb": {
+  "game_hash": 7590429086821153263,
+  "n_plies": 52,
+  "candidates": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   39,
+   46,
+   47,
+   48
+  ],
+  "selected": [
+   [
+    48,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 48,
+    "plies_to_end": 4,
+    "dP": 2,
+    "dN": 0,
+    "dB": -2,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.42500000000000004,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g075dxiv": {
+  "game_hash": 167425582822007013,
+  "n_plies": 58,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   32
+  ],
+  "selected": [
+   [
+    32,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 32,
+    "plies_to_end": 26,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 1,
+    "stm": 1,
+    "clock": -0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g076ppge": {
+  "game_hash": 317681495098622258,
+  "n_plies": 15,
+  "candidates": [],
+  "selected": [],
+  "rows": []
+ },
+ "g077igeg": {
+  "game_hash": 4427639145276325959,
+  "n_plies": 98,
+  "candidates": [
+   16,
+   22,
+   23,
+   24,
+   36,
+   47,
+   48,
+   50,
+   51,
+   56,
+   57,
+   59,
+   60,
+   61,
+   70,
+   79,
+   81,
+   83,
+   84,
+   85,
+   86,
+   87,
+   89,
+   90,
+   97
+  ],
+  "selected": [
+   [
+    70,
+    false
+   ],
+   [
+    84,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 70,
+    "plies_to_end": 28,
+    "dP": -2,
+    "dN": 0,
+    "dB": 0,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.45,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 84,
+    "plies_to_end": 14,
+    "dP": -1,
+    "dN": 0,
+    "dB": -1,
+    "dR": -2,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": -0.47500000000000003,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g078xmgs": {
+  "game_hash": 9341603907752430089,
+  "n_plies": 22,
+  "candidates": [
+   16
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g079ttmu": {
+  "game_hash": 10573583882096248073,
+  "n_plies": 108,
+  "candidates": [
+   17,
+   19,
+   28,
+   29,
+   30,
+   31,
+   32,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   53,
+   55,
+   56,
+   57,
+   65,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   88,
+   89,
+   97,
+   98,
+   99,
+   100,
+   101,
+   106,
+   107
+  ],
+  "selected": [
+   [
+    74,
+    false
+   ],
+   [
+    43,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 74,
+    "plies_to_end": 34,
+    "dP": -3,
+    "dN": 0,
+    "dB": 1,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 1.5250000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 43,
+    "plies_to_end": 65,
+    "dP": -3,
+    "dN": 0,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.30000000000000004,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g080agbv": {
+  "game_hash": 3740480634884854314,
+  "n_plies": 40,
+  "candidates": [
+   21,
+   27,
+   28,
+   29,
+   30
+  ],
+  "selected": [
+   [
+    28,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 28,
+    "plies_to_end": 12,
+    "dP": -1,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g081kqwp": {
+  "game_hash": 4233675754862167305,
+  "n_plies": 43,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   40
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g082wavi": {
+  "game_hash": 11423605013280964866,
+  "n_plies": 92,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   40,
+   49,
+   50,
+   56,
+   57,
+   69,
+   71,
+   78,
+   80,
+   81,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90
+  ],
+  "selected": [
+   [
+    31,
+    false
+   ],
+   [
+    81,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 31,
+    "plies_to_end": 61,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 81,
+    "plies_to_end": 11,
+    "dP": 1,
+    "dN": -1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -0.775,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g083ufsg": {
+  "game_hash": 15650501005006595296,
+  "n_plies": 101,
+  "candidates": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   57,
+   66,
+   67,
+   68,
+   69,
+   83,
+   84,
+   85,
+   86,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100
+  ],
+  "selected": [
+   [
+    84,
+    false
+   ],
+   [
+    97,
+    false
+   ],
+   [
+    17,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 84,
+    "plies_to_end": 17,
+    "dP": 1,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": -0.17500000000000002,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 97,
+    "plies_to_end": 4,
+    "dP": 1,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 17,
+    "plies_to_end": 84,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g084hbae": {
+  "game_hash": 7249586386444862574,
+  "n_plies": 83,
+  "candidates": [
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   38,
+   39,
+   40,
+   41,
+   49,
+   50,
+   51,
+   52,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82
+  ],
+  "selected": [
+   [
+    51,
+    false
+   ],
+   [
+    73,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 51,
+    "plies_to_end": 32,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 0.7250000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 73,
+    "plies_to_end": 10,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 1.2000000000000002,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g085ujan": {
+  "game_hash": 4305684282241623672,
+  "n_plies": 76,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   36,
+   37,
+   38,
+   39,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   75
+  ],
+  "selected": [
+   [
+    66,
+    false
+   ],
+   [
+    36,
+    false
+   ],
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 66,
+    "plies_to_end": 10,
+    "dP": -2,
+    "dN": 0,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": -0.8500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 36,
+    "plies_to_end": 40,
+    "dP": -1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 16,
+    "plies_to_end": 60,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.07500000000000001,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g086txen": {
+  "game_hash": 2222295784424891133,
+  "n_plies": 48,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   34,
+   35,
+   36,
+   37
+  ],
+  "selected": [
+   [
+    20,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 20,
+    "plies_to_end": 28,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.25,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g087bzfg": {
+  "game_hash": 1588048276059728960,
+  "n_plies": 55,
+  "candidates": [
+   16,
+   26,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   47
+  ],
+  "selected": [
+   [
+    41,
+    false
+   ],
+   [
+    26,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 41,
+    "plies_to_end": 14,
+    "dP": 0,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.8250000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 26,
+    "plies_to_end": 29,
+    "dP": 0,
+    "dN": 2,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.225,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g088gctd": {
+  "game_hash": 16976092746843867547,
+  "n_plies": 40,
+  "candidates": [
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   32,
+   33,
+   38,
+   39
+  ],
+  "selected": [
+   [
+    22,
+    false
+   ],
+   [
+    38,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 22,
+    "plies_to_end": 18,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 38,
+    "plies_to_end": 2,
+    "dP": -1,
+    "dN": 0,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g089aymd": {
+  "game_hash": 2721233406623725814,
+  "n_plies": 35,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   31
+  ],
+  "selected": [
+   [
+    20,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 20,
+    "plies_to_end": 15,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g090jxqf": {
+  "game_hash": 16625274518607226020,
+  "n_plies": 122,
+  "candidates": [
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   52,
+   53,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   70,
+   71,
+   72,
+   73,
+   74,
+   83,
+   84,
+   85,
+   86,
+   91,
+   92,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118
+  ],
+  "selected": [
+   [
+    36,
+    false
+   ],
+   [
+    104,
+    false
+   ],
+   [
+    58,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 36,
+    "plies_to_end": 86,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.275,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 104,
+    "plies_to_end": 18,
+    "dP": 2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 0.2,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 58,
+    "plies_to_end": 64,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.375,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g091dukz": {
+  "game_hash": 15686791804252278922,
+  "n_plies": 85,
+  "candidates": [
+   32,
+   41,
+   42,
+   43,
+   44,
+   45,
+   47,
+   48,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   75,
+   76,
+   83,
+   84
+  ],
+  "selected": [
+   [
+    84,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 84,
+    "plies_to_end": 1,
+    "dP": 1,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 0.625,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g092pvbx": {
+  "game_hash": 7768405673823474708,
+  "n_plies": 70,
+  "candidates": [
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   33,
+   34,
+   40,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   67,
+   68,
+   69
+  ],
+  "selected": [
+   [
+    33,
+    false
+   ],
+   [
+    20,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 33,
+    "plies_to_end": 37,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.5,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 20,
+    "plies_to_end": 50,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.07500000000000001,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g093zsnu": {
+  "game_hash": 7161126025983283099,
+  "n_plies": 72,
+  "candidates": [
+   17,
+   26,
+   27,
+   28,
+   29,
+   30,
+   38,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64
+  ],
+  "selected": [
+   [
+    59,
+    false
+   ],
+   [
+    38,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 59,
+    "plies_to_end": 13,
+    "dP": 3,
+    "dN": 2,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": 0.2,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 38,
+    "plies_to_end": 34,
+    "dP": 1,
+    "dN": 2,
+    "dB": -2,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g094pvvq": {
+  "game_hash": 13707384088304285552,
+  "n_plies": 32,
+  "candidates": [
+   18,
+   19,
+   26
+  ],
+  "selected": [
+   [
+    26,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 26,
+    "plies_to_end": 6,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g095mqii": {
+  "game_hash": 201503402502092766,
+  "n_plies": 53,
+  "candidates": [
+   19,
+   20,
+   21,
+   22,
+   31,
+   32,
+   37,
+   38,
+   48,
+   49,
+   50,
+   52
+  ],
+  "selected": [
+   [
+    48,
+    false
+   ],
+   [
+    32,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 48,
+    "plies_to_end": 5,
+    "dP": 2,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 1,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 32,
+    "plies_to_end": 21,
+    "dP": 0,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g096kwfw": {
+  "game_hash": 3826094403413058395,
+  "n_plies": 48,
+  "candidates": [
+   23,
+   24,
+   25,
+   26,
+   27,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45
+  ],
+  "selected": [
+   [
+    25,
+    false
+   ],
+   [
+    44,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 25,
+    "plies_to_end": 23,
+    "dP": -1,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.1,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 44,
+    "plies_to_end": 4,
+    "dP": -2,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.45,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g097fazp": {
+  "game_hash": 5502971537329455384,
+  "n_plies": 68,
+  "candidates": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   47,
+   53,
+   54,
+   55,
+   56,
+   57,
+   59,
+   64,
+   65
+  ],
+  "selected": [
+   [
+    47,
+    false
+   ],
+   [
+    65,
+    false
+   ],
+   [
+    18,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 47,
+    "plies_to_end": 21,
+    "dP": 0,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 65,
+    "plies_to_end": 3,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": 0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 18,
+    "plies_to_end": 50,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g098jknn": {
+  "game_hash": 11404878703183694362,
+  "n_plies": 31,
+  "candidates": [
+   16,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g099xntw": {
+  "game_hash": 12278181235964853960,
+  "n_plies": 67,
+  "candidates": [
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   40,
+   41,
+   47,
+   53
+  ],
+  "selected": [
+   [
+    24,
+    false
+   ],
+   [
+    47,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 24,
+    "plies_to_end": 43,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 47,
+    "plies_to_end": 20,
+    "dP": -1,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.125,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g100isei": {
+  "game_hash": 10055276547524535611,
+  "n_plies": 119,
+  "candidates": [
+   16,
+   17,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   51,
+   52,
+   53,
+   54,
+   61,
+   62,
+   63,
+   64,
+   65,
+   81,
+   82,
+   83,
+   84,
+   85,
+   91,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   110,
+   111,
+   112,
+   113,
+   114,
+   116,
+   117,
+   118
+  ],
+  "selected": [
+   [
+    54,
+    false
+   ],
+   [
+    84,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 54,
+    "plies_to_end": 65,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.6000000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 84,
+    "plies_to_end": 35,
+    "dP": 2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 1.25,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g101mbtd": {
+  "game_hash": 14798144285514793980,
+  "n_plies": 13,
+  "candidates": [],
+  "selected": [],
+  "rows": []
+ },
+ "g102uwbs": {
+  "game_hash": 8201781413406651569,
+  "n_plies": 34,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   23,
+   24,
+   25,
+   27,
+   28
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g103mzwm": {
+  "game_hash": 5045989528411688928,
+  "n_plies": 50,
+  "candidates": [
+   26,
+   27,
+   28,
+   29,
+   30,
+   36
+  ],
+  "selected": [
+   [
+    36,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 36,
+    "plies_to_end": 14,
+    "dP": 0,
+    "dN": 0,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g104fjxd": {
+  "game_hash": 7960280369715462693,
+  "n_plies": 39,
+  "candidates": [
+   16,
+   22,
+   23,
+   24,
+   25
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g105ctxx": {
+  "game_hash": 9110598163262394579,
+  "n_plies": 70,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41
+  ],
+  "selected": [
+   [
+    32,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 32,
+    "plies_to_end": 38,
+    "dP": -1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g106chaz": {
+  "game_hash": 5967467374956927560,
+  "n_plies": 101,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   73,
+   74,
+   79,
+   80,
+   81,
+   83,
+   84,
+   85,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98
+  ],
+  "selected": [
+   [
+    83,
+    false
+   ],
+   [
+    39,
+    false
+   ],
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 83,
+    "plies_to_end": 18,
+    "dP": 2,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 0.25,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 39,
+    "plies_to_end": 62,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.6000000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 16,
+    "plies_to_end": 85,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g107nmdj": {
+  "game_hash": 3771928725708742958,
+  "n_plies": 53,
+  "candidates": [
+   16,
+   24,
+   25,
+   26,
+   27,
+   28,
+   46,
+   47,
+   48,
+   49,
+   50
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g108yhhy": {
+  "game_hash": 6976275060261177063,
+  "n_plies": 80,
+  "candidates": [
+   20,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   62,
+   64,
+   65,
+   66,
+   67,
+   68,
+   70
+  ],
+  "selected": [
+   [
+    20,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 20,
+    "plies_to_end": 60,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g109yqrt": {
+  "game_hash": 16260892902124599456,
+  "n_plies": 23,
+  "candidates": [
+   17,
+   18,
+   19
+  ],
+  "selected": [
+   [
+    19,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 19,
+    "plies_to_end": 4,
+    "dP": 0,
+    "dN": 1,
+    "dB": -2,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g110smzu": {
+  "game_hash": 17908473769640982955,
+  "n_plies": 81,
+  "candidates": [
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   56,
+   57,
+   58,
+   59,
+   60,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   79,
+   80
+  ],
+  "selected": [
+   [
+    41,
+    false
+   ],
+   [
+    73,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 41,
+    "plies_to_end": 40,
+    "dP": -1,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.42500000000000004,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 73,
+    "plies_to_end": 8,
+    "dP": -2,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -1.125,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g111uyas": {
+  "game_hash": 884630539076585161,
+  "n_plies": 56,
+  "candidates": [
+   26,
+   27,
+   29,
+   35,
+   36,
+   37,
+   38,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50
+  ],
+  "selected": [
+   [
+    49,
+    false
+   ],
+   [
+    37,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 49,
+    "plies_to_end": 7,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 1,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.15000000000000002,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 37,
+    "plies_to_end": 19,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 1,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g112kjgf": {
+  "game_hash": 3147426636152522465,
+  "n_plies": 61,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   27,
+   28,
+   29,
+   41,
+   48,
+   49,
+   50,
+   51
+  ],
+  "selected": [
+   [
+    41,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 41,
+    "plies_to_end": 20,
+    "dP": -2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.15000000000000002,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g113vest": {
+  "game_hash": 16443505242378596535,
+  "n_plies": 72,
+  "candidates": [
+   16,
+   17,
+   23,
+   24,
+   25,
+   37,
+   38,
+   39,
+   40,
+   41,
+   58,
+   59
+  ],
+  "selected": [
+   [
+    24,
+    false
+   ],
+   [
+    40,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 24,
+    "plies_to_end": 48,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 40,
+    "plies_to_end": 32,
+    "dP": -1,
+    "dN": 1,
+    "dB": 1,
+    "dR": -1,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g114cmei": {
+  "game_hash": 11401471482278983545,
+  "n_plies": 91,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   53,
+   54,
+   55,
+   56,
+   63,
+   64,
+   66,
+   72,
+   73,
+   74,
+   75,
+   83,
+   85,
+   86,
+   87
+  ],
+  "selected": [
+   [
+    73,
+    false
+   ],
+   [
+    87,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 73,
+    "plies_to_end": 18,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": 1.3250000000000002,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 87,
+    "plies_to_end": 4,
+    "dP": 2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 2.7,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g115rwcu": {
+  "game_hash": 1112459440988456238,
+  "n_plies": 42,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41
+  ],
+  "selected": [
+   [
+    41,
+    false
+   ],
+   [
+    23,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 41,
+    "plies_to_end": 1,
+    "dP": -2,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 23,
+    "plies_to_end": 19,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g116nfaf": {
+  "game_hash": 7221070282605004274,
+  "n_plies": 60,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   26,
+   27,
+   41,
+   42,
+   43,
+   44,
+   45
+  ],
+  "selected": [
+   [
+    43,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 43,
+    "plies_to_end": 17,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": 0.1,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g117ivgp": {
+  "game_hash": 1180843433771418798,
+  "n_plies": 30,
+  "candidates": [
+   16,
+   22,
+   28,
+   29
+  ],
+  "selected": [
+   [
+    16,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 16,
+    "plies_to_end": 14,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g118msry": {
+  "game_hash": 16623335735277911698,
+  "n_plies": 51,
+  "candidates": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   24,
+   25,
+   26,
+   27,
+   49,
+   50
+  ],
+  "selected": [
+   [
+    50,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 50,
+    "plies_to_end": 1,
+    "dP": 0,
+    "dN": 1,
+    "dB": 0,
+    "dR": -1,
+    "dQ": 1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": 2.0500000000000003,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g119becy": {
+  "game_hash": 8829645183392755770,
+  "n_plies": 31,
+  "candidates": [
+   18,
+   19,
+   20,
+   21
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g120usrw": {
+  "game_hash": 590565626452130140,
+  "n_plies": 74,
+  "candidates": [
+   16,
+   17,
+   18,
+   24,
+   25,
+   26,
+   27,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   49,
+   50,
+   60,
+   62,
+   64,
+   65
+  ],
+  "selected": [
+   [
+    41,
+    false
+   ],
+   [
+    60,
+    false
+   ],
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 41,
+    "plies_to_end": 33,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.15000000000000002,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 60,
+    "plies_to_end": 14,
+    "dP": 1,
+    "dN": 2,
+    "dB": -1,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 16,
+    "plies_to_end": 58,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g121tqpr": {
+  "game_hash": 922095998959106395,
+  "n_plies": 94,
+  "candidates": [
+   22,
+   23,
+   24,
+   30,
+   31,
+   32,
+   33,
+   43,
+   49,
+   50,
+   51,
+   52,
+   53,
+   55,
+   56,
+   57,
+   63,
+   64,
+   65,
+   66,
+   67,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   81,
+   89
+  ],
+  "selected": [
+   [
+    23,
+    false
+   ],
+   [
+    56,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 23,
+    "plies_to_end": 71,
+    "dP": -2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 56,
+    "plies_to_end": 38,
+    "dP": -2,
+    "dN": 1,
+    "dB": 0,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": -0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g122ytpn": {
+  "game_hash": 2911984787842772200,
+  "n_plies": 70,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   29,
+   35,
+   55,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69
+  ],
+  "selected": [
+   [
+    68,
+    false
+   ],
+   [
+    55,
+    false
+   ],
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 68,
+    "plies_to_end": 2,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 0.25,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 55,
+    "plies_to_end": 15,
+    "dP": 1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": 0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 16,
+    "plies_to_end": 54,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g123jcaj": {
+  "game_hash": 8756908715643133025,
+  "n_plies": 67,
+  "candidates": [
+   19,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   60,
+   61
+  ],
+  "selected": [
+   [
+    60,
+    false
+   ],
+   [
+    43,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 60,
+    "plies_to_end": 7,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.275,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 43,
+    "plies_to_end": 24,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g124mrxq": {
+  "game_hash": 2046137163830573725,
+  "n_plies": 139,
+  "candidates": [
+   20,
+   21,
+   22,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   69,
+   70,
+   72,
+   78,
+   85,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   101,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   116,
+   118,
+   119,
+   120,
+   122,
+   124,
+   125,
+   127,
+   132,
+   133,
+   134,
+   135
+  ],
+  "selected": [
+   [
+    127,
+    false
+   ],
+   [
+    101,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 127,
+    "plies_to_end": 12,
+    "dP": 0,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 0.7000000000000001,
+    "promoted": true,
+    "anchor": false
+   },
+   {
+    "ply": 101,
+    "plies_to_end": 38,
+    "dP": 0,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 0.675,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "g125bbpg": {
+  "game_hash": 9925540907214683191,
+  "n_plies": 36,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   35
+  ],
+  "selected": [
+   [
+    35,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 35,
+    "plies_to_end": 1,
+    "dP": 2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.2,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g126vuax": {
+  "game_hash": 4050364965534376577,
+  "n_plies": 39,
+  "candidates": [
+   16,
+   17,
+   18,
+   24
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g127eseg": {
+  "game_hash": 5754627959379549781,
+  "n_plies": 119,
+  "candidates": [
+   34,
+   35,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   54,
+   59,
+   60,
+   61,
+   75,
+   77,
+   79,
+   81,
+   83,
+   85,
+   86,
+   88,
+   93,
+   95,
+   96,
+   98,
+   105,
+   106,
+   108,
+   110,
+   111,
+   112,
+   113,
+   115,
+   116,
+   118
+  ],
+  "selected": [
+   [
+    85,
+    false
+   ],
+   [
+    51,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 85,
+    "plies_to_end": 34,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 1.1500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 51,
+    "plies_to_end": 68,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 0.55,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g128bnfn": {
+  "game_hash": 1594618047983910131,
+  "n_plies": 31,
+  "candidates": [
+   16,
+   17,
+   25,
+   26
+  ],
+  "selected": [
+   [
+    26,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 26,
+    "plies_to_end": 5,
+    "dP": -1,
+    "dN": 2,
+    "dB": 0,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.4,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g129jcbe": {
+  "game_hash": 2698592211491906811,
+  "n_plies": 52,
+  "candidates": [
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   32,
+   33,
+   34,
+   35,
+   36,
+   41,
+   42,
+   43
+  ],
+  "selected": [
+   [
+    35,
+    false
+   ],
+   [
+    20,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 35,
+    "plies_to_end": 17,
+    "dP": -1,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 20,
+    "plies_to_end": 32,
+    "dP": -1,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g130skwd": {
+  "game_hash": 16908618779473499584,
+  "n_plies": 55,
+  "candidates": [
+   31,
+   32,
+   33,
+   38,
+   39,
+   40,
+   41,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54
+  ],
+  "selected": [
+   [
+    48,
+    false
+   ],
+   [
+    31,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 48,
+    "plies_to_end": 7,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": 0.225,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 31,
+    "plies_to_end": 24,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": 0.2,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g131qimv": {
+  "game_hash": 3575359764274466063,
+  "n_plies": 81,
+  "candidates": [
+   23,
+   24,
+   25,
+   26,
+   27,
+   32,
+   43,
+   44,
+   45,
+   46,
+   48,
+   49,
+   51,
+   52,
+   53,
+   54,
+   55,
+   57,
+   58,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   76,
+   78,
+   80
+  ],
+  "selected": [
+   [
+    76,
+    false
+   ],
+   [
+    55,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 76,
+    "plies_to_end": 5,
+    "dP": 2,
+    "dN": -1,
+    "dB": -1,
+    "dR": 2,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": -1.35,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 55,
+    "plies_to_end": 26,
+    "dP": 3,
+    "dN": 0,
+    "dB": -1,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.375,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g132ybrh": {
+  "game_hash": 6708083848121937296,
+  "n_plies": 86,
+  "candidates": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   44,
+   45,
+   46,
+   47,
+   58,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73
+  ],
+  "selected": [
+   [
+    73,
+    false
+   ],
+   [
+    58,
+    false
+   ],
+   [
+    18,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 73,
+    "plies_to_end": 13,
+    "dP": 0,
+    "dN": -1,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.30000000000000004,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 58,
+    "plies_to_end": 28,
+    "dP": 0,
+    "dN": -1,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.1,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 18,
+    "plies_to_end": 68,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g133yadb": {
+  "game_hash": 2991120299277962427,
+  "n_plies": 51,
+  "candidates": [
+   16,
+   17,
+   18,
+   26,
+   36,
+   37,
+   38,
+   43,
+   44
+  ],
+  "selected": [
+   [
+    36,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 36,
+    "plies_to_end": 15,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 1,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.35000000000000003,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g134jerh": {
+  "game_hash": 6749834192648766701,
+  "n_plies": 61,
+  "candidates": [
+   16,
+   17,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   51,
+   52,
+   53,
+   54,
+   55
+  ],
+  "selected": [
+   [
+    51,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 51,
+    "plies_to_end": 10,
+    "dP": 2,
+    "dN": 0,
+    "dB": -1,
+    "dR": 2,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 1,
+    "stm": 0,
+    "clock": 1.075,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g135tegp": {
+  "game_hash": 6381038247529065530,
+  "n_plies": 62,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   35,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49
+  ],
+  "selected": [
+   [
+    40,
+    false
+   ],
+   [
+    18,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 40,
+    "plies_to_end": 22,
+    "dP": 2,
+    "dN": -2,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -1.05,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 18,
+    "plies_to_end": 44,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.225,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g136xcdp": {
+  "game_hash": 15348816633494755826,
+  "n_plies": 64,
+  "candidates": [
+   16,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   47,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   63
+  ],
+  "selected": [
+   [
+    33,
+    false
+   ],
+   [
+    52,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 33,
+    "plies_to_end": 31,
+    "dP": 2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.1,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 52,
+    "plies_to_end": 12,
+    "dP": 2,
+    "dN": 1,
+    "dB": 0,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": -0.125,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g137fthw": {
+  "game_hash": 4116229805729610722,
+  "n_plies": 95,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   29,
+   30,
+   31,
+   32,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   54,
+   55,
+   64,
+   76,
+   77,
+   78,
+   80,
+   81,
+   88,
+   89,
+   90
+  ],
+  "selected": [
+   [
+    22,
+    false
+   ],
+   [
+    77,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 22,
+    "plies_to_end": 73,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.15000000000000002,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 77,
+    "plies_to_end": 18,
+    "dP": 0,
+    "dN": 0,
+    "dB": 1,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -0.4,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g138nvmb": {
+  "game_hash": 15027464312801967721,
+  "n_plies": 101,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   27,
+   28,
+   29,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   46,
+   48,
+   49,
+   50,
+   51,
+   52,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   71,
+   72,
+   73,
+   75,
+   76,
+   77,
+   79,
+   80
+  ],
+  "selected": [
+   [
+    72,
+    false
+   ],
+   [
+    48,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 72,
+    "plies_to_end": 29,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 2,
+    "stm": 1,
+    "clock": 1.6500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 48,
+    "plies_to_end": 53,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.775,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g139rqir": {
+  "game_hash": 16205219995392139548,
+  "n_plies": 57,
+  "candidates": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   33,
+   42,
+   43
+  ],
+  "selected": [
+   [
+    42,
+    false
+   ],
+   [
+    17,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 42,
+    "plies_to_end": 15,
+    "dP": -2,
+    "dN": 0,
+    "dB": 0,
+    "dR": -1,
+    "dQ": 1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": -0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 17,
+    "plies_to_end": 40,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g140zkyk": {
+  "game_hash": 17111326888903427996,
+  "n_plies": 110,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   62,
+   63,
+   64,
+   65,
+   66,
+   71,
+   72,
+   73,
+   74,
+   75,
+   81,
+   90,
+   91,
+   100,
+   101,
+   106,
+   107,
+   108,
+   109
+  ],
+  "selected": [
+   [
+    108,
+    false
+   ],
+   [
+    48,
+    false
+   ],
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 108,
+    "plies_to_end": 2,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": -0.7000000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 48,
+    "plies_to_end": 62,
+    "dP": -1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.2,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 16,
+    "plies_to_end": 94,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g141sbre": {
+  "game_hash": 15840013475979696113,
+  "n_plies": 51,
+  "candidates": [
+   24,
+   35,
+   36,
+   37
+  ],
+  "selected": [
+   [
+    37,
+    false
+   ],
+   [
+    24,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 37,
+    "plies_to_end": 14,
+    "dP": -3,
+    "dN": -1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.17500000000000002,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 24,
+    "plies_to_end": 27,
+    "dP": -3,
+    "dN": -1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g142rwjb": {
+  "game_hash": 7544902498007672380,
+  "n_plies": 43,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41
+  ],
+  "selected": [
+   [
+    20,
+    false
+   ],
+   [
+    37,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 20,
+    "plies_to_end": 23,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 37,
+    "plies_to_end": 6,
+    "dP": -1,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.15000000000000002,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g143eunv": {
+  "game_hash": 12654898431976710902,
+  "n_plies": 80,
+  "candidates": [
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   46,
+   47,
+   61,
+   62,
+   63,
+   65,
+   67,
+   68,
+   69,
+   71
+  ],
+  "selected": [
+   [
+    61,
+    false
+   ],
+   [
+    46,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 61,
+    "plies_to_end": 19,
+    "dP": -2,
+    "dN": 0,
+    "dB": 1,
+    "dR": 1,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.17500000000000002,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 46,
+    "plies_to_end": 34,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": -0.15000000000000002,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g144vxfj": {
+  "game_hash": 10723041568514520227,
+  "n_plies": 51,
+  "candidates": [
+   18,
+   19,
+   20,
+   21,
+   27,
+   28,
+   29,
+   30,
+   37,
+   38,
+   39,
+   40,
+   50
+  ],
+  "selected": [
+   [
+    18,
+    false
+   ],
+   [
+    37,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 18,
+    "plies_to_end": 33,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 37,
+    "plies_to_end": 14,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g145gwbc": {
+  "game_hash": 5671028266618912779,
+  "n_plies": 33,
+  "candidates": [
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "selected": [
+   [
+    27,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 27,
+    "plies_to_end": 6,
+    "dP": -1,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.65,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g146pyxq": {
+  "game_hash": 6929774325456035557,
+  "n_plies": 60,
+  "candidates": [
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   46,
+   47,
+   48,
+   55,
+   56,
+   57
+  ],
+  "selected": [
+   [
+    32,
+    false
+   ],
+   [
+    46,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 32,
+    "plies_to_end": 28,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.225,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 46,
+    "plies_to_end": 14,
+    "dP": 1,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.35000000000000003,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g147yqru": {
+  "game_hash": 17370873911052390938,
+  "n_plies": 66,
+  "candidates": [
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   57,
+   58,
+   59,
+   60,
+   61
+  ],
+  "selected": [
+   [
+    42,
+    false
+   ],
+   [
+    61,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 42,
+    "plies_to_end": 24,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.1,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 61,
+    "plies_to_end": 5,
+    "dP": 0,
+    "dN": 1,
+    "dB": 0,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.42500000000000004,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g148pqct": {
+  "game_hash": 901187020653624685,
+  "n_plies": 48,
+  "candidates": [
+   37,
+   38,
+   39
+  ],
+  "selected": [
+   [
+    39,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 39,
+    "plies_to_end": 9,
+    "dP": 2,
+    "dN": -1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.1,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g149jdij": {
+  "game_hash": 8486361941731622067,
+  "n_plies": 34,
+  "candidates": [
+   26,
+   27,
+   28
+  ],
+  "selected": [
+   [
+    27,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 27,
+    "plies_to_end": 7,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.17500000000000002,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g150hpbt": {
+  "game_hash": 6228685751093904236,
+  "n_plies": 68,
+  "candidates": [
+   16,
+   17,
+   38,
+   48,
+   49,
+   54,
+   56,
+   57,
+   59
+  ],
+  "selected": [
+   [
+    57,
+    false
+   ],
+   [
+    38,
+    false
+   ],
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 57,
+    "plies_to_end": 11,
+    "dP": -1,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -1.175,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 38,
+    "plies_to_end": 30,
+    "dP": 0,
+    "dN": -2,
+    "dB": 2,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 1,
+    "stm": 1,
+    "clock": -0.65,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 16,
+    "plies_to_end": 52,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.15000000000000002,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g151xtet": {
+  "game_hash": 8667970106646176165,
+  "n_plies": 65,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   28,
+   29,
+   30,
+   31,
+   37,
+   38,
+   39,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "selected": [
+   [
+    61,
+    false
+   ],
+   [
+    21,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 61,
+    "plies_to_end": 4,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 2.0500000000000003,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 21,
+    "plies_to_end": 44,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.17500000000000002,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g152tfbg": {
+  "game_hash": 13833922338827519427,
+  "n_plies": 38,
+  "candidates": [
+   16,
+   17,
+   18
+  ],
+  "selected": [
+   [
+    16,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 16,
+    "plies_to_end": 22,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g153qsbd": {
+  "game_hash": 16229714936235846879,
+  "n_plies": 57,
+  "candidates": [
+   16,
+   17,
+   23,
+   24,
+   25,
+   26,
+   32,
+   33,
+   34,
+   44,
+   45,
+   46,
+   47,
+   52,
+   53,
+   54
+  ],
+  "selected": [
+   [
+    53,
+    false
+   ],
+   [
+    23,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 53,
+    "plies_to_end": 4,
+    "dP": 0,
+    "dN": -1,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.6000000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 23,
+    "plies_to_end": 34,
+    "dP": 0,
+    "dN": -1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.125,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g154fbih": {
+  "game_hash": 16711742388700475261,
+  "n_plies": 17,
+  "candidates": [
+   16
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g155ynqc": {
+  "game_hash": 13758505369437092757,
+  "n_plies": 44,
+  "candidates": [
+   16
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g156eyve": {
+  "game_hash": 918546312569683111,
+  "n_plies": 89,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   40,
+   41,
+   42,
+   43,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   62,
+   63,
+   64,
+   65,
+   66,
+   72,
+   73,
+   74,
+   81,
+   83,
+   84,
+   86
+  ],
+  "selected": [
+   [
+    55,
+    false
+   ],
+   [
+    42,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 55,
+    "plies_to_end": 34,
+    "dP": -2,
+    "dN": 0,
+    "dB": 1,
+    "dR": -1,
+    "dQ": 1,
+    "BP": 1,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.5750000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 42,
+    "plies_to_end": 47,
+    "dP": -1,
+    "dN": 1,
+    "dB": 1,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 1,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.325,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g157vnfr": {
+  "game_hash": 15895002026871056372,
+  "n_plies": 126,
+  "candidates": [
+   30,
+   46,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   81,
+   82,
+   83,
+   89,
+   91,
+   93,
+   95,
+   97,
+   99,
+   101,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   117,
+   119,
+   121,
+   123,
+   125
+  ],
+  "selected": [
+   [
+    117,
+    false
+   ],
+   [
+    99,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 117,
+    "plies_to_end": 9,
+    "dP": 0,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -0.525,
+    "promoted": true,
+    "anchor": false
+   },
+   {
+    "ply": 99,
+    "plies_to_end": 27,
+    "dP": 0,
+    "dN": 0,
+    "dB": 1,
+    "dR": 0,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -0.15000000000000002,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "g158iycq": {
+  "game_hash": 16093346474214244374,
+  "n_plies": 111,
+  "candidates": [
+   16,
+   22,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   38,
+   51,
+   65,
+   66,
+   72,
+   77,
+   78,
+   80,
+   85,
+   91,
+   92,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   109,
+   110
+  ],
+  "selected": [
+   [
+    103,
+    false
+   ],
+   [
+    38,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 103,
+    "plies_to_end": 8,
+    "dP": 5,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 1,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 0.375,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 38,
+    "plies_to_end": 73,
+    "dP": 0,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g159ajib": {
+  "game_hash": 5688520487585215825,
+  "n_plies": 39,
+  "candidates": [
+   19,
+   20,
+   21,
+   22,
+   23,
+   35
+  ],
+  "selected": [
+   [
+    22,
+    false
+   ],
+   [
+    35,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 22,
+    "plies_to_end": 17,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 35,
+    "plies_to_end": 4,
+    "dP": -2,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.125,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g160mzbx": {
+  "game_hash": 17268677689537738797,
+  "n_plies": 116,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   38,
+   46,
+   68,
+   69,
+   70,
+   71,
+   77,
+   85,
+   87,
+   89,
+   91,
+   97,
+   98,
+   99,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111
+  ],
+  "selected": [
+   [
+    87,
+    false
+   ],
+   [
+    46,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 87,
+    "plies_to_end": 29,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": -1,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -1.55,
+    "promoted": true,
+    "anchor": false
+   },
+   {
+    "ply": 46,
+    "plies_to_end": 70,
+    "dP": -1,
+    "dN": -2,
+    "dB": 1,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": -2.225,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g161jacv": {
+  "game_hash": 16418616555630264705,
+  "n_plies": 69,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   27,
+   28,
+   29,
+   35,
+   36,
+   50,
+   51,
+   53,
+   54,
+   55,
+   57,
+   58,
+   59,
+   61,
+   63,
+   64,
+   65,
+   67
+  ],
+  "selected": [
+   [
+    51,
+    false
+   ],
+   [
+    65,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 51,
+    "plies_to_end": 18,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 1,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": 0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 65,
+    "plies_to_end": 4,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 1,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": 0.125,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g162ctrq": {
+  "game_hash": 7979394329651699215,
+  "n_plies": 53,
+  "candidates": [
+   16,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   52
+  ],
+  "selected": [
+   [
+    31,
+    false
+   ],
+   [
+    52,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 31,
+    "plies_to_end": 22,
+    "dP": 1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 1,
+    "stm": 0,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 52,
+    "plies_to_end": 1,
+    "dP": 1,
+    "dN": 0,
+    "dB": -1,
+    "dR": 1,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g163zxsf": {
+  "game_hash": 5815168219959918067,
+  "n_plies": 61,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   46,
+   57,
+   58
+  ],
+  "selected": [
+   [
+    18,
+    false
+   ],
+   [
+    35,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 18,
+    "plies_to_end": 43,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 35,
+    "plies_to_end": 26,
+    "dP": 1,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.1,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g164jacn": {
+  "game_hash": 15824371987378165180,
+  "n_plies": 48,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27
+  ],
+  "selected": [
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 16,
+    "plies_to_end": 32,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g165vjrs": {
+  "game_hash": 449920610373713582,
+  "n_plies": 37,
+  "candidates": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   31,
+   32
+  ],
+  "selected": [
+   [
+    31,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 31,
+    "plies_to_end": 6,
+    "dP": 1,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g166jwjg": {
+  "game_hash": 17739041428733847937,
+  "n_plies": 48,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   46,
+   47
+  ],
+  "selected": [
+   [
+    39,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 39,
+    "plies_to_end": 9,
+    "dP": 1,
+    "dN": 1,
+    "dB": -2,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.125,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g167sknn": {
+  "game_hash": 11436464011378004095,
+  "n_plies": 53,
+  "candidates": [
+   16,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28
+  ],
+  "selected": [
+   [
+    27,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 27,
+    "plies_to_end": 26,
+    "dP": 0,
+    "dN": 2,
+    "dB": -2,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g168virr": {
+  "game_hash": 17785871075363031774,
+  "n_plies": 38,
+  "candidates": [
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g169dvvx": {
+  "game_hash": 3267326158893582951,
+  "n_plies": 50,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g170qaag": {
+  "game_hash": 13095868527441066406,
+  "n_plies": 56,
+  "candidates": [
+   19,
+   21,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   54,
+   55
+  ],
+  "selected": [
+   [
+    19,
+    false
+   ],
+   [
+    55,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 19,
+    "plies_to_end": 37,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.07500000000000001,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 55,
+    "plies_to_end": 1,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -0.2,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g171kxgt": {
+  "game_hash": 18225490539728875687,
+  "n_plies": 105,
+  "candidates": [
+   16,
+   17,
+   18,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   50,
+   51,
+   52,
+   54,
+   55,
+   56,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   68,
+   69,
+   70,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   83,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   93,
+   94,
+   99,
+   101
+  ],
+  "selected": [
+   [
+    76,
+    false
+   ],
+   [
+    62,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 76,
+    "plies_to_end": 29,
+    "dP": 2,
+    "dN": -1,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 62,
+    "plies_to_end": 43,
+    "dP": 1,
+    "dN": -1,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g172ubrg": {
+  "game_hash": 4931314968728348285,
+  "n_plies": 97,
+  "candidates": [
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   56,
+   57,
+   58,
+   59,
+   60,
+   69,
+   70,
+   71,
+   72,
+   77,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   89,
+   90,
+   92,
+   93
+  ],
+  "selected": [
+   [
+    59,
+    false
+   ],
+   [
+    79,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 59,
+    "plies_to_end": 38,
+    "dP": -1,
+    "dN": -1,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.45,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 79,
+    "plies_to_end": 18,
+    "dP": 1,
+    "dN": -1,
+    "dB": 0,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 1.5,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g173bthe": {
+  "game_hash": 10214119247853250151,
+  "n_plies": 26,
+  "candidates": [
+   23,
+   24,
+   25
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "g174djjs": {
+  "game_hash": 13648715235075797260,
+  "n_plies": 44,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   28,
+   29,
+   36,
+   37
+  ],
+  "selected": [
+   [
+    16,
+    false
+   ],
+   [
+    36,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 16,
+    "plies_to_end": 28,
+    "dP": -1,
+    "dN": -1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.25,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 36,
+    "plies_to_end": 8,
+    "dP": -2,
+    "dN": -1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.30000000000000004,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g175jeye": {
+  "game_hash": 7487945537758890781,
+  "n_plies": 62,
+  "candidates": [
+   16,
+   17,
+   18,
+   30,
+   31,
+   32,
+   40,
+   41,
+   48,
+   49
+  ],
+  "selected": [
+   [
+    30,
+    false
+   ],
+   [
+    49,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 30,
+    "plies_to_end": 32,
+    "dP": 1,
+    "dN": 0,
+    "dB": -2,
+    "dR": 1,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.05,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 49,
+    "plies_to_end": 13,
+    "dP": -1,
+    "dN": -1,
+    "dB": -1,
+    "dR": 1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": -0.125,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g176dbhc": {
+  "game_hash": 7497159124814894886,
+  "n_plies": 31,
+  "candidates": [],
+  "selected": [],
+  "rows": []
+ },
+ "g177vwvt": {
+  "game_hash": 12098422322377167268,
+  "n_plies": 93,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   35,
+   45,
+   46,
+   47,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   83,
+   84,
+   85,
+   86,
+   91,
+   92
+  ],
+  "selected": [
+   [
+    73,
+    false
+   ],
+   [
+    86,
+    false
+   ],
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 73,
+    "plies_to_end": 20,
+    "dP": 2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": -0.1,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 86,
+    "plies_to_end": 7,
+    "dP": 2,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": -0.1,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 16,
+    "plies_to_end": 77,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g178nzas": {
+  "game_hash": 4045496830669655696,
+  "n_plies": 50,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   44,
+   45
+  ],
+  "selected": [
+   [
+    45,
+    false
+   ],
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 45,
+    "plies_to_end": 5,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.45,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 16,
+    "plies_to_end": 34,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g179xvwt": {
+  "game_hash": 12439101158826085812,
+  "n_plies": 114,
+  "candidates": [
+   18,
+   19,
+   20,
+   21,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   68,
+   69,
+   70,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113
+  ],
+  "selected": [
+   [
+    18,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 18,
+    "plies_to_end": 96,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.07500000000000001,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "g180rnhs": {
+  "game_hash": 10939424379577392165,
+  "n_plies": 88,
+  "candidates": [
+   17,
+   18,
+   19,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   41,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   60,
+   61,
+   62,
+   73,
+   87
+  ],
+  "selected": [
+   [
+    73,
+    false
+   ],
+   [
+    51,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 73,
+    "plies_to_end": 15,
+    "dP": -1,
+    "dN": 1,
+    "dB": 0,
+    "dR": -1,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 2,
+    "stm": 0,
+    "clock": 1.875,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 51,
+    "plies_to_end": 37,
+    "dP": 0,
+    "dN": 1,
+    "dB": 1,
+    "dR": -1,
+    "dQ": -1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 0,
+    "clock": 1.2000000000000002,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g181rjag": {
+  "game_hash": 3727894010964099134,
+  "n_plies": 65,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   44,
+   52,
+   57,
+   59
+  ],
+  "selected": [
+   [
+    29,
+    false
+   ],
+   [
+    44,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 29,
+    "plies_to_end": 36,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 1,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 44,
+    "plies_to_end": 21,
+    "dP": -1,
+    "dN": 2,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 1,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   }
+  ]
+ },
+ "g182afwy": {
+  "game_hash": 3779407422345868445,
+  "n_plies": 113,
+  "candidates": [
+   19,
+   20,
+   21,
+   29,
+   35,
+   37,
+   44,
+   45,
+   46,
+   47,
+   48,
+   56,
+   66,
+   82,
+   84,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   106,
+   108,
+   110,
+   112
+  ],
+  "selected": [
+   [
+    48,
+    false
+   ],
+   [
+    84,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 48,
+    "plies_to_end": 65,
+    "dP": 1,
+    "dN": 0,
+    "dB": 0,
+    "dR": -1,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 1,
+    "stm": 1,
+    "clock": -1.375,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 84,
+    "plies_to_end": 29,
+    "dP": -1,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 1,
+    "BP": 0,
+    "phase": 2,
+    "stm": 1,
+    "clock": -2.225,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "g183vwbu": {
+  "game_hash": 3405211894556392056,
+  "n_plies": 84,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   34,
+   35,
+   36,
+   38,
+   39,
+   40,
+   41,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   61,
+   72,
+   73,
+   79
+  ],
+  "selected": [
+   [
+    24,
+    false
+   ],
+   [
+    39,
+    false
+   ],
+   [
+    51,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 24,
+    "plies_to_end": 60,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.0,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 39,
+    "plies_to_end": 45,
+    "dP": 0,
+    "dN": 1,
+    "dB": -1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": false
+   },
+   {
+    "ply": 51,
+    "plies_to_end": 33,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": -0.025,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "crft01aa": {
+  "game_hash": 9615587070662848958,
+  "n_plies": 4,
+  "candidates": [],
+  "selected": [],
+  "rows": []
+ },
+ "crft02ab": {
+  "game_hash": 18092401724944142960,
+  "n_plies": 24,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "selected": [
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 16,
+    "plies_to_end": 8,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": -0.7250000000000001,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "crft03aa": {
+  "game_hash": 7279286049701085378,
+  "n_plies": 23,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "crft04aa": {
+  "game_hash": 12460108178328340165,
+  "n_plies": 30,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "crft05aa": {
+  "game_hash": 11941922845600930273,
+  "n_plies": 32,
+  "candidates": [
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "selected": [
+   [
+    20,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 20,
+    "plies_to_end": 12,
+    "dP": 0,
+    "dN": 1,
+    "dB": 1,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "crft06aa": {
+  "game_hash": 14424540532651343510,
+  "n_plies": 22,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "selected": [
+   [
+    21,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 21,
+    "plies_to_end": 1,
+    "dP": 1,
+    "dN": 2,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.025,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "crft07aa": {
+  "game_hash": 4353250271906695132,
+  "n_plies": 24,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "selected": [
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 16,
+    "plies_to_end": 8,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": null,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "crft08ab": {
+  "game_hash": 10457838504215317819,
+  "n_plies": 24,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "crft09aa": {
+  "game_hash": 8446592302709917141,
+  "n_plies": 26,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "crft10aa": {
+  "game_hash": 4605138585984038218,
+  "n_plies": 40,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "crft11aa": {
+  "game_hash": 3056291829885181767,
+  "n_plies": 22,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "selected": [
+   [
+    16,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 16,
+    "plies_to_end": 6,
+    "dP": 1,
+    "dN": 1,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 1,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "crft12aa": {
+  "game_hash": 6474558907980952867,
+  "n_plies": 28,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27
+  ],
+  "selected": [
+   [
+    27,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 27,
+    "plies_to_end": 1,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": -2,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.025,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "crft13aa": {
+  "game_hash": 16683519461814335312,
+  "n_plies": 28,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27
+  ],
+  "selected": [
+   [
+    16,
+    true
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 16,
+    "plies_to_end": 12,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": 0,
+    "phase": 0,
+    "stm": 1,
+    "clock": 0.025,
+    "promoted": false,
+    "anchor": true
+   }
+  ]
+ },
+ "crft14aa": {
+  "game_hash": 13386455207006332033,
+  "n_plies": 28,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27
+  ],
+  "selected": [],
+  "rows": []
+ },
+ "crft16aa": {
+  "game_hash": 11904714135758006027,
+  "n_plies": 32,
+  "candidates": [
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "selected": [
+   [
+    23,
+    false
+   ]
+  ],
+  "rows": [
+   {
+    "ply": 23,
+    "plies_to_end": 9,
+    "dP": 0,
+    "dN": 0,
+    "dB": 0,
+    "dR": 0,
+    "dQ": 0,
+    "BP": -1,
+    "phase": 0,
+    "stm": 0,
+    "clock": 0.025,
+    "promoted": true,
+    "anchor": false
+   }
+  ]
+ },
+ "crft15aa": {
+  "game_hash": 10058991191416807133,
+  "n_plies": 60,
+  "candidates": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59
+  ],
+  "selected": [],
+  "rows": []
+ }
+}

@@ -1,0 +1,223 @@
+"""Tests for piecevalue.findings (synthetic templates and reports only)."""
+
+import hashlib
+import json
+
+import pytest
+
+from piecevalue import findings as F
+
+REPORT = {
+    "a": {"neg": -0.6349, "tiny": -0.0001, "n": 250000, "nf": 2.5, "w": 3.0, "p": 0.014,
+          "ci": {"lo": -0.7, "hi": -0.54}, "noci": {"available": False, "lo": None, "hi": None},
+          "nul": None, "s": "text", "b": True, "d.ot": 7, "lst": [10, {"x": 5}, 30], "zero": 0},
+    "2025-09": {"0": {"v": 1.5}},
+    "inputs": {"manifests": {"2025-09.jsonl": "abc"}},
+    "holdout_comparison": {"x": 1},
+}
+CHECK = {"coverage": {"matched": 12}, "checker_changes": [1, 2, 3], "holdout_comparison": 1}
+
+
+@pytest.fixture
+def env(tmp_path):
+    (tmp_path / "report.json").write_text(json.dumps(REPORT))
+    rsha = hashlib.sha256((tmp_path / "report.json").read_bytes()).hexdigest()
+    (tmp_path / "check.json").write_text(json.dumps({**CHECK, "report_sha256": rsha}))
+
+    def run(template, cmd="build", extra=(), check=True):
+        (tmp_path / "t.md").write_text(template)
+        argv = [cmd, "--template", str(tmp_path / "t.md"), "--report", str(tmp_path / "report.json"),
+                "--out", str(tmp_path / "out.md")]
+        if check:
+            argv += ["--check", str(tmp_path / "check.json")]
+        else:
+            argv += ["--check", str(tmp_path / "nocheck.json")]
+        return F.main(argv + list(extra))
+
+    run.dir = tmp_path
+    run.out = lambda: (tmp_path / "out.md").read_text()
+    return run
+
+
+def body(env, template):
+    assert env(template) == 0
+    return env.out().split("\n\n", 1)[1]
+
+
+@pytest.mark.parametrize("v,fmt,want", [
+    (-0.6349, "2", "-0.63"), (-0.0001, "2", "0.00"), (250000, "int", "250,000"),
+    (3.0, "int", "3"), (0.047, "pct1", "4.7%"), (0.047, "pct0", "5%"),
+    (0.0001, "p:1000", "< 0.002"), (0.0001, "p:200", "< 0.01"),
+    (0.002, "p:1000", "= 0.002"), (0.01, "p:200", "= 0.010"), (0.014, "p:1000", "= 0.014"),
+    ("x", "str", "x"), (True, "bool", "yes"), (False, "bool", "no"),
+    (-2, "sign", "negative"), (2, "sign", "positive"), (0, "sign", "zero"),
+    ([1, 2], "len", "2"), ({"a": 1}, "len", "1"), (list(range(1234)), "len", "1,234"),
+])
+def test_formats(v, fmt, want):
+    assert F.fmt_value(v, fmt) == want
+
+
+@pytest.mark.parametrize("v,fmt", [
+    (2.5, "int"), ("s", "2"), ({}, "2"), ([], "2"), (None, "2"), (True, "2"), (True, "int"),
+    (1, "str"), (1, "bool"), ("s", "sign"), (5, "len"), ("abc", "len"), (None, "len"),
+    (1, "7"), (1, "nope"), ("s", "p:1000"),
+])
+def test_format_errors(v, fmt):
+    with pytest.raises(F.FindingsError):
+        F.fmt_value(v, fmt)
+
+
+def test_paths_and_forms(env):
+    t = ("{{ a.neg | 2 }} {{a.n|int}} {{ ci: a.ci | 2 }} {{a[\"d.ot\"]|int}} {{ a.lst[0] | int }}\n"
+         "{{a.lst[1].x|int}} {{2025-09.0.v|1}} {{check:coverage.matched|int}} "
+         "{{inputs.manifests[\"2025-09.jsonl\"]|str}} {{check:checker_changes|len}} {{a.p|p:1000}}\n")
+    assert body(env, t) == "-0.63 250,000 [-0.70, -0.54] 7 10\n5 1.5 12 abc 3 = 0.014\n"
+
+
+def test_hashes_and_template(env):
+    rep = hashlib.sha256((env.dir / "report.json").read_bytes()).hexdigest()
+    chk = hashlib.sha256((env.dir / "check.json").read_bytes()).hexdigest()
+    assert body(env, "{{@report_sha256}} {{ @check_sha256 }} {{@template}}\n").startswith(f"{rep} {chk} ")
+
+
+@pytest.mark.parametrize("ph", [
+    "{{ holdout_comparison.x | 0 }}", "{{ check:holdout_comparison | 0 }}", "{{ nope | 0 }}",
+    "{{ a.lst[9] | 0 }}", "{{ a.lst.x | 0 }}", "{{ a.nul | 0 }}", "{{ a.s | 2 }}", "{{ a.n }}",
+    "{{ ci: a.noci | 2 }}", "{{ ci: a.n | 2 }}", "{{ a.nf | int }}", "{{ check:checker_changes | int }}",
+    "{{ a.n | zzz }}", "{{ @bogus }}",
+])
+def test_placeholder_errors(env, ph, capsys):
+    assert env(f"x\n{ph}\n") == 1
+    err = capsys.readouterr().err
+    assert "line 2" in err and ph.strip("{} ").split("|")[0].strip()[:6] in err
+    assert not (env.dir / "out.md").exists()
+
+
+@pytest.mark.parametrize("t", ["a {{ a.n | int \n", "a }} b\n", "{{ {{ a.n|int }}\n"])
+def test_unbalanced(env, t, capsys):
+    assert env(t) == 1 and "unbalanced" in capsys.readouterr().err
+    assert not (env.dir / "out.md").exists()
+
+
+def test_errors_aggregated(env, capsys):
+    assert env("{{ nope | 0 }}\nok {{ a.n | int }}\n\n{{ a.s | 2 }}\n") == 1
+    err = capsys.readouterr().err
+    assert "line 1" in err and "line 4" in err and "2 error(s)" in err
+
+
+def test_no_partial_output_keeps_old_file(env):
+    assert env("{{ a.n | int }}\n") == 0
+    old = env.out()
+    assert env("{{ nope | int }}\n") == 1
+    assert env.out() == old
+
+
+def test_header_and_determinism(env):
+    assert env("hi\n\n\n") == 0
+    first = env.out()
+    rep = hashlib.sha256((env.dir / "report.json").read_bytes()).hexdigest()
+    chk = hashlib.sha256((env.dir / "check.json").read_bytes()).hexdigest()
+    head, rest = first.split("\n\n", 1)
+    assert head.startswith("<!-- Generated by python -m piecevalue.findings build from ")
+    assert f"(sha256 {rep})" in head and f"(sha256 {chk})" in head and head.endswith("Do not edit by hand. -->")
+    assert rest == "hi\n" and first.endswith("\n") and not first.endswith("\n\n")
+    assert env("hi\n\n\n") == 0 and env.out() == first
+
+
+def test_header_omits_missing_check(env):
+    assert env("hi\n", check=False) == 0
+    assert "check.json" not in env.out().split("\n")[0]
+    assert env("{{ check:coverage.matched | int }}\n", check=False) == 1
+
+
+def test_check_subcommand(env, capsys):
+    assert env("{{ a.n | int }}\n", "check") == 1  # output missing
+    assert env("{{ a.n | int }}\n") == 0
+    assert env("{{ a.n | int }}\n", "check") == 0
+    capsys.readouterr()
+    assert env("{{ a.w | int }} changed\n", "check") == 1
+    assert "---" in capsys.readouterr().err
+
+
+def test_paths_subcommand(env, capsys):
+    assert env("x\n{{ a.n | int }}\n", "paths") == 0
+    assert "2\ta.n | int\t250000" in capsys.readouterr().out
+
+
+def test_real_findings_current():
+    if not ((F.ROOT / "docs/findings.template.md").exists() and (F.ROOT / "docs/findings.md").exists()):
+        pytest.skip("findings template or output not present")
+    assert F.main(["check"]) == 0
+
+
+@pytest.mark.parametrize("v,fmt", [
+    (float("nan"), "2"), (float("inf"), "int"), (float("-inf"), "pct1"), (float("nan"), "p:1000"),
+    (float("inf"), "sign"), (2.0**60, "int"), (1.5, "p:1000"), (-0.1, "p:1000"), (0.5, "p:3"),
+])
+def test_nonfinite_and_range_errors(v, fmt):
+    with pytest.raises(F.FindingsError):
+        F.fmt_value(v, fmt)
+
+
+def test_p_small_value_not_zero():
+    assert F.fmt_value(0.0003, "p:10000") == "= 0.0003"
+    assert F.fmt_value(0.0001, "p:10000") == "< 0.0002"
+    assert F.fmt_value(0.0, "p:1") == "< 2"
+
+
+def test_nonfinite_in_template_aggregated(env, capsys):
+    (env.dir / "report.json").write_text('{"x": NaN, "y": Infinity, "z": {"lo": 2, "hi": 1}}')
+    assert env("{{ x | p:1000 }}\n{{ y | int }}\n{{ ci: z | 2 }}\n") == 1
+    err = capsys.readouterr().err
+    assert "line 1" in err and "line 2" in err and "line 3" in err and "3 error(s)" in err
+
+
+@pytest.mark.parametrize("ph", ["{{ a.lst.[0] | int }}", "{{ a.[0] | int }}", "{{ 2025-09[0] | int }}",
+                                "{{ a.n | int }}}", "{{ a.s | str }}"])
+def test_path_and_brace_nits(env, ph):
+    if ph == "{{ a.s | str }}":
+        (env.dir / "report.json").write_text('{"a": {"s": "}}"}}')
+    assert env(ph + "\n") == 1
+
+
+def test_template_hash_in_header_and_single_read(env):
+    assert env("hi\n") == 0
+    head = env.out().split("\n")[0]
+    tsha = hashlib.sha256((env.dir / "t.md").read_bytes()).hexdigest()
+    assert f"(sha256 {tsha})" in head
+
+
+def test_check_missing_output_message(env, capsys):
+    assert env("hi\n", "check") == 1
+    assert "out.md is missing" in capsys.readouterr().err
+
+
+def test_paths_broken_pipe(env, monkeypatch):
+    import io
+
+    class Boom(io.StringIO):
+        def write(self, s):
+            raise BrokenPipeError
+
+        def fileno(self):
+            return 1
+
+    monkeypatch.setattr("sys.stdout", Boom())
+    monkeypatch.setattr(F.os, "dup2", lambda *a: None)
+    monkeypatch.setattr(F.os, "open", lambda *a: 0)
+    assert env("{{ a.n | int }}\n", "paths") == 0
+
+
+@pytest.mark.parametrize("ph", ["{{ check:coverage.matched | int }}", "{{ @check_sha256 }}"])
+def test_check_must_match_report(env, ph, capsys):
+    assert env(ph + "\n") == 0
+    chk = json.loads((env.dir / "check.json").read_text())
+    chk["report_sha256"] = "0" * 64
+    (env.dir / "check.json").write_text(json.dumps(chk))
+    assert env(ph + "\n") == 1
+    assert "different report.json" in capsys.readouterr().err
+    del chk["report_sha256"]
+    (env.dir / "check.json").write_text(json.dumps(chk))
+    assert env(ph + "\n") == 1
+    assert "different report.json" in capsys.readouterr().err
+    assert env("no check refs {{ a.n | int }}\n") == 0

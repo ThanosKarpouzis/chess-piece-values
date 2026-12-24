@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Chess piece values by rating"
+type: dataset
+authors:
+  - family-names: Karpouzis
+    given-names: Thanos
+version: 1.0.0
+license:
+  - GPL-3.0-only
+  - CC0-1.0
+  - CC-BY-4.0

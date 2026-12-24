@@ -1,0 +1,3686 @@
+{
+  "allow_dirty": false,
+  "bands": [
+    {
+      "I2": 0.0,
+      "Q": 32.23580289130857,
+      "band": 0,
+      "df": 36,
+      "flag": false,
+      "groups": [
+        {
+          "B_P": 0.2176308852246341,
+          "date_first": "2024-09-20T08:00:50+00:00",
+          "date_last": "2024-09-20T22:00:10+00:00",
+          "error": null,
+          "games": 6521,
+          "games_in_files": 6521,
+          "iterations": 6,
+          "positions": 8989,
+          "se": 0.02195173166082474,
+          "seconds": 0.3,
+          "shards": [
+            236,
+            244
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.17460726348263525,
+          "date_first": "2024-09-02T01:39:28+00:00",
+          "date_last": "2024-09-03T12:56:16+00:00",
+          "error": null,
+          "games": 6639,
+          "games_in_files": 6639,
+          "iterations": 6,
+          "positions": 8950,
+          "se": 0.02192604388610472,
+          "seconds": 0.28,
+          "shards": [
+            30,
+            13
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.1984344679546318,
+          "date_first": "2024-09-19T18:08:35+00:00",
+          "date_last": "2024-09-27T07:06:53+00:00",
+          "error": null,
+          "games": 6646,
+          "games_in_files": 6646,
+          "iterations": 6,
+          "positions": 9280,
+          "se": 0.021028747708674078,
+          "seconds": 0.37,
+          "shards": [
+            230,
+            323
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.21349242398472437,
+          "date_first": "2024-09-05T13:24:50+00:00",
+          "date_last": "2024-09-09T17:13:23+00:00",
+          "error": null,
+          "games": 6916,
+          "games_in_files": 6916,
+          "iterations": 6,
+          "positions": 9411,
+          "se": 0.021717464897800496,
+          "seconds": 0.3,
+          "shards": [
+            109,
+            57
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.20541110182152553,
+          "date_first": "2024-09-09T05:57:08+00:00",
+          "date_last": "2024-09-26T12:16:44+00:00",
+          "error": null,
+          "games": 6807,
+          "games_in_files": 6807,
+          "iterations": 6,
+          "positions": 9300,
+          "se": 0.021511079780753027,
+          "seconds": 0.29,
+          "shards": [
+            103,
+            313
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.1905537070479028,
+          "date_first": "2024-09-22T19:18:54+00:00",
+          "date_last": "2024-09-26T15:03:59+00:00",
+          "error": null,
+          "games": 6780,
+          "games_in_files": 6780,
+          "iterations": 6,
+          "positions": 9426,
+          "se": 0.021613390674544104,
+          "seconds": 0.29,
+          "shards": [
+            268,
+            315
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.17447107725278468,
+          "date_first": "2024-09-10T08:18:27+00:00",
+          "date_last": "2024-09-22T10:43:17+00:00",
+          "error": null,
+          "games": 6888,
+          "games_in_files": 6888,
+          "iterations": 6,
+          "positions": 9272,
+          "se": 0.02214052675340634,
+          "seconds": 0.28,
+          "shards": [
+            117,
+            261
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.1766121511437012,
+          "date_first": "2024-09-14T18:29:19+00:00",
+          "date_last": "2024-09-15T19:30:51+00:00",
+          "error": null,
+          "games": 6397,
+          "games_in_files": 6397,
+          "iterations": 6,
+          "positions": 8971,
+          "se": 0.021388024797604266,
+          "seconds": 0.27,
+          "shards": [
+            168,
+            180
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.15426185424909172,
+          "date_first": "2024-09-06T16:31:14+00:00",
+          "date_last": "2024-09-08T01:59:06+00:00",
+          "error": null,
+          "games": 6658,
+          "games_in_files": 6658,
+          "iterations": 6,
+          "positions": 9163,
+          "se": 0.021130082727344908,
+          "seconds": 0.25,
+          "shards": [
+            88,
+            72
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.1807798047700394,
+          "date_first": "2024-09-22T22:57:33+00:00",
+          "date_last": "2024-09-25T10:12:44+00:00",
+          "error": null,
+          "games": 6451,
+          "games_in_files": 6451,
+          "iterations": 6,
+          "positions": 8892,
+          "se": 0.022142309688913325,
+          "seconds": 0.24,
+          "shards": [
+            270,
+            299
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.17147076128076602,
+          "date_first": "2024-09-04T05:44:58+00:00",
+          "date_last": "2024-09-28T18:43:47+00:00",
+          "error": null,
+          "games": 6629,
+          "games_in_files": 6629,
+          "iterations": 6,
+          "positions": 9011,
+          "se": 0.02232819606893195,
+          "seconds": 0.24,
+          "shards": [
+            40,
+            343
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.18943517129199475,
+          "date_first": "2024-09-06T08:59:44+00:00",
+          "date_last": "2024-09-07T08:16:27+00:00",
+          "error": null,
+          "games": 6902,
+          "games_in_files": 6902,
+          "iterations": 6,
+          "positions": 9298,
+          "se": 0.021086238126963756,
+          "seconds": 0.26,
+          "shards": [
+            67,
+            78
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.16730263564005537,
+          "date_first": "2024-09-03T15:39:44+00:00",
+          "date_last": "2024-09-08T14:15:57+00:00",
+          "error": null,
+          "games": 6874,
+          "games_in_files": 6874,
+          "iterations": 6,
+          "positions": 9393,
+          "se": 0.021044365503142343,
+          "seconds": 0.25,
+          "shards": [
+            33,
+            94
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.1743672882992397,
+          "date_first": "2024-09-16T02:45:32+00:00",
+          "date_last": "2024-09-25T17:20:58+00:00",
+          "error": null,
+          "games": 6621,
+          "games_in_files": 6621,
+          "iterations": 6,
+          "positions": 9189,
+          "se": 0.021687300932526025,
+          "seconds": 0.23,
+          "shards": [
+            184,
+            304
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.19308651628361165,
+          "date_first": "2024-09-25T05:59:19+00:00",
+          "date_last": "2024-09-29T16:43:55+00:00",
+          "error": null,
+          "games": 6978,
+          "games_in_files": 6978,
+          "iterations": 6,
+          "positions": 9485,
+          "se": 0.021729124646741406,
+          "seconds": 0.26,
+          "shards": [
+            354,
+            298
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.17313627388479452,
+          "date_first": "2024-09-20T02:30:44+00:00",
+          "date_last": "2024-09-22T12:21:55+00:00",
+          "error": null,
+          "games": 6783,
+          "games_in_files": 6783,
+          "iterations": 6,
+          "positions": 9094,
+          "se": 0.021275392776029307,
+          "seconds": 0.24,
+          "shards": [
+            262,
+            234
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.1961483560071687,
+          "date_first": "2024-09-07T11:51:12+00:00",
+          "date_last": "2024-09-23T14:31:27+00:00",
+          "error": null,
+          "games": 6955,
+          "games_in_files": 6955,
+          "iterations": 6,
+          "positions": 9450,
+          "se": 0.021611622147461287,
+          "seconds": 0.23,
+          "shards": [
+            81,
+            276
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.19212175095652306,
+          "date_first": "2024-09-03T23:24:47+00:00",
+          "date_last": "2024-09-17T03:49:28+00:00",
+          "error": null,
+          "games": 6536,
+          "games_in_files": 6536,
+          "iterations": 6,
+          "positions": 8855,
+          "se": 0.021290453345193312,
+          "seconds": 0.23,
+          "shards": [
+            196,
+            38
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.1546916272739103,
+          "date_first": "2024-09-02T07:40:52+00:00",
+          "date_last": "2024-09-17T06:37:13+00:00",
+          "error": null,
+          "games": 6485,
+          "games_in_files": 6485,
+          "iterations": 6,
+          "positions": 8832,
+          "se": 0.02214340566986893,
+          "seconds": 0.22,
+          "shards": [
+            197,
+            15
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.1812923371229102,
+          "date_first": "2024-09-01T13:35:24+00:00",
+          "date_last": "2024-09-09T19:51:32+00:00",
+          "error": null,
+          "games": 6610,
+          "games_in_files": 6610,
+          "iterations": 6,
+          "positions": 9257,
+          "se": 0.021557142582288292,
+          "seconds": 0.23,
+          "shards": [
+            6,
+            111
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2118817672896442,
+          "date_first": "2024-09-10T16:02:14+00:00",
+          "date_last": "2024-09-13T16:03:19+00:00",
+          "error": null,
+          "games": 7129,
+          "games_in_files": 7129,
+          "iterations": 6,
+          "positions": 9823,
+          "se": 0.021630243823765848,
+          "seconds": 0.23,
+          "shards": [
+            153,
+            122
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.16410966360396279,
+          "date_first": "2024-09-25T18:40:37+00:00",
+          "date_last": "2024-09-27T01:05:14+00:00",
+          "error": null,
+          "games": 6680,
+          "games_in_files": 6680,
+          "iterations": 6,
+          "positions": 9381,
+          "se": 0.020941366444147996,
+          "seconds": 0.26,
+          "shards": [
+            321,
+            306
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.16191448069505202,
+          "date_first": "2024-09-04T17:08:06+00:00",
+          "date_last": "2024-09-07T19:11:07+00:00",
+          "error": null,
+          "games": 6666,
+          "games_in_files": 6666,
+          "iterations": 6,
+          "positions": 9167,
+          "se": 0.02117446743475957,
+          "seconds": 0.23,
+          "shards": [
+            47,
+            85
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.1607335199240943,
+          "date_first": "2024-09-16T21:51:25+00:00",
+          "date_last": "2024-09-18T04:55:22+00:00",
+          "error": null,
+          "games": 6217,
+          "games_in_files": 6217,
+          "iterations": 6,
+          "positions": 8658,
+          "se": 0.021935944968548334,
+          "seconds": 0.24,
+          "shards": [
+            209,
+            195
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.23660845223280294,
+          "date_first": "2024-09-11T13:46:26+00:00",
+          "date_last": "2024-09-24T23:35:29+00:00",
+          "error": null,
+          "games": 6852,
+          "games_in_files": 6852,
+          "iterations": 6,
+          "positions": 9444,
+          "se": 0.021080682897488965,
+          "seconds": 0.26,
+          "shards": [
+            295,
+            133
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.18091031879206737,
+          "date_first": "2024-09-08T16:54:22+00:00",
+          "date_last": "2024-09-12T07:22:22+00:00",
+          "error": null,
+          "games": 6727,
+          "games_in_files": 6727,
+          "iterations": 6,
+          "positions": 9239,
+          "se": 0.02162971171504088,
+          "seconds": 0.22,
+          "shards": [
+            141,
+            97
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.16344646441907965,
+          "date_first": "2024-09-06T13:45:16+00:00",
+          "date_last": "2024-09-30T13:21:49+00:00",
+          "error": null,
+          "games": 6991,
+          "games_in_files": 6991,
+          "iterations": 6,
+          "positions": 9487,
+          "se": 0.02142870300652271,
+          "seconds": 0.25,
+          "shards": [
+            364,
+            70
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.20098555979888943,
+          "date_first": "2024-09-09T14:39:12+00:00",
+          "date_last": "2024-09-13T17:25:57+00:00",
+          "error": null,
+          "games": 6961,
+          "games_in_files": 6961,
+          "iterations": 6,
+          "positions": 9568,
+          "se": 0.021226246795857415,
+          "seconds": 0.24,
+          "shards": [
+            154,
+            108
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.17813716392177206,
+          "date_first": "2024-09-09T17:13:20+00:00",
+          "date_last": "2024-09-15T23:24:29+00:00",
+          "error": null,
+          "games": 6549,
+          "games_in_files": 6549,
+          "iterations": 6,
+          "positions": 9302,
+          "se": 0.021399476124534203,
+          "seconds": 0.25,
+          "shards": [
+            182,
+            110
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.16433091997602123,
+          "date_first": "2024-09-14T12:34:41+00:00",
+          "date_last": "2024-09-18T15:45:38+00:00",
+          "error": null,
+          "games": 7225,
+          "games_in_files": 7225,
+          "iterations": 6,
+          "positions": 9772,
+          "se": 0.02102412330016917,
+          "seconds": 0.26,
+          "shards": [
+            215,
+            164
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.18273284738949477,
+          "date_first": "2024-09-27T16:30:51+00:00",
+          "date_last": "2024-09-30T18:36:14+00:00",
+          "error": null,
+          "games": 6905,
+          "games_in_files": 6905,
+          "iterations": 6,
+          "positions": 9520,
+          "se": 0.020973967874618086,
+          "seconds": 0.25,
+          "shards": [
+            330,
+            368
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.1397512502178183,
+          "date_first": "2024-09-01T16:24:41+00:00",
+          "date_last": "2024-09-18T21:55:08+00:00",
+          "error": null,
+          "games": 6802,
+          "games_in_files": 6802,
+          "iterations": 6,
+          "positions": 9433,
+          "se": 0.021217868070293234,
+          "seconds": 0.29,
+          "shards": [
+            219,
+            8
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.1829141693306367,
+          "date_first": "2024-09-17T08:45:51+00:00",
+          "date_last": "2024-09-22T13:53:56+00:00",
+          "error": null,
+          "games": 6895,
+          "games_in_files": 6895,
+          "iterations": 6,
+          "positions": 9561,
+          "se": 0.020988138629665035,
+          "seconds": 0.27,
+          "shards": [
+            199,
+            263
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.1975654419580932,
+          "date_first": "2024-09-03T18:18:38+00:00",
+          "date_last": "2024-09-29T19:22:07+00:00",
+          "error": null,
+          "games": 6691,
+          "games_in_files": 6691,
+          "iterations": 6,
+          "positions": 9230,
+          "se": 0.021091550237801602,
+          "seconds": 0.25,
+          "shards": [
+            35,
+            356
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.18579285661358813,
+          "date_first": "2024-09-10T13:20:03+00:00",
+          "date_last": "2024-09-12T12:40:41+00:00",
+          "error": null,
+          "games": 6994,
+          "games_in_files": 6994,
+          "iterations": 6,
+          "positions": 9442,
+          "se": 0.02117792888495994,
+          "seconds": 0.26,
+          "shards": [
+            144,
+            120
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.212051592309465,
+          "date_first": "2024-09-08T21:12:32+00:00",
+          "date_last": "2024-09-28T07:44:34+00:00",
+          "error": null,
+          "games": 6894,
+          "games_in_files": 6894,
+          "iterations": 6,
+          "positions": 9465,
+          "se": 0.021313975494395218,
+          "seconds": 0.26,
+          "shards": [
+            100,
+            336
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.1761225779749984,
+          "date_first": "2024-09-15T06:58:16+00:00",
+          "date_last": "2024-09-24T08:04:10+00:00",
+          "error": null,
+          "games": 6746,
+          "games_in_files": 6746,
+          "iterations": 6,
+          "positions": 9183,
+          "se": 0.02191906046738511,
+          "seconds": 0.24,
+          "shards": [
+            285,
+            173
+          ],
+          "status": "ok"
+        }
+      ],
+      "groups_failed": 0,
+      "groups_used": 37,
+      "holdout_split": {
+        "difference": 0.013612545693846068,
+        "early": {
+          "B_P": 0.19397017892448817,
+          "groups": 8,
+          "se": 0.007655096339234712
+        },
+        "first_shards": 16,
+        "later": {
+          "B_P": 0.1803576332306421,
+          "groups": 29,
+          "se": 0.003975706135245502
+        },
+        "reason": null,
+        "rule": "a group is early when its first shard is within the first 16 shards of the permutation (straddling groups go by first shard)",
+        "se": 0.008625934108071625,
+        "z": 1.578095255922286
+      },
+      "p": 0.6482948823093901,
+      "pooled_B_P": 0.18324934917693722,
+      "pooled_se": 0.0035282455326562435
+    },
+    {
+      "I2": 0.0,
+      "Q": 30.81649438256888,
+      "band": 1,
+      "df": 31,
+      "flag": false,
+      "groups": [
+        {
+          "B_P": 0.23283378320270184,
+          "date_first": "2024-09-20T08:00:50+00:00",
+          "date_last": "2024-09-20T09:56:45+00:00",
+          "error": null,
+          "games": 7715,
+          "games_in_files": 7715,
+          "iterations": 6,
+          "positions": 11138,
+          "se": 0.02009088844378228,
+          "seconds": 0.31,
+          "shards": [
+            236
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.23108808776838632,
+          "date_first": "2024-09-20T20:13:31+00:00",
+          "date_last": "2024-09-20T22:00:10+00:00",
+          "error": null,
+          "games": 7919,
+          "games_in_files": 7919,
+          "iterations": 6,
+          "positions": 11785,
+          "se": 0.019669216016696234,
+          "seconds": 0.31,
+          "shards": [
+            244
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.22493707805350657,
+          "date_first": "2024-09-03T11:25:20+00:00",
+          "date_last": "2024-09-03T12:56:16+00:00",
+          "error": null,
+          "games": 8061,
+          "games_in_files": 8061,
+          "iterations": 6,
+          "positions": 11621,
+          "se": 0.01978401197051467,
+          "seconds": 0.31,
+          "shards": [
+            30
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2236627866273233,
+          "date_first": "2024-09-02T01:39:28+00:00",
+          "date_last": "2024-09-02T05:07:59+00:00",
+          "error": null,
+          "games": 7188,
+          "games_in_files": 7188,
+          "iterations": 6,
+          "positions": 10494,
+          "se": 0.02152777978097267,
+          "seconds": 0.28,
+          "shards": [
+            13
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.22855844754853819,
+          "date_first": "2024-09-19T18:08:35+00:00",
+          "date_last": "2024-09-19T19:30:38+00:00",
+          "error": null,
+          "games": 7736,
+          "games_in_files": 7736,
+          "iterations": 6,
+          "positions": 11483,
+          "se": 0.020106809446188888,
+          "seconds": 0.3,
+          "shards": [
+            230
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2243912327638012,
+          "date_first": "2024-09-27T04:28:17+00:00",
+          "date_last": "2024-09-27T07:06:53+00:00",
+          "error": null,
+          "games": 7603,
+          "games_in_files": 7603,
+          "iterations": 6,
+          "positions": 11195,
+          "se": 0.02065175336446208,
+          "seconds": 0.3,
+          "shards": [
+            323
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2259801291427599,
+          "date_first": "2024-09-09T15:56:34+00:00",
+          "date_last": "2024-09-09T17:13:23+00:00",
+          "error": null,
+          "games": 7743,
+          "games_in_files": 7743,
+          "iterations": 6,
+          "positions": 11402,
+          "se": 0.02022068368459058,
+          "seconds": 0.36,
+          "shards": [
+            109
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2389755897606342,
+          "date_first": "2024-09-05T13:24:50+00:00",
+          "date_last": "2024-09-05T14:48:01+00:00",
+          "error": null,
+          "games": 8062,
+          "games_in_files": 8062,
+          "iterations": 6,
+          "positions": 11780,
+          "se": 0.020202702753173957,
+          "seconds": 0.37,
+          "shards": [
+            57
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2151132069167673,
+          "date_first": "2024-09-09T05:57:08+00:00",
+          "date_last": "2024-09-09T08:20:33+00:00",
+          "error": null,
+          "games": 7605,
+          "games_in_files": 7605,
+          "iterations": 6,
+          "positions": 11189,
+          "se": 0.01985290049532172,
+          "seconds": 0.35,
+          "shards": [
+            103
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2097171039239221,
+          "date_first": "2024-09-26T10:41:15+00:00",
+          "date_last": "2024-09-26T12:16:44+00:00",
+          "error": null,
+          "games": 8080,
+          "games_in_files": 8080,
+          "iterations": 6,
+          "positions": 11781,
+          "se": 0.02002359952922713,
+          "seconds": 0.36,
+          "shards": [
+            313
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.24593071298440677,
+          "date_first": "2024-09-22T19:18:54+00:00",
+          "date_last": "2024-09-22T20:50:46+00:00",
+          "error": null,
+          "games": 7581,
+          "games_in_files": 7581,
+          "iterations": 6,
+          "positions": 11403,
+          "se": 0.01972915250761796,
+          "seconds": 0.36,
+          "shards": [
+            268
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.23018651107421886,
+          "date_first": "2024-09-26T13:42:55+00:00",
+          "date_last": "2024-09-26T15:03:59+00:00",
+          "error": null,
+          "games": 7843,
+          "games_in_files": 7843,
+          "iterations": 6,
+          "positions": 11425,
+          "se": 0.020315857656710463,
+          "seconds": 0.37,
+          "shards": [
+            315
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.21844558145553142,
+          "date_first": "2024-09-10T08:18:27+00:00",
+          "date_last": "2024-09-10T10:12:09+00:00",
+          "error": null,
+          "games": 7776,
+          "games_in_files": 7776,
+          "iterations": 6,
+          "positions": 11385,
+          "se": 0.019967824190183895,
+          "seconds": 0.4,
+          "shards": [
+            117
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.23056853530694155,
+          "date_first": "2024-09-22T08:58:11+00:00",
+          "date_last": "2024-09-22T10:43:17+00:00",
+          "error": null,
+          "games": 7841,
+          "games_in_files": 7841,
+          "iterations": 6,
+          "positions": 11402,
+          "se": 0.021323281457128744,
+          "seconds": 0.35,
+          "shards": [
+            261
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.22690978295601202,
+          "date_first": "2024-09-14T18:29:19+00:00",
+          "date_last": "2024-09-14T20:03:07+00:00",
+          "error": null,
+          "games": 7569,
+          "games_in_files": 7569,
+          "iterations": 6,
+          "positions": 11327,
+          "se": 0.020382404857691324,
+          "seconds": 0.37,
+          "shards": [
+            168
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.21349611320039652,
+          "date_first": "2024-09-15T18:08:15+00:00",
+          "date_last": "2024-09-15T19:30:51+00:00",
+          "error": null,
+          "games": 7526,
+          "games_in_files": 7526,
+          "iterations": 6,
+          "positions": 11188,
+          "se": 0.020188913629544353,
+          "seconds": 0.36,
+          "shards": [
+            180
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.20559890321334612,
+          "date_first": "2024-09-07T22:51:35+00:00",
+          "date_last": "2024-09-08T01:59:06+00:00",
+          "error": null,
+          "games": 7420,
+          "games_in_files": 7420,
+          "iterations": 6,
+          "positions": 10824,
+          "se": 0.021013386775232946,
+          "seconds": 0.33,
+          "shards": [
+            88
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.22460307220423328,
+          "date_first": "2024-09-06T16:31:14+00:00",
+          "date_last": "2024-09-06T17:53:23+00:00",
+          "error": null,
+          "games": 7786,
+          "games_in_files": 7786,
+          "iterations": 6,
+          "positions": 11288,
+          "se": 0.020525990112834604,
+          "seconds": 0.33,
+          "shards": [
+            72
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.18188225028931196,
+          "date_first": "2024-09-22T22:57:33+00:00",
+          "date_last": "2024-09-23T02:11:39+00:00",
+          "error": null,
+          "games": 7277,
+          "games_in_files": 7277,
+          "iterations": 6,
+          "positions": 10726,
+          "se": 0.020832358354122296,
+          "seconds": 0.33,
+          "shards": [
+            270
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.23714870152292172,
+          "date_first": "2024-09-25T08:18:38+00:00",
+          "date_last": "2024-09-25T10:12:44+00:00",
+          "error": null,
+          "games": 7642,
+          "games_in_files": 7642,
+          "iterations": 6,
+          "positions": 11062,
+          "se": 0.02040858913226597,
+          "seconds": 0.36,
+          "shards": [
+            299
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.16887383489641594,
+          "date_first": "2024-09-04T05:44:58+00:00",
+          "date_last": "2024-09-04T08:04:29+00:00",
+          "error": null,
+          "games": 7781,
+          "games_in_files": 7781,
+          "iterations": 6,
+          "positions": 11368,
+          "se": 0.020136319348098765,
+          "seconds": 0.34,
+          "shards": [
+            40
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.21790601089185083,
+          "date_first": "2024-09-28T17:18:00+00:00",
+          "date_last": "2024-09-28T18:43:47+00:00",
+          "error": null,
+          "games": 7755,
+          "games_in_files": 7755,
+          "iterations": 6,
+          "positions": 11424,
+          "se": 0.020352721843337782,
+          "seconds": 0.32,
+          "shards": [
+            343
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.24943659670706786,
+          "date_first": "2024-09-06T08:59:44+00:00",
+          "date_last": "2024-09-06T10:46:10+00:00",
+          "error": null,
+          "games": 7922,
+          "games_in_files": 7922,
+          "iterations": 6,
+          "positions": 11407,
+          "se": 0.020900770738967928,
+          "seconds": 0.31,
+          "shards": [
+            67
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.26217176912893164,
+          "date_first": "2024-09-07T05:56:24+00:00",
+          "date_last": "2024-09-07T08:16:27+00:00",
+          "error": null,
+          "games": 7783,
+          "games_in_files": 7783,
+          "iterations": 6,
+          "positions": 11455,
+          "se": 0.020022323445938916,
+          "seconds": 0.31,
+          "shards": [
+            78
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.19321718800752552,
+          "date_first": "2024-09-03T15:39:44+00:00",
+          "date_last": "2024-09-03T16:58:42+00:00",
+          "error": null,
+          "games": 7504,
+          "games_in_files": 7504,
+          "iterations": 6,
+          "positions": 11185,
+          "se": 0.020556765910216608,
+          "seconds": 0.34,
+          "shards": [
+            33
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.17982032296144743,
+          "date_first": "2024-09-08T12:50:13+00:00",
+          "date_last": "2024-09-08T14:15:57+00:00",
+          "error": null,
+          "games": 7721,
+          "games_in_files": 7721,
+          "iterations": 6,
+          "positions": 11407,
+          "se": 0.020009217704475616,
+          "seconds": 0.3,
+          "shards": [
+            94
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2245326983677218,
+          "date_first": "2024-09-16T02:45:32+00:00",
+          "date_last": "2024-09-16T05:57:43+00:00",
+          "error": null,
+          "games": 7252,
+          "games_in_files": 7252,
+          "iterations": 6,
+          "positions": 10681,
+          "se": 0.021316727910720742,
+          "seconds": 0.33,
+          "shards": [
+            184
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.23540724518364786,
+          "date_first": "2024-09-25T16:01:56+00:00",
+          "date_last": "2024-09-25T17:20:58+00:00",
+          "error": null,
+          "games": 8023,
+          "games_in_files": 8023,
+          "iterations": 6,
+          "positions": 11941,
+          "se": 0.01954930328537873,
+          "seconds": 0.39,
+          "shards": [
+            304
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2307139439005509,
+          "date_first": "2024-09-29T15:22:37+00:00",
+          "date_last": "2024-09-29T16:43:55+00:00",
+          "error": null,
+          "games": 7856,
+          "games_in_files": 7856,
+          "iterations": 6,
+          "positions": 11693,
+          "se": 0.020456546848472326,
+          "seconds": 0.33,
+          "shards": [
+            354
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.24764394439316145,
+          "date_first": "2024-09-25T05:59:19+00:00",
+          "date_last": "2024-09-25T08:18:42+00:00",
+          "error": null,
+          "games": 7327,
+          "games_in_files": 7327,
+          "iterations": 6,
+          "positions": 10565,
+          "se": 0.02086135113151304,
+          "seconds": 0.37,
+          "shards": [
+            298
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.20779054964760332,
+          "date_first": "2024-09-22T10:43:17+00:00",
+          "date_last": "2024-09-22T12:21:55+00:00",
+          "error": null,
+          "games": 7984,
+          "games_in_files": 7984,
+          "iterations": 6,
+          "positions": 11696,
+          "se": 0.020155004128352562,
+          "seconds": 0.39,
+          "shards": [
+            262
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2290435424444822,
+          "date_first": "2024-09-07T11:51:12+00:00",
+          "date_last": "2024-09-20T05:42:16+00:00",
+          "error": null,
+          "games": 11119,
+          "games_in_files": 11119,
+          "iterations": 6,
+          "positions": 16336,
+          "se": 0.017187061373296335,
+          "seconds": 0.43,
+          "shards": [
+            234,
+            81
+          ],
+          "status": "ok"
+        }
+      ],
+      "groups_failed": 0,
+      "groups_used": 32,
+      "holdout_split": {
+        "difference": 0.007608051605262678,
+        "early": {
+          "B_P": 0.2263160132226522,
+          "groups": 16,
+          "se": 0.005058507355754253
+        },
+        "first_shards": 16,
+        "later": {
+          "B_P": 0.21870796161738953,
+          "groups": 16,
+          "se": 0.005049273508419164
+        },
+        "reason": null,
+        "rule": "a group is early when its first shard is within the first 16 shards of the permutation (straddling groups go by first shard)",
+        "se": 0.007147283374194943,
+        "z": 1.0644676035556846
+      },
+      "p": 0.4754867412276881,
+      "pooled_B_P": 0.22250503717749426,
+      "pooled_se": 0.0035736357223181184
+    },
+    {
+      "I2": 0.0,
+      "Q": 16.70500298439451,
+      "band": 2,
+      "df": 19,
+      "flag": false,
+      "groups": [
+        {
+          "B_P": 0.27336583649223417,
+          "date_first": "2024-09-20T08:00:50+00:00",
+          "date_last": "2024-09-20T09:56:45+00:00",
+          "error": null,
+          "games": 13383,
+          "games_in_files": 13383,
+          "iterations": 6,
+          "positions": 20207,
+          "se": 0.015781706545141848,
+          "seconds": 0.66,
+          "shards": [
+            236
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2892403196183333,
+          "date_first": "2024-09-20T20:13:31+00:00",
+          "date_last": "2024-09-20T22:00:10+00:00",
+          "error": null,
+          "games": 12454,
+          "games_in_files": 12454,
+          "iterations": 6,
+          "positions": 19197,
+          "se": 0.01631161939457386,
+          "seconds": 0.52,
+          "shards": [
+            244
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2616478750944021,
+          "date_first": "2024-09-03T11:25:20+00:00",
+          "date_last": "2024-09-03T12:56:16+00:00",
+          "error": null,
+          "games": 13047,
+          "games_in_files": 13047,
+          "iterations": 6,
+          "positions": 19876,
+          "se": 0.01599225705275297,
+          "seconds": 0.54,
+          "shards": [
+            30
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2316295772830938,
+          "date_first": "2024-09-02T01:39:28+00:00",
+          "date_last": "2024-09-02T05:07:59+00:00",
+          "error": null,
+          "games": 12128,
+          "games_in_files": 12128,
+          "iterations": 6,
+          "positions": 18442,
+          "se": 0.016277801160417934,
+          "seconds": 0.61,
+          "shards": [
+            13
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2556818861407206,
+          "date_first": "2024-09-19T18:08:35+00:00",
+          "date_last": "2024-09-19T19:30:38+00:00",
+          "error": null,
+          "games": 12585,
+          "games_in_files": 12585,
+          "iterations": 6,
+          "positions": 19419,
+          "se": 0.016303492799041263,
+          "seconds": 0.48,
+          "shards": [
+            230
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.27338030834614363,
+          "date_first": "2024-09-27T04:28:17+00:00",
+          "date_last": "2024-09-27T07:06:53+00:00",
+          "error": null,
+          "games": 12808,
+          "games_in_files": 12808,
+          "iterations": 6,
+          "positions": 19365,
+          "se": 0.016240576902579382,
+          "seconds": 0.5,
+          "shards": [
+            323
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2755507476669902,
+          "date_first": "2024-09-09T15:56:34+00:00",
+          "date_last": "2024-09-09T17:13:23+00:00",
+          "error": null,
+          "games": 12630,
+          "games_in_files": 12630,
+          "iterations": 6,
+          "positions": 19364,
+          "se": 0.016533700328615,
+          "seconds": 0.52,
+          "shards": [
+            109
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.27278395535818906,
+          "date_first": "2024-09-05T13:24:50+00:00",
+          "date_last": "2024-09-05T14:48:01+00:00",
+          "error": null,
+          "games": 12823,
+          "games_in_files": 12823,
+          "iterations": 6,
+          "positions": 19531,
+          "se": 0.016183144090311557,
+          "seconds": 0.54,
+          "shards": [
+            57
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.29318841325870104,
+          "date_first": "2024-09-09T05:57:08+00:00",
+          "date_last": "2024-09-09T08:20:33+00:00",
+          "error": null,
+          "games": 12782,
+          "games_in_files": 12782,
+          "iterations": 6,
+          "positions": 19410,
+          "se": 0.016109163619923695,
+          "seconds": 0.56,
+          "shards": [
+            103
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2723958438775558,
+          "date_first": "2024-09-26T10:41:15+00:00",
+          "date_last": "2024-09-26T12:16:44+00:00",
+          "error": null,
+          "games": 13135,
+          "games_in_files": 13135,
+          "iterations": 6,
+          "positions": 19974,
+          "se": 0.016029598840019643,
+          "seconds": 0.5,
+          "shards": [
+            313
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2635253199127573,
+          "date_first": "2024-09-22T19:18:54+00:00",
+          "date_last": "2024-09-22T20:50:46+00:00",
+          "error": null,
+          "games": 12711,
+          "games_in_files": 12711,
+          "iterations": 7,
+          "positions": 19882,
+          "se": 0.016158433577136026,
+          "seconds": 0.52,
+          "shards": [
+            268
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2714678003055836,
+          "date_first": "2024-09-26T13:42:55+00:00",
+          "date_last": "2024-09-26T15:03:59+00:00",
+          "error": null,
+          "games": 12946,
+          "games_in_files": 12946,
+          "iterations": 6,
+          "positions": 19711,
+          "se": 0.016174368191985363,
+          "seconds": 0.49,
+          "shards": [
+            315
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2712584248962109,
+          "date_first": "2024-09-10T08:18:27+00:00",
+          "date_last": "2024-09-10T10:12:09+00:00",
+          "error": null,
+          "games": 13075,
+          "games_in_files": 13075,
+          "iterations": 6,
+          "positions": 19881,
+          "se": 0.015914697358567816,
+          "seconds": 0.48,
+          "shards": [
+            117
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.26792953343158943,
+          "date_first": "2024-09-22T08:58:11+00:00",
+          "date_last": "2024-09-22T10:43:17+00:00",
+          "error": null,
+          "games": 12965,
+          "games_in_files": 12965,
+          "iterations": 6,
+          "positions": 19721,
+          "se": 0.016047798184410947,
+          "seconds": 0.48,
+          "shards": [
+            261
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2901466571401035,
+          "date_first": "2024-09-14T18:29:19+00:00",
+          "date_last": "2024-09-14T20:03:07+00:00",
+          "error": null,
+          "games": 12823,
+          "games_in_files": 12823,
+          "iterations": 7,
+          "positions": 19703,
+          "se": 0.016343798588457976,
+          "seconds": 0.53,
+          "shards": [
+            168
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.26795643114015055,
+          "date_first": "2024-09-15T18:08:15+00:00",
+          "date_last": "2024-09-15T19:30:51+00:00",
+          "error": null,
+          "games": 12227,
+          "games_in_files": 12227,
+          "iterations": 6,
+          "positions": 18915,
+          "se": 0.016455998453566135,
+          "seconds": 0.52,
+          "shards": [
+            180
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2597464101201379,
+          "date_first": "2024-09-07T22:51:35+00:00",
+          "date_last": "2024-09-08T01:59:06+00:00",
+          "error": null,
+          "games": 11597,
+          "games_in_files": 11597,
+          "iterations": 6,
+          "positions": 17573,
+          "se": 0.016837967963777317,
+          "seconds": 0.47,
+          "shards": [
+            88
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2592008660105289,
+          "date_first": "2024-09-06T16:31:14+00:00",
+          "date_last": "2024-09-06T17:53:23+00:00",
+          "error": null,
+          "games": 12618,
+          "games_in_files": 12618,
+          "iterations": 6,
+          "positions": 19249,
+          "se": 0.015964534441967538,
+          "seconds": 0.5,
+          "shards": [
+            72
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.25605398561156906,
+          "date_first": "2024-09-22T22:57:33+00:00",
+          "date_last": "2024-09-23T02:11:39+00:00",
+          "error": null,
+          "games": 11839,
+          "games_in_files": 11839,
+          "iterations": 6,
+          "positions": 18170,
+          "se": 0.016598745000270688,
+          "seconds": 0.49,
+          "shards": [
+            270
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3033799061689074,
+          "date_first": "2024-09-25T08:18:38+00:00",
+          "date_last": "2024-09-25T10:12:44+00:00",
+          "error": null,
+          "games": 9424,
+          "games_in_files": 9424,
+          "iterations": 6,
+          "positions": 14292,
+          "se": 0.0188753093068747,
+          "seconds": 0.43,
+          "shards": [
+            299
+          ],
+          "status": "ok"
+        }
+      ],
+      "groups_failed": 0,
+      "groups_used": 20,
+      "holdout_split": {
+        "difference": 0.0032493666748977246,
+        "early": {
+          "B_P": 0.27069562496959765,
+          "groups": 16,
+          "se": 0.00404381067432646
+        },
+        "first_shards": 16,
+        "later": {
+          "B_P": 0.2674462582946999,
+          "groups": 4,
+          "se": 0.008485836077126385
+        },
+        "reason": null,
+        "rule": "a group is early when its first shard is within the first 16 shards of the permutation (straddling groups go by first shard)",
+        "se": 0.009400096738739254,
+        "z": 0.34567374838884174
+      },
+      "p": 0.6098455246514632,
+      "pooled_B_P": 0.2700942910462294,
+      "pooled_se": 0.00365050652807118
+    },
+    {
+      "I2": 0.0,
+      "Q": 13.712828330034494,
+      "band": 3,
+      "df": 15,
+      "flag": false,
+      "groups": [
+        {
+          "B_P": 0.30455573943778774,
+          "date_first": "2024-09-20T08:00:50+00:00",
+          "date_last": "2024-09-20T09:56:45+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 6,
+          "positions": 24274,
+          "se": 0.014951323237032885,
+          "seconds": 0.58,
+          "shards": [
+            236
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.31777152917445173,
+          "date_first": "2024-09-20T20:13:31+00:00",
+          "date_last": "2024-09-20T22:00:10+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 6,
+          "positions": 24678,
+          "se": 0.014912188111883015,
+          "seconds": 0.6,
+          "shards": [
+            244
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.30218104965332376,
+          "date_first": "2024-09-03T11:25:20+00:00",
+          "date_last": "2024-09-03T12:56:16+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 6,
+          "positions": 24556,
+          "se": 0.01500552967919347,
+          "seconds": 0.58,
+          "shards": [
+            30
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3095447295728456,
+          "date_first": "2024-09-02T01:39:28+00:00",
+          "date_last": "2024-09-02T05:07:59+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 6,
+          "positions": 24620,
+          "se": 0.014889872296064052,
+          "seconds": 0.56,
+          "shards": [
+            13
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2814296628615769,
+          "date_first": "2024-09-19T18:08:35+00:00",
+          "date_last": "2024-09-19T19:30:38+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24551,
+          "se": 0.015100810753475944,
+          "seconds": 0.6,
+          "shards": [
+            230
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3152515751414435,
+          "date_first": "2024-09-27T04:28:17+00:00",
+          "date_last": "2024-09-27T07:06:53+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24559,
+          "se": 0.014951619071269205,
+          "seconds": 0.55,
+          "shards": [
+            323
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.32191457492759706,
+          "date_first": "2024-09-09T15:56:34+00:00",
+          "date_last": "2024-09-09T17:13:23+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24601,
+          "se": 0.015133980472708669,
+          "seconds": 0.58,
+          "shards": [
+            109
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2963978125563211,
+          "date_first": "2024-09-05T13:24:50+00:00",
+          "date_last": "2024-09-05T14:48:01+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24533,
+          "se": 0.014915015454143865,
+          "seconds": 0.58,
+          "shards": [
+            57
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3090688254270191,
+          "date_first": "2024-09-09T05:57:08+00:00",
+          "date_last": "2024-09-09T08:20:33+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24323,
+          "se": 0.01500988256655076,
+          "seconds": 0.55,
+          "shards": [
+            103
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3318386699270751,
+          "date_first": "2024-09-26T10:41:15+00:00",
+          "date_last": "2024-09-26T12:16:44+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 6,
+          "positions": 24374,
+          "se": 0.015328411888753779,
+          "seconds": 0.43,
+          "shards": [
+            313
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3095707723891674,
+          "date_first": "2024-09-22T19:18:54+00:00",
+          "date_last": "2024-09-22T20:50:46+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24666,
+          "se": 0.014827902281678719,
+          "seconds": 0.43,
+          "shards": [
+            268
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3218485650336893,
+          "date_first": "2024-09-26T13:42:55+00:00",
+          "date_last": "2024-09-26T15:03:59+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 6,
+          "positions": 24452,
+          "se": 0.015101891473662572,
+          "seconds": 0.41,
+          "shards": [
+            315
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.30981636617607244,
+          "date_first": "2024-09-10T08:18:27+00:00",
+          "date_last": "2024-09-10T10:12:09+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24350,
+          "se": 0.015048439894683513,
+          "seconds": 0.45,
+          "shards": [
+            117
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.2945918668770509,
+          "date_first": "2024-09-22T08:58:11+00:00",
+          "date_last": "2024-09-22T10:43:17+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24434,
+          "se": 0.014950246194959112,
+          "seconds": 0.47,
+          "shards": [
+            261
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3389408524753639,
+          "date_first": "2024-09-14T18:29:19+00:00",
+          "date_last": "2024-09-14T20:03:07+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24590,
+          "se": 0.01529952278980474,
+          "seconds": 0.45,
+          "shards": [
+            168
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3232573550178156,
+          "date_first": "2024-09-15T18:08:15+00:00",
+          "date_last": "2024-09-15T19:30:51+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24846,
+          "se": 0.01506251477883789,
+          "seconds": 0.51,
+          "shards": [
+            180
+          ],
+          "status": "ok"
+        }
+      ],
+      "groups_failed": 0,
+      "groups_used": 16,
+      "holdout_split": {
+        "difference": null,
+        "early": {
+          "B_P": 0.3116096984094659,
+          "groups": 16,
+          "se": 0.0037571929763608844
+        },
+        "first_shards": 16,
+        "later": null,
+        "reason": "no later groups: band filled within the first 16 shards of the permutation, or no usable group opened after them",
+        "rule": "a group is early when its first shard is within the first 16 shards of the permutation (straddling groups go by first shard)",
+        "se": null,
+        "z": null
+      },
+      "p": 0.5474109363657949,
+      "pooled_B_P": 0.3116096984094659,
+      "pooled_se": 0.0037571929763608844
+    },
+    {
+      "I2": 0.37396892448161395,
+      "Q": 23.960471910406724,
+      "band": 4,
+      "df": 15,
+      "flag": false,
+      "groups": [
+        {
+          "B_P": 0.3838347440984918,
+          "date_first": "2024-09-20T08:00:50+00:00",
+          "date_last": "2024-09-20T09:56:45+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24957,
+          "se": 0.015610148534933588,
+          "seconds": 0.47,
+          "shards": [
+            236
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.36249629974681546,
+          "date_first": "2024-09-20T20:13:31+00:00",
+          "date_last": "2024-09-20T22:00:10+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 6,
+          "positions": 25159,
+          "se": 0.015088618538162488,
+          "seconds": 0.42,
+          "shards": [
+            244
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.36921748546141414,
+          "date_first": "2024-09-03T11:25:20+00:00",
+          "date_last": "2024-09-03T12:56:16+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 25001,
+          "se": 0.015526696062493276,
+          "seconds": 0.44,
+          "shards": [
+            30
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3589275045204258,
+          "date_first": "2024-09-02T01:39:28+00:00",
+          "date_last": "2024-09-02T05:07:59+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 6,
+          "positions": 25035,
+          "se": 0.01530956149807681,
+          "seconds": 0.42,
+          "shards": [
+            13
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.33294259207192317,
+          "date_first": "2024-09-19T18:08:35+00:00",
+          "date_last": "2024-09-19T19:30:38+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 25174,
+          "se": 0.015195673519604234,
+          "seconds": 0.44,
+          "shards": [
+            230
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3418850695433103,
+          "date_first": "2024-09-27T04:28:17+00:00",
+          "date_last": "2024-09-27T07:06:53+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24830,
+          "se": 0.015268620122522787,
+          "seconds": 0.43,
+          "shards": [
+            323
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.35453777548562343,
+          "date_first": "2024-09-09T15:56:34+00:00",
+          "date_last": "2024-09-09T17:13:23+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 25207,
+          "se": 0.015391190933088609,
+          "seconds": 0.46,
+          "shards": [
+            109
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.37564128443202627,
+          "date_first": "2024-09-05T13:24:50+00:00",
+          "date_last": "2024-09-05T14:48:01+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24964,
+          "se": 0.01571960409025787,
+          "seconds": 0.44,
+          "shards": [
+            57
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.31639790286883196,
+          "date_first": "2024-09-09T05:57:08+00:00",
+          "date_last": "2024-09-09T08:20:33+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24939,
+          "se": 0.015345668818675733,
+          "seconds": 0.43,
+          "shards": [
+            103
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3654881491155416,
+          "date_first": "2024-09-26T10:41:15+00:00",
+          "date_last": "2024-09-26T12:16:44+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24890,
+          "se": 0.015241379353919672,
+          "seconds": 0.41,
+          "shards": [
+            313
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.36915381247826234,
+          "date_first": "2024-09-22T19:18:54+00:00",
+          "date_last": "2024-09-22T20:50:46+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 25241,
+          "se": 0.015266295987540342,
+          "seconds": 0.46,
+          "shards": [
+            268
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.36860381385892305,
+          "date_first": "2024-09-26T13:42:55+00:00",
+          "date_last": "2024-09-26T15:03:59+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24827,
+          "se": 0.015278791075389792,
+          "seconds": 0.42,
+          "shards": [
+            315
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.35512366770548837,
+          "date_first": "2024-09-10T08:18:27+00:00",
+          "date_last": "2024-09-10T10:12:09+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 6,
+          "positions": 24854,
+          "se": 0.015518919908565085,
+          "seconds": 0.51,
+          "shards": [
+            117
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3919464102768334,
+          "date_first": "2024-09-22T08:58:11+00:00",
+          "date_last": "2024-09-22T10:43:17+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 24968,
+          "se": 0.01544123851070403,
+          "seconds": 0.4,
+          "shards": [
+            261
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.33683246757737795,
+          "date_first": "2024-09-14T18:29:19+00:00",
+          "date_last": "2024-09-14T20:03:07+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 6,
+          "positions": 25333,
+          "se": 0.015167509063424926,
+          "seconds": 0.42,
+          "shards": [
+            168
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.354447402896438,
+          "date_first": "2024-09-15T18:08:15+00:00",
+          "date_last": "2024-09-15T19:30:51+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 25353,
+          "se": 0.015335446132827755,
+          "seconds": 0.44,
+          "shards": [
+            180
+          ],
+          "status": "ok"
+        }
+      ],
+      "groups_failed": 0,
+      "groups_used": 16,
+      "holdout_split": {
+        "difference": null,
+        "early": {
+          "B_P": 0.3584060856721346,
+          "groups": 16,
+          "se": 0.0038384934035946743
+        },
+        "first_shards": 16,
+        "later": null,
+        "reason": "no later groups: band filled within the first 16 shards of the permutation, or no usable group opened after them",
+        "rule": "a group is early when its first shard is within the first 16 shards of the permutation (straddling groups go by first shard)",
+        "se": null,
+        "z": null
+      },
+      "p": 0.06576778858977253,
+      "pooled_B_P": 0.3584060856721346,
+      "pooled_se": 0.0038384934035946743
+    },
+    {
+      "I2": 0.09879013881602924,
+      "Q": 17.753911368634924,
+      "band": 5,
+      "df": 16,
+      "flag": false,
+      "groups": [
+        {
+          "B_P": 0.3980352449275053,
+          "date_first": "2024-09-20T08:00:50+00:00",
+          "date_last": "2024-09-20T09:56:45+00:00",
+          "error": null,
+          "games": 15448,
+          "games_in_files": 15448,
+          "iterations": 7,
+          "positions": 25088,
+          "se": 0.015952480351686442,
+          "seconds": 0.42,
+          "shards": [
+            236
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.396004811008966,
+          "date_first": "2024-09-20T20:13:31+00:00",
+          "date_last": "2024-09-20T22:00:10+00:00",
+          "error": null,
+          "games": 14962,
+          "games_in_files": 14962,
+          "iterations": 7,
+          "positions": 24220,
+          "se": 0.016257478945566416,
+          "seconds": 0.4,
+          "shards": [
+            244
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.40613385740423436,
+          "date_first": "2024-09-03T11:25:20+00:00",
+          "date_last": "2024-09-03T12:56:16+00:00",
+          "error": null,
+          "games": 15305,
+          "games_in_files": 15305,
+          "iterations": 7,
+          "positions": 24909,
+          "se": 0.015940997541332963,
+          "seconds": 0.52,
+          "shards": [
+            30
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4045284920795034,
+          "date_first": "2024-09-02T01:39:28+00:00",
+          "date_last": "2024-09-02T05:07:59+00:00",
+          "error": null,
+          "games": 15538,
+          "games_in_files": 15538,
+          "iterations": 7,
+          "positions": 25225,
+          "se": 0.016010163776702023,
+          "seconds": 0.43,
+          "shards": [
+            13
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4000193249988973,
+          "date_first": "2024-09-19T18:08:35+00:00",
+          "date_last": "2024-09-19T19:30:38+00:00",
+          "error": null,
+          "games": 14829,
+          "games_in_files": 14829,
+          "iterations": 7,
+          "positions": 24202,
+          "se": 0.016445867306016732,
+          "seconds": 0.39,
+          "shards": [
+            230
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4031266424353179,
+          "date_first": "2024-09-27T04:28:17+00:00",
+          "date_last": "2024-09-27T07:06:53+00:00",
+          "error": null,
+          "games": 15500,
+          "games_in_files": 15500,
+          "iterations": 7,
+          "positions": 25053,
+          "se": 0.015756802014720617,
+          "seconds": 0.39,
+          "shards": [
+            323
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.36523625154556166,
+          "date_first": "2024-09-09T15:56:34+00:00",
+          "date_last": "2024-09-09T17:13:23+00:00",
+          "error": null,
+          "games": 15273,
+          "games_in_files": 15273,
+          "iterations": 7,
+          "positions": 24971,
+          "se": 0.01574994312936638,
+          "seconds": 0.42,
+          "shards": [
+            109
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3780350518288543,
+          "date_first": "2024-09-05T13:24:50+00:00",
+          "date_last": "2024-09-05T14:48:01+00:00",
+          "error": null,
+          "games": 15223,
+          "games_in_files": 15223,
+          "iterations": 7,
+          "positions": 24595,
+          "se": 0.01592480214337111,
+          "seconds": 0.4,
+          "shards": [
+            57
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3912482437002092,
+          "date_first": "2024-09-09T05:57:08+00:00",
+          "date_last": "2024-09-09T08:20:33+00:00",
+          "error": null,
+          "games": 15151,
+          "games_in_files": 15151,
+          "iterations": 7,
+          "positions": 24414,
+          "se": 0.01595825531126055,
+          "seconds": 0.41,
+          "shards": [
+            103
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.40616603381007144,
+          "date_first": "2024-09-26T10:41:15+00:00",
+          "date_last": "2024-09-26T12:16:44+00:00",
+          "error": null,
+          "games": 15294,
+          "games_in_files": 15294,
+          "iterations": 7,
+          "positions": 24716,
+          "se": 0.016065716087332427,
+          "seconds": 0.4,
+          "shards": [
+            313
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.41606028685082536,
+          "date_first": "2024-09-22T19:18:54+00:00",
+          "date_last": "2024-09-22T20:50:46+00:00",
+          "error": null,
+          "games": 15242,
+          "games_in_files": 15242,
+          "iterations": 7,
+          "positions": 25008,
+          "se": 0.015751125920051543,
+          "seconds": 0.41,
+          "shards": [
+            268
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.40304656637145747,
+          "date_first": "2024-09-26T13:42:55+00:00",
+          "date_last": "2024-09-26T15:03:59+00:00",
+          "error": null,
+          "games": 15203,
+          "games_in_files": 15203,
+          "iterations": 7,
+          "positions": 24594,
+          "se": 0.016147856725102182,
+          "seconds": 0.41,
+          "shards": [
+            315
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.41958870272230664,
+          "date_first": "2024-09-10T08:18:27+00:00",
+          "date_last": "2024-09-10T10:12:09+00:00",
+          "error": null,
+          "games": 15289,
+          "games_in_files": 15289,
+          "iterations": 7,
+          "positions": 24868,
+          "se": 0.01584215806024439,
+          "seconds": 0.44,
+          "shards": [
+            117
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3990309010611485,
+          "date_first": "2024-09-22T08:58:11+00:00",
+          "date_last": "2024-09-22T10:43:17+00:00",
+          "error": null,
+          "games": 15437,
+          "games_in_files": 15437,
+          "iterations": 7,
+          "positions": 24992,
+          "se": 0.01576079763672906,
+          "seconds": 0.43,
+          "shards": [
+            261
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4166214872058042,
+          "date_first": "2024-09-14T18:29:19+00:00",
+          "date_last": "2024-09-14T20:03:07+00:00",
+          "error": null,
+          "games": 14901,
+          "games_in_files": 14901,
+          "iterations": 6,
+          "positions": 24313,
+          "se": 0.01626255438998606,
+          "seconds": 0.42,
+          "shards": [
+            168
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3589202941178412,
+          "date_first": "2024-09-15T18:08:15+00:00",
+          "date_last": "2024-09-15T19:30:51+00:00",
+          "error": null,
+          "games": 15625,
+          "games_in_files": 15625,
+          "iterations": 7,
+          "positions": 25638,
+          "se": 0.015765551062289537,
+          "seconds": 0.52,
+          "shards": [
+            180
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3878506661050535,
+          "date_first": "2024-09-07T22:51:35+00:00",
+          "date_last": "2024-09-08T01:59:06+00:00",
+          "error": null,
+          "games": 5780,
+          "games_in_files": 5780,
+          "iterations": 7,
+          "positions": 9428,
+          "se": 0.025290661732140403,
+          "seconds": 0.32,
+          "shards": [
+            88
+          ],
+          "status": "ok"
+        }
+      ],
+      "groups_failed": 0,
+      "groups_used": 17,
+      "holdout_split": {
+        "difference": 0.009639257975586957,
+        "early": {
+          "B_P": 0.39748992408064043,
+          "groups": 16,
+          "se": 0.0039926426569945215
+        },
+        "first_shards": 16,
+        "later": {
+          "B_P": 0.3878506661050535,
+          "groups": 1,
+          "se": 0.025290661732140403
+        },
+        "reason": null,
+        "rule": "a group is early when its first shard is within the first 16 shards of the permutation (straddling groups go by first shard)",
+        "se": 0.025603881858733905,
+        "z": 0.376476427628057
+      },
+      "p": 0.33850303073837373,
+      "pooled_B_P": 0.3972555266433954,
+      "pooled_se": 0.00394379943683883
+    },
+    {
+      "I2": 0.0,
+      "Q": 21.52642721666002,
+      "band": 6,
+      "df": 32,
+      "flag": false,
+      "groups": [
+        {
+          "B_P": 0.43168860033593026,
+          "date_first": "2024-09-20T08:00:50+00:00",
+          "date_last": "2024-09-20T09:56:45+00:00",
+          "error": null,
+          "games": 7717,
+          "games_in_files": 7717,
+          "iterations": 7,
+          "positions": 12455,
+          "se": 0.023639254454636528,
+          "seconds": 0.41,
+          "shards": [
+            236
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4371060279194812,
+          "date_first": "2024-09-20T20:13:31+00:00",
+          "date_last": "2024-09-20T22:00:10+00:00",
+          "error": null,
+          "games": 7481,
+          "games_in_files": 7481,
+          "iterations": 7,
+          "positions": 12301,
+          "se": 0.02396366473640174,
+          "seconds": 0.36,
+          "shards": [
+            244
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.41907819533126844,
+          "date_first": "2024-09-03T11:25:20+00:00",
+          "date_last": "2024-09-03T12:56:16+00:00",
+          "error": null,
+          "games": 7502,
+          "games_in_files": 7502,
+          "iterations": 6,
+          "positions": 12175,
+          "se": 0.024313229538536547,
+          "seconds": 0.32,
+          "shards": [
+            30
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.45126429518586236,
+          "date_first": "2024-09-02T01:39:28+00:00",
+          "date_last": "2024-09-02T05:07:59+00:00",
+          "error": null,
+          "games": 8107,
+          "games_in_files": 8107,
+          "iterations": 7,
+          "positions": 13244,
+          "se": 0.022961899120374964,
+          "seconds": 0.35,
+          "shards": [
+            13
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4103381841319145,
+          "date_first": "2024-09-19T18:08:35+00:00",
+          "date_last": "2024-09-19T19:30:38+00:00",
+          "error": null,
+          "games": 7868,
+          "games_in_files": 7868,
+          "iterations": 6,
+          "positions": 12867,
+          "se": 0.023647534012204017,
+          "seconds": 0.32,
+          "shards": [
+            230
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4589640380485066,
+          "date_first": "2024-09-27T04:28:17+00:00",
+          "date_last": "2024-09-27T07:06:53+00:00",
+          "error": null,
+          "games": 7394,
+          "games_in_files": 7394,
+          "iterations": 7,
+          "positions": 11991,
+          "se": 0.024672200416121958,
+          "seconds": 0.32,
+          "shards": [
+            323
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.42208062903912424,
+          "date_first": "2024-09-09T15:56:34+00:00",
+          "date_last": "2024-09-09T17:13:23+00:00",
+          "error": null,
+          "games": 7553,
+          "games_in_files": 7553,
+          "iterations": 7,
+          "positions": 12339,
+          "se": 0.0241977453455305,
+          "seconds": 0.34,
+          "shards": [
+            109
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4622780406057539,
+          "date_first": "2024-09-05T13:24:50+00:00",
+          "date_last": "2024-09-05T14:48:01+00:00",
+          "error": null,
+          "games": 7278,
+          "games_in_files": 7278,
+          "iterations": 6,
+          "positions": 11907,
+          "se": 0.02429348537991273,
+          "seconds": 0.33,
+          "shards": [
+            57
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4595519699578162,
+          "date_first": "2024-09-09T05:57:08+00:00",
+          "date_last": "2024-09-09T08:20:33+00:00",
+          "error": null,
+          "games": 7345,
+          "games_in_files": 7345,
+          "iterations": 7,
+          "positions": 11961,
+          "se": 0.024453706318018055,
+          "seconds": 0.31,
+          "shards": [
+            103
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.46571160802258316,
+          "date_first": "2024-09-26T10:41:15+00:00",
+          "date_last": "2024-09-26T12:16:44+00:00",
+          "error": null,
+          "games": 7446,
+          "games_in_files": 7446,
+          "iterations": 6,
+          "positions": 12110,
+          "se": 0.023962715389424766,
+          "seconds": 0.31,
+          "shards": [
+            313
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.40011471289806666,
+          "date_first": "2024-09-22T19:18:54+00:00",
+          "date_last": "2024-09-22T20:50:46+00:00",
+          "error": null,
+          "games": 7822,
+          "games_in_files": 7822,
+          "iterations": 7,
+          "positions": 12963,
+          "se": 0.02354509545344539,
+          "seconds": 0.34,
+          "shards": [
+            268
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.44529304595468916,
+          "date_first": "2024-09-26T13:42:55+00:00",
+          "date_last": "2024-09-26T15:03:59+00:00",
+          "error": null,
+          "games": 7599,
+          "games_in_files": 7599,
+          "iterations": 7,
+          "positions": 12289,
+          "se": 0.024041105024698577,
+          "seconds": 0.32,
+          "shards": [
+            315
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.43064502918367453,
+          "date_first": "2024-09-10T08:18:27+00:00",
+          "date_last": "2024-09-10T10:12:09+00:00",
+          "error": null,
+          "games": 7685,
+          "games_in_files": 7685,
+          "iterations": 6,
+          "positions": 12421,
+          "se": 0.023438863965663827,
+          "seconds": 0.32,
+          "shards": [
+            117
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4129705557997749,
+          "date_first": "2024-09-22T08:58:11+00:00",
+          "date_last": "2024-09-22T10:43:17+00:00",
+          "error": null,
+          "games": 7676,
+          "games_in_files": 7676,
+          "iterations": 7,
+          "positions": 12579,
+          "se": 0.023271822679067845,
+          "seconds": 0.32,
+          "shards": [
+            261
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4091199169980924,
+          "date_first": "2024-09-14T18:29:19+00:00",
+          "date_last": "2024-09-14T20:03:07+00:00",
+          "error": null,
+          "games": 7133,
+          "games_in_files": 7133,
+          "iterations": 7,
+          "positions": 11780,
+          "se": 0.0238555091567657,
+          "seconds": 0.31,
+          "shards": [
+            168
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4378162747621967,
+          "date_first": "2024-09-15T18:08:15+00:00",
+          "date_last": "2024-09-15T19:30:51+00:00",
+          "error": null,
+          "games": 8285,
+          "games_in_files": 8285,
+          "iterations": 7,
+          "positions": 13638,
+          "se": 0.02399249365769822,
+          "seconds": 0.33,
+          "shards": [
+            180
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4360179916858943,
+          "date_first": "2024-09-07T22:51:35+00:00",
+          "date_last": "2024-09-08T01:59:06+00:00",
+          "error": null,
+          "games": 7529,
+          "games_in_files": 7529,
+          "iterations": 6,
+          "positions": 12242,
+          "se": 0.024039365614144364,
+          "seconds": 0.3,
+          "shards": [
+            88
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.44288552482055926,
+          "date_first": "2024-09-06T16:31:14+00:00",
+          "date_last": "2024-09-06T17:53:23+00:00",
+          "error": null,
+          "games": 7195,
+          "games_in_files": 7195,
+          "iterations": 7,
+          "positions": 11792,
+          "se": 0.0243492063076813,
+          "seconds": 0.29,
+          "shards": [
+            72
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4368392191617169,
+          "date_first": "2024-09-22T22:57:33+00:00",
+          "date_last": "2024-09-23T02:11:39+00:00",
+          "error": null,
+          "games": 7922,
+          "games_in_files": 7922,
+          "iterations": 7,
+          "positions": 12957,
+          "se": 0.02378968216321587,
+          "seconds": 0.33,
+          "shards": [
+            270
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4696052187814768,
+          "date_first": "2024-09-25T08:18:38+00:00",
+          "date_last": "2024-09-25T10:12:44+00:00",
+          "error": null,
+          "games": 7359,
+          "games_in_files": 7359,
+          "iterations": 7,
+          "positions": 11979,
+          "se": 0.024155297109350996,
+          "seconds": 0.34,
+          "shards": [
+            299
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4803266213975083,
+          "date_first": "2024-09-04T05:44:58+00:00",
+          "date_last": "2024-09-04T08:04:29+00:00",
+          "error": null,
+          "games": 7248,
+          "games_in_files": 7248,
+          "iterations": 6,
+          "positions": 11782,
+          "se": 0.024824970706189074,
+          "seconds": 0.28,
+          "shards": [
+            40
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.41438024574602134,
+          "date_first": "2024-09-28T17:18:00+00:00",
+          "date_last": "2024-09-28T18:43:47+00:00",
+          "error": null,
+          "games": 7342,
+          "games_in_files": 7342,
+          "iterations": 6,
+          "positions": 11905,
+          "se": 0.02420755459157134,
+          "seconds": 0.3,
+          "shards": [
+            343
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4199356408217138,
+          "date_first": "2024-09-06T08:59:44+00:00",
+          "date_last": "2024-09-06T10:46:10+00:00",
+          "error": null,
+          "games": 7265,
+          "games_in_files": 7265,
+          "iterations": 7,
+          "positions": 11761,
+          "se": 0.02488195937177142,
+          "seconds": 0.38,
+          "shards": [
+            67
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4406184662165099,
+          "date_first": "2024-09-07T05:56:24+00:00",
+          "date_last": "2024-09-07T08:16:27+00:00",
+          "error": null,
+          "games": 7545,
+          "games_in_files": 7545,
+          "iterations": 7,
+          "positions": 12334,
+          "se": 0.024161558694973734,
+          "seconds": 0.36,
+          "shards": [
+            78
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.43039498654887054,
+          "date_first": "2024-09-03T15:39:44+00:00",
+          "date_last": "2024-09-03T16:58:42+00:00",
+          "error": null,
+          "games": 7331,
+          "games_in_files": 7331,
+          "iterations": 7,
+          "positions": 12035,
+          "se": 0.024200077015358954,
+          "seconds": 0.32,
+          "shards": [
+            33
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4334336360907408,
+          "date_first": "2024-09-08T12:50:13+00:00",
+          "date_last": "2024-09-08T14:15:57+00:00",
+          "error": null,
+          "games": 7902,
+          "games_in_files": 7902,
+          "iterations": 7,
+          "positions": 12899,
+          "se": 0.02295981508823482,
+          "seconds": 0.34,
+          "shards": [
+            94
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4064430657846835,
+          "date_first": "2024-09-16T02:45:32+00:00",
+          "date_last": "2024-09-16T05:57:43+00:00",
+          "error": null,
+          "games": 7266,
+          "games_in_files": 7266,
+          "iterations": 7,
+          "positions": 11966,
+          "se": 0.024124159123768404,
+          "seconds": 0.3,
+          "shards": [
+            184
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.44832129080252897,
+          "date_first": "2024-09-25T16:01:56+00:00",
+          "date_last": "2024-09-25T17:20:58+00:00",
+          "error": null,
+          "games": 7250,
+          "games_in_files": 7250,
+          "iterations": 7,
+          "positions": 11887,
+          "se": 0.024312307908608475,
+          "seconds": 0.32,
+          "shards": [
+            304
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4413736090236535,
+          "date_first": "2024-09-29T15:22:37+00:00",
+          "date_last": "2024-09-29T16:43:55+00:00",
+          "error": null,
+          "games": 7485,
+          "games_in_files": 7485,
+          "iterations": 7,
+          "positions": 12275,
+          "se": 0.023853314207290602,
+          "seconds": 0.32,
+          "shards": [
+            354
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.42921839305513176,
+          "date_first": "2024-09-25T05:59:19+00:00",
+          "date_last": "2024-09-25T08:18:42+00:00",
+          "error": null,
+          "games": 7047,
+          "games_in_files": 7047,
+          "iterations": 7,
+          "positions": 11383,
+          "se": 0.024178964566859973,
+          "seconds": 0.32,
+          "shards": [
+            298
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4448348405062786,
+          "date_first": "2024-09-22T10:43:17+00:00",
+          "date_last": "2024-09-22T12:21:55+00:00",
+          "error": null,
+          "games": 7695,
+          "games_in_files": 7695,
+          "iterations": 7,
+          "positions": 12587,
+          "se": 0.02408049224911928,
+          "seconds": 0.33,
+          "shards": [
+            262
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.43973044966543134,
+          "date_first": "2024-09-20T02:30:44+00:00",
+          "date_last": "2024-09-20T05:42:16+00:00",
+          "error": null,
+          "games": 7372,
+          "games_in_files": 7372,
+          "iterations": 7,
+          "positions": 12058,
+          "se": 0.02409863612748169,
+          "seconds": 0.3,
+          "shards": [
+            234
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4604455200639656,
+          "date_first": "2024-09-07T11:51:12+00:00",
+          "date_last": "2024-09-23T14:31:27+00:00",
+          "error": null,
+          "games": 9356,
+          "games_in_files": 9356,
+          "iterations": 7,
+          "positions": 15243,
+          "se": 0.021524633274151477,
+          "seconds": 0.33,
+          "shards": [
+            81,
+            276
+          ],
+          "status": "ok"
+        }
+      ],
+      "groups_failed": 0,
+      "groups_used": 33,
+      "holdout_split": {
+        "difference": -0.0055658392826684056,
+        "early": {
+          "B_P": 0.43433408785624644,
+          "groups": 16,
+          "se": 0.005969598672739311
+        },
+        "first_shards": 16,
+        "later": {
+          "B_P": 0.43989992713891485,
+          "groups": 17,
+          "se": 0.005808198175957614
+        },
+        "reason": null,
+        "rule": "a group is early when its first shard is within the first 16 shards of the permutation (straddling groups go by first shard)",
+        "se": 0.008328941971509244,
+        "z": -0.6682528587313292
+      },
+      "p": 0.9194866838433698,
+      "pooled_B_P": 0.43719326628924104,
+      "pooled_se": 0.004162907154451049
+    },
+    {
+      "I2": 0.45607232252262686,
+      "Q": 66.18526964275975,
+      "band": 7,
+      "df": 36,
+      "flag": true,
+      "groups": [
+        {
+          "B_P": 0.4561140335574019,
+          "date_first": "2024-09-20T08:00:50+00:00",
+          "date_last": "2024-09-20T22:00:10+00:00",
+          "error": null,
+          "games": 6737,
+          "games_in_files": 6737,
+          "iterations": 6,
+          "positions": 11239,
+          "se": 0.02898937655447223,
+          "seconds": 0.33,
+          "shards": [
+            236,
+            244
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.5110537852237166,
+          "date_first": "2024-09-02T01:39:28+00:00",
+          "date_last": "2024-09-03T12:56:16+00:00",
+          "error": null,
+          "games": 6586,
+          "games_in_files": 6586,
+          "iterations": 7,
+          "positions": 10814,
+          "se": 0.02870389006630889,
+          "seconds": 0.32,
+          "shards": [
+            30,
+            13
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4769436859348421,
+          "date_first": "2024-09-19T18:08:35+00:00",
+          "date_last": "2024-09-27T07:06:53+00:00",
+          "error": null,
+          "games": 7836,
+          "games_in_files": 7836,
+          "iterations": 6,
+          "positions": 12968,
+          "se": 0.027529078709935782,
+          "seconds": 0.34,
+          "shards": [
+            230,
+            323
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.5104976833648114,
+          "date_first": "2024-09-05T13:24:50+00:00",
+          "date_last": "2024-09-09T17:13:23+00:00",
+          "error": null,
+          "games": 6694,
+          "games_in_files": 6694,
+          "iterations": 6,
+          "positions": 10951,
+          "se": 0.0283077247806471,
+          "seconds": 0.31,
+          "shards": [
+            109,
+            57
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4145487347456146,
+          "date_first": "2024-09-09T05:57:08+00:00",
+          "date_last": "2024-09-26T12:16:44+00:00",
+          "error": null,
+          "games": 6596,
+          "games_in_files": 6596,
+          "iterations": 6,
+          "positions": 10933,
+          "se": 0.02751068312885095,
+          "seconds": 0.33,
+          "shards": [
+            103,
+            313
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.40651256802770536,
+          "date_first": "2024-09-22T19:18:54+00:00",
+          "date_last": "2024-09-26T15:03:59+00:00",
+          "error": null,
+          "games": 7604,
+          "games_in_files": 7604,
+          "iterations": 7,
+          "positions": 12540,
+          "se": 0.026453066404743077,
+          "seconds": 0.35,
+          "shards": [
+            268,
+            315
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4745695390173555,
+          "date_first": "2024-09-10T08:18:27+00:00",
+          "date_last": "2024-09-22T10:43:17+00:00",
+          "error": null,
+          "games": 6827,
+          "games_in_files": 6827,
+          "iterations": 6,
+          "positions": 11344,
+          "se": 0.029050128962142242,
+          "seconds": 0.3,
+          "shards": [
+            117,
+            261
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.5096697854398909,
+          "date_first": "2024-09-14T18:29:19+00:00",
+          "date_last": "2024-09-15T19:30:51+00:00",
+          "error": null,
+          "games": 9262,
+          "games_in_files": 9262,
+          "iterations": 7,
+          "positions": 15298,
+          "se": 0.02651861680725726,
+          "seconds": 0.37,
+          "shards": [
+            168,
+            180
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4677328936966699,
+          "date_first": "2024-09-06T16:31:14+00:00",
+          "date_last": "2024-09-08T01:59:06+00:00",
+          "error": null,
+          "games": 6981,
+          "games_in_files": 6981,
+          "iterations": 6,
+          "positions": 11438,
+          "se": 0.02874254683427653,
+          "seconds": 0.28,
+          "shards": [
+            88,
+            72
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.5227011927812777,
+          "date_first": "2024-09-22T22:57:33+00:00",
+          "date_last": "2024-09-25T10:12:44+00:00",
+          "error": null,
+          "games": 6357,
+          "games_in_files": 6357,
+          "iterations": 7,
+          "positions": 10318,
+          "se": 0.02879680102504994,
+          "seconds": 0.27,
+          "shards": [
+            270,
+            299
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.5277821083488775,
+          "date_first": "2024-09-04T05:44:58+00:00",
+          "date_last": "2024-09-28T18:43:47+00:00",
+          "error": null,
+          "games": 6869,
+          "games_in_files": 6869,
+          "iterations": 6,
+          "positions": 11428,
+          "se": 0.02943631218408639,
+          "seconds": 0.26,
+          "shards": [
+            40,
+            343
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4229665848967473,
+          "date_first": "2024-09-06T08:59:44+00:00",
+          "date_last": "2024-09-07T08:16:27+00:00",
+          "error": null,
+          "games": 6527,
+          "games_in_files": 6527,
+          "iterations": 6,
+          "positions": 10628,
+          "se": 0.02881250132151475,
+          "seconds": 0.25,
+          "shards": [
+            67,
+            78
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.5305537116779444,
+          "date_first": "2024-09-03T15:39:44+00:00",
+          "date_last": "2024-09-08T14:15:57+00:00",
+          "error": null,
+          "games": 6928,
+          "games_in_files": 6928,
+          "iterations": 7,
+          "positions": 11451,
+          "se": 0.02891690565315821,
+          "seconds": 0.29,
+          "shards": [
+            33,
+            94
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4594276906911215,
+          "date_first": "2024-09-16T02:45:32+00:00",
+          "date_last": "2024-09-25T17:20:58+00:00",
+          "error": null,
+          "games": 6263,
+          "games_in_files": 6263,
+          "iterations": 6,
+          "positions": 10286,
+          "se": 0.028145977832856873,
+          "seconds": 0.26,
+          "shards": [
+            184,
+            304
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.45536763409631054,
+          "date_first": "2024-09-25T05:59:19+00:00",
+          "date_last": "2024-09-29T16:43:55+00:00",
+          "error": null,
+          "games": 6517,
+          "games_in_files": 6517,
+          "iterations": 6,
+          "positions": 10647,
+          "se": 0.029498622135129892,
+          "seconds": 0.26,
+          "shards": [
+            354,
+            298
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.44503682449193227,
+          "date_first": "2024-09-20T02:30:44+00:00",
+          "date_last": "2024-09-22T12:21:55+00:00",
+          "error": null,
+          "games": 6446,
+          "games_in_files": 6446,
+          "iterations": 6,
+          "positions": 10627,
+          "se": 0.03070272367667276,
+          "seconds": 0.28,
+          "shards": [
+            262,
+            234
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4423256541674561,
+          "date_first": "2024-09-07T11:51:12+00:00",
+          "date_last": "2024-09-23T14:31:27+00:00",
+          "error": null,
+          "games": 6682,
+          "games_in_files": 6682,
+          "iterations": 6,
+          "positions": 10956,
+          "se": 0.027241906263205395,
+          "seconds": 0.27,
+          "shards": [
+            81,
+            276
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.44210496050636944,
+          "date_first": "2024-09-03T23:24:47+00:00",
+          "date_last": "2024-09-17T03:49:28+00:00",
+          "error": null,
+          "games": 5906,
+          "games_in_files": 5906,
+          "iterations": 7,
+          "positions": 9716,
+          "se": 0.029732223602589706,
+          "seconds": 0.25,
+          "shards": [
+            196,
+            38
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4072845576782377,
+          "date_first": "2024-09-02T07:40:52+00:00",
+          "date_last": "2024-09-17T06:37:13+00:00",
+          "error": null,
+          "games": 6499,
+          "games_in_files": 6499,
+          "iterations": 6,
+          "positions": 10676,
+          "se": 0.028481085454588412,
+          "seconds": 0.26,
+          "shards": [
+            197,
+            15
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4491918929722837,
+          "date_first": "2024-09-01T13:35:24+00:00",
+          "date_last": "2024-09-09T19:51:32+00:00",
+          "error": null,
+          "games": 6969,
+          "games_in_files": 6969,
+          "iterations": 7,
+          "positions": 11459,
+          "se": 0.02683457517130506,
+          "seconds": 0.27,
+          "shards": [
+            6,
+            111
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.5209229488019314,
+          "date_first": "2024-09-10T16:02:14+00:00",
+          "date_last": "2024-09-13T16:03:19+00:00",
+          "error": null,
+          "games": 6592,
+          "games_in_files": 6592,
+          "iterations": 6,
+          "positions": 10918,
+          "se": 0.029288507247757677,
+          "seconds": 0.27,
+          "shards": [
+            153,
+            122
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.38803702148355257,
+          "date_first": "2024-09-25T18:40:37+00:00",
+          "date_last": "2024-09-27T01:05:14+00:00",
+          "error": null,
+          "games": 6760,
+          "games_in_files": 6760,
+          "iterations": 6,
+          "positions": 11237,
+          "se": 0.026803994582759644,
+          "seconds": 0.27,
+          "shards": [
+            321,
+            306
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.5078971336907158,
+          "date_first": "2024-09-04T17:08:06+00:00",
+          "date_last": "2024-09-07T19:11:07+00:00",
+          "error": null,
+          "games": 6869,
+          "games_in_files": 6869,
+          "iterations": 6,
+          "positions": 11346,
+          "se": 0.031883157652944506,
+          "seconds": 0.3,
+          "shards": [
+            47,
+            85
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.450947428432712,
+          "date_first": "2024-09-16T21:51:25+00:00",
+          "date_last": "2024-09-18T04:55:22+00:00",
+          "error": null,
+          "games": 6264,
+          "games_in_files": 6264,
+          "iterations": 6,
+          "positions": 10269,
+          "se": 0.028935505730746693,
+          "seconds": 0.26,
+          "shards": [
+            209,
+            195
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.5142169413266131,
+          "date_first": "2024-09-11T13:46:26+00:00",
+          "date_last": "2024-09-24T23:35:29+00:00",
+          "error": null,
+          "games": 6658,
+          "games_in_files": 6658,
+          "iterations": 6,
+          "positions": 10794,
+          "se": 0.027709161775385738,
+          "seconds": 0.3,
+          "shards": [
+            295,
+            133
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.47198543649260466,
+          "date_first": "2024-09-08T16:54:22+00:00",
+          "date_last": "2024-09-12T07:22:22+00:00",
+          "error": null,
+          "games": 6376,
+          "games_in_files": 6376,
+          "iterations": 6,
+          "positions": 10496,
+          "se": 0.02999928171317958,
+          "seconds": 0.27,
+          "shards": [
+            141,
+            97
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4449189160502142,
+          "date_first": "2024-09-06T13:45:16+00:00",
+          "date_last": "2024-09-30T13:21:49+00:00",
+          "error": null,
+          "games": 6575,
+          "games_in_files": 6575,
+          "iterations": 6,
+          "positions": 10706,
+          "se": 0.029639222104911638,
+          "seconds": 0.26,
+          "shards": [
+            364,
+            70
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.44686688814166126,
+          "date_first": "2024-09-09T14:39:12+00:00",
+          "date_last": "2024-09-13T17:25:57+00:00",
+          "error": null,
+          "games": 6480,
+          "games_in_files": 6480,
+          "iterations": 6,
+          "positions": 10567,
+          "se": 0.028865133975407048,
+          "seconds": 0.26,
+          "shards": [
+            154,
+            108
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4691374646327058,
+          "date_first": "2024-09-09T17:13:20+00:00",
+          "date_last": "2024-09-15T23:24:29+00:00",
+          "error": null,
+          "games": 6896,
+          "games_in_files": 6896,
+          "iterations": 6,
+          "positions": 11368,
+          "se": 0.02885883785755273,
+          "seconds": 0.26,
+          "shards": [
+            182,
+            110
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.5220508560276454,
+          "date_first": "2024-09-14T12:34:41+00:00",
+          "date_last": "2024-09-18T15:45:38+00:00",
+          "error": null,
+          "games": 6285,
+          "games_in_files": 6285,
+          "iterations": 7,
+          "positions": 10405,
+          "se": 0.03140381637816568,
+          "seconds": 0.26,
+          "shards": [
+            215,
+            164
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4586108602105917,
+          "date_first": "2024-09-27T16:30:51+00:00",
+          "date_last": "2024-09-30T18:36:14+00:00",
+          "error": null,
+          "games": 6448,
+          "games_in_files": 6448,
+          "iterations": 7,
+          "positions": 10536,
+          "se": 0.028916565950406006,
+          "seconds": 0.26,
+          "shards": [
+            330,
+            368
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.48766887161342465,
+          "date_first": "2024-09-01T16:24:41+00:00",
+          "date_last": "2024-09-18T21:55:08+00:00",
+          "error": null,
+          "games": 6884,
+          "games_in_files": 6884,
+          "iterations": 7,
+          "positions": 11359,
+          "se": 0.029434406309705948,
+          "seconds": 0.27,
+          "shards": [
+            219,
+            8
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4581962698370643,
+          "date_first": "2024-09-17T08:45:51+00:00",
+          "date_last": "2024-09-22T13:53:56+00:00",
+          "error": null,
+          "games": 6789,
+          "games_in_files": 6789,
+          "iterations": 6,
+          "positions": 11120,
+          "se": 0.027905991484240025,
+          "seconds": 0.25,
+          "shards": [
+            199,
+            263
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.4717001266803757,
+          "date_first": "2024-09-03T18:18:38+00:00",
+          "date_last": "2024-09-29T19:22:07+00:00",
+          "error": null,
+          "games": 8015,
+          "games_in_files": 8015,
+          "iterations": 6,
+          "positions": 13197,
+          "se": 0.030594020845931734,
+          "seconds": 0.28,
+          "shards": [
+            35,
+            356
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.48235320898677475,
+          "date_first": "2024-09-10T13:20:03+00:00",
+          "date_last": "2024-09-12T12:40:41+00:00",
+          "error": null,
+          "games": 6708,
+          "games_in_files": 6708,
+          "iterations": 6,
+          "positions": 11011,
+          "se": 0.02850555447848061,
+          "seconds": 0.25,
+          "shards": [
+            144,
+            120
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.47192052874597656,
+          "date_first": "2024-09-08T21:12:32+00:00",
+          "date_last": "2024-09-28T07:44:34+00:00",
+          "error": null,
+          "games": 6653,
+          "games_in_files": 6653,
+          "iterations": 7,
+          "positions": 11002,
+          "se": 0.027734422906811374,
+          "seconds": 0.27,
+          "shards": [
+            100,
+            336
+          ],
+          "status": "ok"
+        },
+        {
+          "B_P": 0.3967225840744979,
+          "date_first": "2024-09-15T06:58:16+00:00",
+          "date_last": "2024-09-24T08:04:10+00:00",
+          "error": null,
+          "games": 5662,
+          "games_in_files": 5662,
+          "iterations": 6,
+          "positions": 9247,
+          "se": 0.030474020814539125,
+          "seconds": 0.23,
+          "shards": [
+            285,
+            173
+          ],
+          "status": "ok"
+        }
+      ],
+      "groups_failed": 0,
+      "groups_used": 37,
+      "holdout_split": {
+        "difference": 0.0031985767847129143,
+        "early": {
+          "B_P": 0.46911275200050556,
+          "groups": 8,
+          "se": 0.009839737155962506
+        },
+        "first_shards": 16,
+        "later": {
+          "B_P": 0.46591417521579265,
+          "groups": 29,
+          "se": 0.005379438327000831
+        },
+        "reason": null,
+        "rule": "a group is early when its first shard is within the first 16 shards of the permutation (straddling groups go by first shard)",
+        "se": 0.011214222398919803,
+        "z": 0.285225017921975
+      },
+      "p": 0.001594649881658499,
+      "pooled_B_P": 0.46665019979411565,
+      "pooled_se": 0.004720100716880514
+    }
+  ],
+  "code_commit": {
+    "commit": "b02869a6da1c689b59998055d2df456688bd34ad",
+    "dirty": false
+  },
+  "flagged_bands": [
+    7
+  ],
+  "group_min_games": 5000,
+  "library_versions": {
+    "chess": "2.0.0",
+    "duckdb": "2.0.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+    "pyarrow": "26.0.1",
+    "python": "3.13.18",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  },
+  "month": "2024-09",
+  "p_flag": 0.01,
+  "reference_mix": {
+    "path": "manifests/2025-09-reference-mix.json",
+    "sha256": "6ccbc40702aea68cd3edb403dc552d6dd7dfe9bc03e7563f5bf3c73a088ef498",
+    "wL": 0.2016113362971969,
+    "wM": 0.2544700025842428,
+    "wR": 0.24580381172604973
+  },
+  "seconds": 74.6
+}

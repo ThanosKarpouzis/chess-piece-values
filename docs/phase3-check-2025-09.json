@@ -1,0 +1,126 @@
+{
+  "month": "2025-09",
+  "ok": true,
+  "checks": {
+    "plan": {
+      "ok": true
+    },
+    "quota": {
+      "ok": true,
+      "quota": 250000,
+      "bands": {
+        "0": {
+          "taken": 250000,
+          "remaining": 0,
+          "at_quota": true
+        },
+        "1": {
+          "taken": 250000,
+          "remaining": 0,
+          "at_quota": true
+        },
+        "2": {
+          "taken": 250000,
+          "remaining": 0,
+          "at_quota": true
+        },
+        "3": {
+          "taken": 250000,
+          "remaining": 0,
+          "at_quota": true
+        },
+        "4": {
+          "taken": 250000,
+          "remaining": 0,
+          "at_quota": true
+        },
+        "5": {
+          "taken": 250000,
+          "remaining": 0,
+          "at_quota": true
+        },
+        "6": {
+          "taken": 250000,
+          "remaining": 0,
+          "at_quota": true
+        },
+        "7": {
+          "taken": 250000,
+          "remaining": 0,
+          "at_quota": true
+        }
+      }
+    },
+    "files": {
+      "ok": true,
+      "problems": [],
+      "manifest_lines": 16,
+      "files_in_manifest": 52,
+      "files_on_disk": 52,
+      "total_games": 2000000,
+      "total_positions": 3118902
+    },
+    "provenance": {
+      "ok": true,
+      "problems": [],
+      "revision": [
+        "de4e636eddf568a9394cc01fb0b9e1da04a6babf"
+      ],
+      "s5_shards_expected": [
+        44,
+        19
+      ],
+      "s5_shards_done": [
+        19,
+        44
+      ]
+    },
+    "size": {
+      "ok": true,
+      "working_tree_bytes": 84902566,
+      "working_tree_mb": 84.902566,
+      "git_history_only": {
+        "bytes": 4854850,
+        "blobs": 4,
+        "all_blobs": 283,
+        "head_blobs": 279
+      },
+      "git_history_only_bytes": 4854850,
+      "repository_bytes": 89757416,
+      "repository_mb": 89.757416,
+      "gated_on": "repository",
+      "budget_bytes": 100000000,
+      "per_month_bytes": {
+        "2024-09": 41319850,
+        "2025-09": 43582716
+      },
+      "note": "working-tree files under data/ excluding data/local; history-only is the blob bytes under data/ in reachable commits that are not at HEAD (spec items 4 and 5); null means git failed and the check fails closed unless --no-git"
+    },
+    "combined_counts": {
+      "ok": true,
+      "status": "present",
+      "sum_n": 3118902,
+      "total_positions": 3118902,
+      "required": true
+    },
+    "reference_mix": {
+      "ok": true,
+      "present": true,
+      "required": true,
+      "path": "manifests/2025-09-reference-mix.json",
+      "all_subchecks_pass": true,
+      "subchecks": {
+        "allow_incomplete_false": true,
+        "code_commit_clean": true,
+        "shards_match_manifest": true,
+        "sha256_match": true,
+        "n_positions_match": true,
+        "shares_recomputed_equal": true
+      },
+      "errors": [],
+      "role": "main",
+      "allow_dirty": false,
+      "force": false
+    }
+  }
+}

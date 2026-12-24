@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+/scratch/
+*.parquet
+!data/**/*.parquet
+!extension/**/*.parquet
+.tmp/
+*.tmp
+data/local/
+data/replicates/.lock
+data/replicates/**/.*.tmp-*
+extension/**/.lock
+extension/**/.*.tmp-*

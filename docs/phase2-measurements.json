@@ -1,0 +1,53 @@
+{
+  "month": "2025-09",
+  "shard": 44,
+  "manifest_timings_s": {
+    "download": 1.085,
+    "filter": 2.536,
+    "replay": 67.335,
+    "write": 1.633
+  },
+  "games": 125000,
+  "positions": 195098,
+  "file_sizes_bytes": {
+    "data/games/2025-09/shard-00044.parquet": 903930,
+    "data/positions/2025-09/shard-00044.parquet": 1313387,
+    "data/counts/2025-09/shard-00044.parquet": 194255,
+    "data/games/2025-09/s5-shard-00044.parquet": 658542,
+    "data/positions/2025-09/s5-shard-00044.parquet": 1210245
+  },
+  "per_game": {
+    "games_bytes": 7.23144,
+    "positions_bytes": 10.507096,
+    "counts_bytes": 1.55404,
+    "positions_per_game": 1.560784
+  },
+  "projected_month_mb": {
+    "games_bytes": 14.46288,
+    "positions_bytes": 21.014192,
+    "counts_bytes": 3.10808
+  },
+  "budget": {
+    "main_month_rows_mb": 35.477072,
+    "counts_month_mb_upper": 3.10808,
+    "s5_month_mb_upper": 3.737574,
+    "main_plus_holdout_rows_counts_s5_mb": 84.645452,
+    "main_rows_plus_holdout_counts_mb": 45.430806000000004,
+    "rule": "full"
+  },
+  "glm": {
+    "band": 7,
+    "rows_one_band_chunk": 25571,
+    "fit_s_one_band_chunk": 0.14084411100020588,
+    "converged": true,
+    "iterations": 9,
+    "rows_full_band": 390196,
+    "fit_s_full_band": 2.816490154999883,
+    "converged_full": true,
+    "iterations_full": 9,
+    "columns": 31,
+    "fits_per_month_upper": 20808,
+    "bootstrap_hours_per_month_on_4_procs_upper": 4.0698282739748315,
+    "bootstrap_hours_two_months_upper": 8.139656547949663
+  }
+}

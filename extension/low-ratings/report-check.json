@@ -1,0 +1,158 @@
+{
+ "compared": 10566,
+ "inputs_read_but_not_listed": [
+  "data/games/2025-09/shard-00003.parquet",
+  "data/games/2025-09/shard-00004.parquet",
+  "data/games/2025-09/shard-00007.parquet",
+  "data/games/2025-09/shard-00008.parquet",
+  "data/games/2025-09/shard-00009.parquet",
+  "data/games/2025-09/shard-00010.parquet",
+  "data/games/2025-09/shard-00019.parquet",
+  "data/games/2025-09/shard-00028.parquet",
+  "data/games/2025-09/shard-00029.parquet",
+  "data/games/2025-09/shard-00031.parquet",
+  "data/games/2025-09/shard-00032.parquet",
+  "data/games/2025-09/shard-00037.parquet",
+  "data/games/2025-09/shard-00038.parquet",
+  "data/games/2025-09/shard-00041.parquet",
+  "data/games/2025-09/shard-00044.parquet",
+  "data/games/2025-09/shard-00055.parquet",
+  "data/positions/2025-09/shard-00003.parquet",
+  "data/positions/2025-09/shard-00004.parquet",
+  "data/positions/2025-09/shard-00007.parquet",
+  "data/positions/2025-09/shard-00008.parquet",
+  "data/positions/2025-09/shard-00009.parquet",
+  "data/positions/2025-09/shard-00010.parquet",
+  "data/positions/2025-09/shard-00019.parquet",
+  "data/positions/2025-09/shard-00028.parquet",
+  "data/positions/2025-09/shard-00029.parquet",
+  "data/positions/2025-09/shard-00031.parquet",
+  "data/positions/2025-09/shard-00032.parquet",
+  "data/positions/2025-09/shard-00037.parquet",
+  "data/positions/2025-09/shard-00038.parquet",
+  "data/positions/2025-09/shard-00041.parquet",
+  "data/positions/2025-09/shard-00044.parquet",
+  "data/positions/2025-09/shard-00055.parquet",
+  "data/replicates/2025-09/primary/seeds.json",
+  "extension/low-ratings/positions/shard-00000.parquet",
+  "extension/low-ratings/positions/shard-00001.parquet",
+  "extension/low-ratings/positions/shard-00002.parquet",
+  "extension/low-ratings/positions/shard-00003.parquet",
+  "extension/low-ratings/positions/shard-00004.parquet",
+  "extension/low-ratings/positions/shard-00005.parquet",
+  "extension/low-ratings/positions/shard-00006.parquet",
+  "extension/low-ratings/positions/shard-00007.parquet",
+  "extension/low-ratings/positions/shard-00008.parquet",
+  "extension/low-ratings/positions/shard-00009.parquet",
+  "extension/low-ratings/positions/shard-00010.parquet",
+  "extension/low-ratings/positions/shard-00011.parquet",
+  "extension/low-ratings/positions/shard-00012.parquet",
+  "extension/low-ratings/positions/shard-00013.parquet",
+  "extension/low-ratings/positions/shard-00014.parquet",
+  "extension/low-ratings/positions/shard-00015.parquet",
+  "extension/low-ratings/positions/shard-00016.parquet",
+  "extension/low-ratings/positions/shard-00017.parquet",
+  "extension/low-ratings/positions/shard-00018.parquet",
+  "extension/low-ratings/positions/shard-00019.parquet",
+  "extension/low-ratings/positions/shard-00020.parquet",
+  "extension/low-ratings/positions/shard-00021.parquet",
+  "extension/low-ratings/positions/shard-00022.parquet",
+  "extension/low-ratings/positions/shard-00023.parquet",
+  "extension/low-ratings/positions/shard-00024.parquet",
+  "extension/low-ratings/positions/shard-00025.parquet",
+  "extension/low-ratings/positions/shard-00026.parquet",
+  "extension/low-ratings/positions/shard-00027.parquet",
+  "extension/low-ratings/positions/shard-00028.parquet",
+  "extension/low-ratings/positions/shard-00029.parquet",
+  "extension/low-ratings/positions/shard-00030.parquet",
+  "extension/low-ratings/positions/shard-00031.parquet",
+  "extension/low-ratings/positions/shard-00032.parquet",
+  "extension/low-ratings/positions/shard-00033.parquet",
+  "extension/low-ratings/positions/shard-00034.parquet",
+  "extension/low-ratings/positions/shard-00035.parquet",
+  "extension/low-ratings/positions/shard-00036.parquet",
+  "extension/low-ratings/positions/shard-00037.parquet",
+  "extension/low-ratings/positions/shard-00038.parquet",
+  "extension/low-ratings/positions/shard-00039.parquet",
+  "extension/low-ratings/positions/shard-00040.parquet",
+  "extension/low-ratings/positions/shard-00041.parquet",
+  "extension/low-ratings/positions/shard-00042.parquet",
+  "extension/low-ratings/positions/shard-00043.parquet",
+  "extension/low-ratings/positions/shard-00044.parquet",
+  "extension/low-ratings/positions/shard-00045.parquet",
+  "extension/low-ratings/positions/shard-00046.parquet",
+  "extension/low-ratings/positions/shard-00047.parquet",
+  "extension/low-ratings/positions/shard-00048.parquet",
+  "extension/low-ratings/positions/shard-00049.parquet",
+  "extension/low-ratings/positions/shard-00050.parquet",
+  "extension/low-ratings/positions/shard-00051.parquet",
+  "extension/low-ratings/positions/shard-00052.parquet",
+  "extension/low-ratings/positions/shard-00053.parquet",
+  "extension/low-ratings/positions/shard-00054.parquet",
+  "extension/low-ratings/positions/shard-00055.parquet",
+  "extension/low-ratings/positions/shard-00056.parquet",
+  "extension/low-ratings/positions/shard-00057.parquet",
+  "extension/low-ratings/positions/shard-00058.parquet",
+  "extension/low-ratings/positions/shard-00059.parquet",
+  "extension/low-ratings/positions/shard-00060.parquet",
+  "extension/low-ratings/positions/shard-00061.parquet",
+  "extension/low-ratings/replicates/2025-09/S7/seeds.json",
+  "extension/low-ratings/replicates/2025-09/primary/seeds.json"
+ ],
+ "integrity": [],
+ "mismatches": [],
+ "missing": [],
+ "not_compared": [
+  {
+   "pattern": "allow_dirty",
+   "reason": "build metadata"
+  },
+  {
+   "pattern": "code_commit/**",
+   "reason": "build metadata"
+  },
+  {
+   "pattern": "created_utc",
+   "reason": "build metadata"
+  },
+  {
+   "pattern": "library_versions/**",
+   "reason": "build metadata"
+  },
+  {
+   "pattern": "licence",
+   "reason": "free text"
+  },
+  {
+   "pattern": "limits/**",
+   "reason": "free text"
+  },
+  {
+   "pattern": "term",
+   "reason": "free text"
+  },
+  {
+   "pattern": "units",
+   "reason": "free text"
+  },
+  {
+   "pattern": "sensitivities/*/what",
+   "reason": "free text"
+  },
+  {
+   "pattern": "descriptives/*/sample",
+   "reason": "internal name of the loaded sample; the games and positions counts are compared"
+  },
+  {
+   "pattern": "descriptives/*/fit_id",
+   "reason": "internal name of the fit"
+  },
+  {
+   "pattern": "**/unavailable_reason",
+   "reason": "free text: only whether a reason is given is compared"
+  }
+ ],
+ "ok": true,
+ "report_sha256": "e17c94bc65b7f5f7eb36af1c74d944bfc8716d2feb814ed26adbfc8a36c8e929",
+ "unmapped": []
+}

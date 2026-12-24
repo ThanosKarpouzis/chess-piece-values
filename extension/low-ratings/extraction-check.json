@@ -1,0 +1,260 @@
+{
+  "month": "2025-09",
+  "ok": true,
+  "allow_incomplete": false,
+  "checks_ok": true,
+  "note": "Spec check 4 also needs the full test suite (uv run pytest), which is run separately and is not covered by this file.",
+  "totals": {
+    "games_per_band": {
+      "100": 43272,
+      "101": 250046
+    },
+    "positions_per_band": {
+      "100": 51573,
+      "101": 316212
+    },
+    "selected_per_band_class": {
+      "100": {
+        "0": 15977,
+        "1": 27295
+      },
+      "101": {
+        "0": 129465,
+        "1": 120581
+      }
+    },
+    "eligible_per_band_class": {
+      "100": {
+        "0": 15989,
+        "1": 27314
+      },
+      "101": {
+        "0": 183262,
+        "1": 171077
+      }
+    }
+  },
+  "pinned_games_sha256": {
+    "0": "5e28072364e178de45e1eff65f195eec0f4e25be780fd1cc09cfc4900801a489",
+    "1": "9806e657607e739e489b74e440a576807330d57d26983fc9f275993b9b3e278b",
+    "2": "0e08891d670de774dcef6a3e8848517125b563cac84f7c7aa2ecf0aa6eca9b72",
+    "3": "6715f9474f6e4e6b2b9bf02130eb9ba59771db70a5fc158418cbe25783e45be6",
+    "4": "73afc5d616ffa449dc35c1e8a821e8f176840be32e2e860ceb16496684657570",
+    "5": "410de0004cb5a60906b3cc144e9471a309114b0908c64cf3c8a23a0d687ccd41",
+    "6": "3e2682c54a85efba2467c7a08e1487550ea01dc602861c6ff729c0157f5a949b",
+    "7": "5044508458fd383b7d0c66ccf5b90d1cbcd4a490493d9f3a3d1d64dcdf83e467",
+    "8": "0e91946d20d1f8c139dd99bb08dc950c2356a657c01e75bd6b90b609f8f55693",
+    "9": "7e7cb2cd035f0f00f55f4c63b6758d12acf1ee306412d7fafeebe00fa4f676a2",
+    "10": "b390135db3fedbabe975c1c3eaffcbbeb251e3b2022b311e35929c847fca5c84",
+    "11": "971a4109a091cc06cd3f4f52b57c3f459832d9de38b924da7abb5e9b9739cd60",
+    "12": "acd03fcc1c2624c6b420832ad57a73a4d6b170244ca907d14a9dbfd384359deb",
+    "13": "6e2b48319946f31a005622b6583b480e52cca6cced5125550e0cb0805b38a345",
+    "14": "71e2ab378f15585d8f832da9c2effd44e292ca8d89bbedff63b349e925d3928f",
+    "15": "23f515ea78139e512541269c988fcdb3250119876492428d5aad3056d77dfef6",
+    "16": "debdb1272ac81bf6ec90c27610a31b6bee7da02e793fdc796747ad12647f4fd0",
+    "17": "7c2942e6e2919995577bdfdeeebeaeeecbe48d0e15f35d61b8815b1205361200",
+    "18": "216c615c9532454c29c849a367772352129511fe10c5e35bc27ade2fe287e290",
+    "19": "ee6c6d1ffee65d4852ad260cc20fa3de0158a0a807e59ba1fb223611555ce618",
+    "20": "449dde1b06e4f2b8a38a5138ee0253b375912fb298658708abf24113c82bf901",
+    "21": "2cc208ae9e68639b7935342f10be3b3ba6ffaa2670fab315e18d66e4af1795f0",
+    "22": "35808f736ea40e42f43bc1ed015ee315928cc94f17d7cc9465eaaeb383e924de",
+    "23": "d197defb40ebb8add5772b9b13be29db9d09c129726e6ef95ddb21335c9d682b",
+    "24": "a535e8be97752eb97736200d5fbc173b8b785cb0f4549d7b1bf2e3e5697452f1",
+    "25": "dd987ad9bb89e4929a80b33c61e28ad69d778489170b7cff02d8d8b9b2b05e51",
+    "26": "f4ac3ffc09fd445f0e52b7f37e3585606289bd8effd469bac7d68e9453122d57",
+    "27": "1fa507bdeb06a4a2aa91dc78143861514db207ef7445cf116d5db198512fe9a0",
+    "28": "fc7e2b70a943c7981aeb3742204253b77b6adb4c71b50b45e4d0f0c479b11709",
+    "29": "2ff8ac65ae77583cd6912e1db762b61beb2d76aaf20a0e17fa99805383182159",
+    "30": "6cbbbbd54076017a8a41fee92ee63d45311527a7338e6f5eefeb349684805795",
+    "31": "b57528db1a07fcbc1f1e1b43811f699fadd392afb5cfb8699afcaf952bb3cf71",
+    "32": "de44766ae595045c9dfb06ee3cd377f9a0f25014bbfa17bab3c17918f0314e51",
+    "33": "e4d5795fc33ec36a33d81361f17452a7f0a5b30f08579bd464ba804d937074ff",
+    "34": "bb3d72d4e450b2d9b73218e6ba549dd44e6c30ca99815b002fe73bf870f34293",
+    "35": "b11b82221147deaf82ef54103ba399b7943df36f3decba2fa7fc0841054a2c9b",
+    "36": "73127f3325a4acfdc4002c8a70b6bb2ac8b324ce51a02801d1c1c5a6f71c5187",
+    "37": "3ebbfe623b8a7024354fe99e208b02806ed16cb60197145e13781238556c7039",
+    "38": "5d8a418cc14583934f04b78963d0de5ddb7dd0ae5486041cf37da862a9a75288",
+    "39": "7999255dff7bcfd0a0b11c422ff145c2b192620d5128f8f92633f1fbfa727dde",
+    "40": "3b9cf2fc9f86ecc17182a25751c9a86d496edde27cb1972e828236dc799b02c5",
+    "41": "3f192a878c65818f245dc295e312b09045e0a29fed221fb367a2ba1dfc4e35f3",
+    "42": "b722fbc9a6ba9b2ec60d059914adf1ff6b98274c1785076c1af06ebbf0a33889",
+    "43": "08c1e00db0e53c73894bef14d2cfd3be675ee064f7e72e1f3887d8c1d3cbe816",
+    "44": "67df13eb9a887e94c20d9a0047fa962c8c0a94184763acf68e223e3f31589232",
+    "45": "617e48f05b4d38faf268d99edb51c8cc0b2cc091e995bf9ede541047bf56101d",
+    "46": "b6ed26d1887b4073c86d6295eec3d7b26fe5f55d7ff8585518ce3bd49235d72d",
+    "47": "c4f571c81eb22d95fe12bc9f01cc72e61aba2c62549ea9e20125b104e444d550",
+    "48": "95444d5a1d892f7dba72e3f5aa571ba9a2baf3a4a5da098aefc9233a8c92e054",
+    "49": "05acb67981b52c57a0f142b6ff1b231e958508c1a97f9f3e7ff1960e9b31fa7a",
+    "50": "676287c0c16d26e7b7dfb7554285ecbc2ad328f99c41d327bf081b92f57c708b",
+    "51": "cbfacf081d9cf7a0497c38d389b75d29d0f64cec08680498572021699397ab03",
+    "52": "1968017206d58c41cb34f5ebf1847c5213d049dd520d894354ead48518a96d49",
+    "53": "7625a79f89e09dd337647e8c3b19c9f3977331fb70cfe0a6c43c449e46533c71",
+    "54": "886ad0fe5d4d7c8d4781d6137c29c90794d7822fba51f04c17f1203a49ed22ef",
+    "55": "9c1757e9e26c45662defb0c4e81d8c4e4a013394b234d7c61c5c81a968b7ab1d",
+    "56": "12d801b32fe100b32984cb3917d52bf47a721b15d5c1926e6ea7eb88a9b51ab5",
+    "57": "5154d3964a22d0892e20f7e89783123425bfa6657f4f7363f3e92b132d0152c5",
+    "58": "2893922d5955ca1f38c64cd483f2b2f0060ab3983d5fba0a9e34ff2da1fe43c5",
+    "59": "40e2cbd612754d594b6677eb783375f24fd96587e99dab4279062213ace226a8",
+    "60": "e612d1b942278c4b7f02f760c430ac7bc8ec6d7f7f2fa602d05992bd6da00e0b",
+    "61": "947af5035f6284297044560229bd73664c936191d13c2436714992c0dc97e7aa"
+  },
+  "checks": {
+    "files": {
+      "ok": true,
+      "problems": [],
+      "warnings": [],
+      "manifest_lines": 62,
+      "games_sha256": {
+        "0": "5e28072364e178de45e1eff65f195eec0f4e25be780fd1cc09cfc4900801a489",
+        "1": "9806e657607e739e489b74e440a576807330d57d26983fc9f275993b9b3e278b",
+        "2": "0e08891d670de774dcef6a3e8848517125b563cac84f7c7aa2ecf0aa6eca9b72",
+        "3": "6715f9474f6e4e6b2b9bf02130eb9ba59771db70a5fc158418cbe25783e45be6",
+        "4": "73afc5d616ffa449dc35c1e8a821e8f176840be32e2e860ceb16496684657570",
+        "5": "410de0004cb5a60906b3cc144e9471a309114b0908c64cf3c8a23a0d687ccd41",
+        "6": "3e2682c54a85efba2467c7a08e1487550ea01dc602861c6ff729c0157f5a949b",
+        "7": "5044508458fd383b7d0c66ccf5b90d1cbcd4a490493d9f3a3d1d64dcdf83e467",
+        "8": "0e91946d20d1f8c139dd99bb08dc950c2356a657c01e75bd6b90b609f8f55693",
+        "9": "7e7cb2cd035f0f00f55f4c63b6758d12acf1ee306412d7fafeebe00fa4f676a2",
+        "10": "b390135db3fedbabe975c1c3eaffcbbeb251e3b2022b311e35929c847fca5c84",
+        "11": "971a4109a091cc06cd3f4f52b57c3f459832d9de38b924da7abb5e9b9739cd60",
+        "12": "acd03fcc1c2624c6b420832ad57a73a4d6b170244ca907d14a9dbfd384359deb",
+        "13": "6e2b48319946f31a005622b6583b480e52cca6cced5125550e0cb0805b38a345",
+        "14": "71e2ab378f15585d8f832da9c2effd44e292ca8d89bbedff63b349e925d3928f",
+        "15": "23f515ea78139e512541269c988fcdb3250119876492428d5aad3056d77dfef6",
+        "16": "debdb1272ac81bf6ec90c27610a31b6bee7da02e793fdc796747ad12647f4fd0",
+        "17": "7c2942e6e2919995577bdfdeeebeaeeecbe48d0e15f35d61b8815b1205361200",
+        "18": "216c615c9532454c29c849a367772352129511fe10c5e35bc27ade2fe287e290",
+        "19": "ee6c6d1ffee65d4852ad260cc20fa3de0158a0a807e59ba1fb223611555ce618",
+        "20": "449dde1b06e4f2b8a38a5138ee0253b375912fb298658708abf24113c82bf901",
+        "21": "2cc208ae9e68639b7935342f10be3b3ba6ffaa2670fab315e18d66e4af1795f0",
+        "22": "35808f736ea40e42f43bc1ed015ee315928cc94f17d7cc9465eaaeb383e924de",
+        "23": "d197defb40ebb8add5772b9b13be29db9d09c129726e6ef95ddb21335c9d682b",
+        "24": "a535e8be97752eb97736200d5fbc173b8b785cb0f4549d7b1bf2e3e5697452f1",
+        "25": "dd987ad9bb89e4929a80b33c61e28ad69d778489170b7cff02d8d8b9b2b05e51",
+        "26": "f4ac3ffc09fd445f0e52b7f37e3585606289bd8effd469bac7d68e9453122d57",
+        "27": "1fa507bdeb06a4a2aa91dc78143861514db207ef7445cf116d5db198512fe9a0",
+        "28": "fc7e2b70a943c7981aeb3742204253b77b6adb4c71b50b45e4d0f0c479b11709",
+        "29": "2ff8ac65ae77583cd6912e1db762b61beb2d76aaf20a0e17fa99805383182159",
+        "30": "6cbbbbd54076017a8a41fee92ee63d45311527a7338e6f5eefeb349684805795",
+        "31": "b57528db1a07fcbc1f1e1b43811f699fadd392afb5cfb8699afcaf952bb3cf71",
+        "32": "de44766ae595045c9dfb06ee3cd377f9a0f25014bbfa17bab3c17918f0314e51",
+        "33": "e4d5795fc33ec36a33d81361f17452a7f0a5b30f08579bd464ba804d937074ff",
+        "34": "bb3d72d4e450b2d9b73218e6ba549dd44e6c30ca99815b002fe73bf870f34293",
+        "35": "b11b82221147deaf82ef54103ba399b7943df36f3decba2fa7fc0841054a2c9b",
+        "36": "73127f3325a4acfdc4002c8a70b6bb2ac8b324ce51a02801d1c1c5a6f71c5187",
+        "37": "3ebbfe623b8a7024354fe99e208b02806ed16cb60197145e13781238556c7039",
+        "38": "5d8a418cc14583934f04b78963d0de5ddb7dd0ae5486041cf37da862a9a75288",
+        "39": "7999255dff7bcfd0a0b11c422ff145c2b192620d5128f8f92633f1fbfa727dde",
+        "40": "3b9cf2fc9f86ecc17182a25751c9a86d496edde27cb1972e828236dc799b02c5",
+        "41": "3f192a878c65818f245dc295e312b09045e0a29fed221fb367a2ba1dfc4e35f3",
+        "42": "b722fbc9a6ba9b2ec60d059914adf1ff6b98274c1785076c1af06ebbf0a33889",
+        "43": "08c1e00db0e53c73894bef14d2cfd3be675ee064f7e72e1f3887d8c1d3cbe816",
+        "44": "67df13eb9a887e94c20d9a0047fa962c8c0a94184763acf68e223e3f31589232",
+        "45": "617e48f05b4d38faf268d99edb51c8cc0b2cc091e995bf9ede541047bf56101d",
+        "46": "b6ed26d1887b4073c86d6295eec3d7b26fe5f55d7ff8585518ce3bd49235d72d",
+        "47": "c4f571c81eb22d95fe12bc9f01cc72e61aba2c62549ea9e20125b104e444d550",
+        "48": "95444d5a1d892f7dba72e3f5aa571ba9a2baf3a4a5da098aefc9233a8c92e054",
+        "49": "05acb67981b52c57a0f142b6ff1b231e958508c1a97f9f3e7ff1960e9b31fa7a",
+        "50": "676287c0c16d26e7b7dfb7554285ecbc2ad328f99c41d327bf081b92f57c708b",
+        "51": "cbfacf081d9cf7a0497c38d389b75d29d0f64cec08680498572021699397ab03",
+        "52": "1968017206d58c41cb34f5ebf1847c5213d049dd520d894354ead48518a96d49",
+        "53": "7625a79f89e09dd337647e8c3b19c9f3977331fb70cfe0a6c43c449e46533c71",
+        "54": "886ad0fe5d4d7c8d4781d6137c29c90794d7822fba51f04c17f1203a49ed22ef",
+        "55": "9c1757e9e26c45662defb0c4e81d8c4e4a013394b234d7c61c5c81a968b7ab1d",
+        "56": "12d801b32fe100b32984cb3917d52bf47a721b15d5c1926e6ea7eb88a9b51ab5",
+        "57": "5154d3964a22d0892e20f7e89783123425bfa6657f4f7363f3e92b132d0152c5",
+        "58": "2893922d5955ca1f38c64cd483f2b2f0060ab3983d5fba0a9e34ff2da1fe43c5",
+        "59": "40e2cbd612754d594b6677eb783375f24fd96587e99dab4279062213ace226a8",
+        "60": "e612d1b942278c4b7f02f760c430ac7bc8ec6d7f7f2fa602d05992bd6da00e0b",
+        "61": "947af5035f6284297044560229bd73664c936191d13c2436714992c0dc97e7aa"
+      }
+    },
+    "provenance": {
+      "ok": true,
+      "problems": [],
+      "revision": "de4e636eddf568a9394cc01fb0b9e1da04a6babf",
+      "code_commits": [
+        "96817fff001c2c44cf018646cbb9c6d3a0d3b69b"
+      ]
+    },
+    "players": {
+      "ok": true,
+      "problems": [],
+      "players_per_band": {
+        "100": 15409,
+        "101": 64156
+      }
+    },
+    "below_400": {
+      "ok": true,
+      "total": 0
+    },
+    "main_study_untouched": {
+      "ok": true,
+      "problems": [],
+      "compared_with": "57334dfec4dd32926881b81040c38a81a5eae43a",
+      "paths": [
+        "data",
+        "manifests",
+        "reports",
+        "src/piecevalue",
+        "src/piecevalue_check",
+        "uv.lock",
+        "scripts/check_month.py"
+      ]
+    },
+    "git_files": {
+      "ok": true,
+      "problems": []
+    },
+    "size": {
+      "ok": true,
+      "trees": {
+        "data": {
+          "working_tree_bytes": 90116253,
+          "history_only_bytes": 4854850
+        },
+        "extension": {
+          "working_tree_bytes": 7009568,
+          "history_only_bytes": 45707
+        }
+      },
+      "working_tree_bytes": 97125821,
+      "history_only_bytes": 4900557,
+      "history_only_blobs": 5,
+      "total_bytes": 102026378,
+      "budget_bytes": 150000000,
+      "gated_on": "total",
+      "git_error": null
+    },
+    "eligible_counts": {
+      "ok": true,
+      "shards_checked": [
+        44,
+        19,
+        41,
+        10,
+        4,
+        3,
+        31,
+        28,
+        38,
+        7,
+        55,
+        9,
+        8,
+        32,
+        29,
+        37
+      ],
+      "problems": []
+    },
+    "same_rows": {
+      "ok": true,
+      "problems": [],
+      "shard": 44,
+      "games": 15625,
+      "positions": 21715
+    }
+  }
+}

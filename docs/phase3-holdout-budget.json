@@ -1,0 +1,75 @@
+{
+  "month": "2024-09",
+  "shard": 236,
+  "manifest_timings_s": {
+    "download": 9.155,
+    "filter": 0.425,
+    "replay": 36.192,
+    "write": 0.777
+  },
+  "games": 82133,
+  "positions": 128052,
+  "file_sizes_bytes": {
+    "data/games/2024-09/shard-00236.parquet": 511961,
+    "data/positions/2024-09/shard-00236.parquet": 846142,
+    "data/counts/2024-09/shard-00236.parquet": 130389,
+    "data/games/2024-09/s5-shard-00236.parquet": 152087,
+    "data/positions/2024-09/s5-shard-00236.parquet": 277690
+  },
+  "per_game": {
+    "games_bytes": 6.2333166936554125,
+    "positions_bytes": 10.302095381880608,
+    "counts_bytes": 1.587534852008328,
+    "positions_per_game": 1.55908100276381
+  },
+  "projected_month_mb": {
+    "games_bytes": 12.466633387310825,
+    "positions_bytes": 20.604190763761217,
+    "counts_bytes": 3.175069704016656
+  },
+  "budget": {
+    "main_month": "2025-09",
+    "main_month_status": {
+      "complete": true,
+      "games_per_band": {
+        "0": 250000,
+        "1": 250000,
+        "2": 250000,
+        "3": 250000,
+        "4": 250000,
+        "5": 250000,
+        "6": 250000,
+        "7": 250000
+      },
+      "quota": 250000,
+      "manifest_lines": 16
+    },
+    "main_actual_bytes": {
+      "games": 15779407,
+      "positions": 23387615,
+      "counts": 3094850,
+      "counts_combined": 1320844,
+      "total": 43582716
+    },
+    "main_actual_mb": 43.582716,
+    "main_actual_is_final": true,
+    "git_history_only": {
+      "bytes": 4854850,
+      "blobs": 4,
+      "all_blobs": 57,
+      "head_blobs": 53
+    },
+    "git_history_only_mb": 4.85485,
+    "holdout_rows_mb_projected": 33.070824151072046,
+    "holdout_chunk_counts_mb_upper": 3.175069704016656,
+    "holdout_combined_counts_mb_upper": 3.175069704016656,
+    "holdout_counts_mb_upper": 6.350139408033312,
+    "holdout_s5_mb_projected": 0.859554,
+    "s5_note": null,
+    "notes": [],
+    "projected_total_mb": 88.71808355910535,
+    "threshold_mb": 90,
+    "budget_mb": 100,
+    "rule": "full"
+  }
+}

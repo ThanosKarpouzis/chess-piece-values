@@ -1,0 +1,59 @@
+{
+ "scheme_version": 1,
+ "bit_generator": "numpy.random.default_rng(SeedSequence) (PCG64)",
+ "seed_sequence": {
+  "entropy": 202612206404,
+  "spawn_key": "(month_int, fit_index, band, replicate)"
+ },
+ "month": "2025-09",
+ "month_int": 202509,
+ "fit_id": "S7",
+ "fit_index": 8,
+ "fit_ids": [
+  "primary",
+  "S1",
+  "S2",
+  "S3",
+  "S4",
+  "S5-without",
+  "S5-with",
+  "S6",
+  "S7",
+  "S8-blitz",
+  "S8-rapid"
+ ],
+ "resample_unit": "player",
+ "draw": "counts = bincount(rng.integers(0, K, size=K), minlength=K): multinomial with K draws over K units, equal probabilities",
+ "units": "K = N distinct players of white_player and black_player, sorted by id",
+ "game_weight": "counts[white] * counts[black] * base_weight[game]",
+ "start_params": "point estimate params from point-band<b>.json (NaN entries set to 0)",
+ "glm_settings": {
+  "library": "statsmodels",
+  "family": "Binomial",
+  "link": "logit",
+  "method": "IRLS",
+  "wls_method": "lstsq",
+  "tol": 1e-08,
+  "tol_criterion": "absolute change in deviance between iterations (statsmodels default)",
+  "maxiter": 100,
+  "scale_iterations": "binomial default (fixed at 1); does not affect coefficients",
+  "scale_covariance": "Pearson chi2 / df_resid after convergence (quasi-likelihood)",
+  "zero_weight_rows": "removed before fitting",
+  "all_zero_columns": "removed; coefficient and standard error NaN",
+  "rank_deficient": "not fitted; counted as not converged"
+ },
+ "ordered_logit_settings": {
+  "library": "piecevalue.sensitivity (numpy)",
+  "model": "cumulative logit, P(y <= j) = F(cut_j - x'b), categories loss < draw < win",
+  "method": "Newton-Raphson with analytic gradient and Hessian, step halving",
+  "tol": 1e-08,
+  "tol_criterion": "absolute change in 2 x weighted log-likelihood between iterations (the GLM deviance criterion)",
+  "maxiter": 100,
+  "start": "slopes 0, thresholds at the logits of the weighted cumulative shares, or start_params",
+  "zero_weight_rows": "removed before fitting",
+  "all_zero_columns": "removed; coefficient NaN",
+  "rank_deficient": "slopes with a constant column rank deficient: not fitted, counted as not converged",
+  "missing_category": "an outcome with no positive-weight row: not fitted, counted as not converged"
+ },
+ "numpy_version": "2.5.5"
+}

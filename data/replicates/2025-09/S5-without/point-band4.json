@@ -1,0 +1,218 @@
+{
+ "month": "2025-09",
+ "fit_id": "S5-without",
+ "band": 4,
+ "names": [
+  "const",
+  "dP",
+  "dN",
+  "dB",
+  "dR",
+  "dQ",
+  "dP_R",
+  "dN_R",
+  "dB_R",
+  "dR_R",
+  "dQ_R",
+  "dP_M",
+  "dN_M",
+  "dB_M",
+  "dR_M",
+  "dQ_M",
+  "dP_L",
+  "dN_L",
+  "dB_L",
+  "dR_L",
+  "dQ_L",
+  "BP",
+  "EXCH",
+  "MvR",
+  "QvRR",
+  "dRating",
+  "STM",
+  "Mid",
+  "Light",
+  "Class",
+  "Clock"
+ ],
+ "params": [
+  -0.04408327702828908,
+  0.23764566483214145,
+  0.907171382745758,
+  0.9228085350541883,
+  1.126702871075667,
+  3.0037517744193507,
+  -0.016449753011160965,
+  0.03874128833648881,
+  0.09936618976176885,
+  0.16875704908688477,
+  0.22358091685303016,
+  0.16354750163309392,
+  0.48755101188245487,
+  0.4942404823476249,
+  0.641146229576212,
+  0.9186524077098667,
+  0.4126259007238974,
+  0.6985652093810277,
+  0.6300023076921079,
+  1.1009503189800058,
+  1.0955528310084846,
+  0.12776980779552616,
+  0.3939000965783433,
+  -0.32737694093558656,
+  0.020669516262410138,
+  0.37189654199473193,
+  0.2036814945139455,
+  -0.005373669814318489,
+  -0.053175198004241614,
+  0.0005940508525035049,
+  0.23333562304258523
+ ],
+ "converged": true,
+ "iterations": 7,
+ "error": null,
+ "zero_columns": [],
+ "separation": false,
+ "sparse": {
+  "bishop_pair": {
+   "n_games": 10613,
+   "n_games_weighted": 76133.56739533607,
+   "white_win": true,
+   "black_win": true,
+   "sufficient": true
+  },
+  "exchange": {
+   "n_games": 2869,
+   "n_games_weighted": 20581.801614479155,
+   "white_win": true,
+   "black_win": true,
+   "sufficient": true
+  },
+  "minors_vs_rook": {
+   "n_games": 567,
+   "n_games_weighted": 4067.067659735263,
+   "white_win": true,
+   "black_win": true,
+   "sufficient": true
+  },
+  "queen_vs_rooks": {
+   "n_games": 99,
+   "n_games_weighted": 710.3543173167196,
+   "white_win": true,
+   "black_win": true,
+   "sufficient": false
+  }
+ },
+ "derived": {
+  "B_P": 0.3584102452390453,
+  "B_N": 1.1815999116977636,
+  "B_B": 1.2000181071986862,
+  "B_R": 1.5533005447003838,
+  "B_Q": 3.513354166818779,
+  "v_N": 3.296780511700171,
+  "v_B": 3.348169097114738,
+  "v_R": 4.333862006830732,
+  "v_Q": 9.802605292366886,
+  "imb_bishop_pair": 0.3564903891358039,
+  "imb_exchange": 2.1104073945375617,
+  "imb_minors_vs_rook": 1.3976735875013062,
+  "imb_queen_vs_rooks": null,
+  "dep_bishop_pair": 0.3564903891358039,
+  "dep_exchange": 1.0990201921142841,
+  "dep_minors_vs_rook": -0.9134140144828707,
+  "dep_queen_vs_rooks": null,
+  "ratio_B_N": 1.0155875058203574,
+  "ratio_R_N": 1.3145740189405972,
+  "ratio_Q_N": 2.973387296357081
+ },
+ "counts": {
+  "games": 31250,
+  "games_with_positions": 27327,
+  "positions": 49977,
+  "base_weight_sum": 224186.00000000003,
+  "draw_rate": 0.048288,
+  "white_score": 0.520464,
+  "n_excluded_null_clock": 0,
+  "games_by_pattern": {
+   "bishop_pair": 10613,
+   "exchange": 2869,
+   "minors_vs_rook": 567,
+   "queen_vs_rooks": 99
+  },
+  "describe_band": {
+   "month": "2025-09",
+   "band": 4,
+   "sample": "main",
+   "shards": [
+    44,
+    19
+   ],
+   "games": 31250,
+   "games_with_positions": 27327,
+   "positions": 49977,
+   "positions_null_clock": 0,
+   "positions_excluded_null_clock": 0,
+   "draw_rate": 0.048288,
+   "draw_rate_games_with_positions": 0.05320745050682475,
+   "white_score": 0.520464,
+   "games_by_class": {
+    "blitz": 23323,
+    "rapid": 7927
+   },
+   "positions_by_class": {
+    "blitz": 37116,
+    "rapid": 12861
+   },
+   "positions_by_phase": {
+    "heavy": 27671,
+    "mid": 12237,
+    "light": 10069
+   },
+   "positions_anchor": 4964,
+   "positions_by_pattern": {
+    "bishop_pair": 12745,
+    "exchange": 3489,
+    "minors_vs_rook": 667,
+    "queen_vs_rooks": 120
+   },
+   "games_by_pattern": {
+    "bishop_pair": 10613,
+    "exchange": 2869,
+    "minors_vs_rook": 567,
+    "queen_vs_rooks": 99
+   },
+   "fit_id": "S5-without"
+  }
+ },
+ "n_excluded_null_clock": 0,
+ "weights": "base_weight",
+ "fingerprint": {
+  "games": 31250,
+  "rows": 49977,
+  "game_ids_sha256": "a018148a26967ae59ef9963669d726562a07d4e7623598267bc261cb6fa5f9f7",
+  "row_game_sha256": "442346f403ec4a82ab5da48c27e350f9db6d90dea9b0e73c961adce812bc1d6e",
+  "base_weight_sha256": "03430cf43be74247dad07e809ef62d4a12c2374025c8af5ddae3a2cb760406bf",
+  "X_sha256": "690f3cd97eac08532b5bc6fdcda75c137abb0b7c62eeba214317e50e994d7c0d",
+  "y_sha256": "bd56469ca867dc6c33661b6ab1da5a95145832916a0259da6a859390fe6192f9",
+  "names_sha256": "d7f43589398f20fba887d4538bb0dc77a8ebd26c9b52b3750ecd0e91c277b257"
+ },
+ "code": {
+  "commit": "963257507cdfe9e9e2a6102feed3eee6e37cc629",
+  "dirty": false
+ },
+ "glm_settings": {
+  "library": "statsmodels",
+  "family": "Binomial",
+  "link": "logit",
+  "method": "IRLS",
+  "wls_method": "lstsq",
+  "tol": 1e-08,
+  "tol_criterion": "absolute change in deviance between iterations (statsmodels default)",
+  "maxiter": 100,
+  "scale_iterations": "binomial default (fixed at 1); does not affect coefficients",
+  "scale_covariance": "Pearson chi2 / df_resid after convergence (quasi-likelihood)",
+  "zero_weight_rows": "removed before fitting",
+  "all_zero_columns": "removed; coefficient and standard error NaN",
+  "rank_deficient": "not fitted; counted as not converged"
+ }
+}
